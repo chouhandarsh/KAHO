@@ -1,0 +1,4 @@
+{
+  "order":"manifest", "parents":12, "tiles":46, "boxes":299, "donor_step":24,
+  "windows":{"immediate":[1,1],"subsequent":[2,12],"early":[1,4],"middle":[5,8],"late":[9,12],"pooled":[1,12]}
+}

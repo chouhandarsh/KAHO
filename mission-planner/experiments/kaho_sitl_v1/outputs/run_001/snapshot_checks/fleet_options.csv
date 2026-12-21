@@ -1,0 +1,10 @@
+comparison,active,reserve,ratio,total
+fixed_active,3,0,0.0,3
+fixed_active,3,1,0.25,4
+fixed_active,3,1,0.3333333333333333,4
+fixed_active,3,2,0.5,5
+fixed_active,3,3,1.0,6
+fixed_total,4,0,0.0,4
+fixed_total,3,1,0.3333333333333333,4
+fixed_total,2,2,1.0,4
+fixed_total,1,3,3.0,4

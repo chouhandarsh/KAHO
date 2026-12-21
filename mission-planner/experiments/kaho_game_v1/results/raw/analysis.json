@@ -1,0 +1,79 @@
+{
+  "primary_aggregate": {
+    "comparison": "B6-B5",
+    "settings": [
+      "default",
+      "heterogeneous"
+    ],
+    "n": 200,
+    "mean_pp": 0.0,
+    "low95": 0.0,
+    "high95": 0.0
+  },
+  "controlled_cases": 9,
+  "controlled_deviations": 108396,
+  "controlled_max_residual": 0.0,
+  "natural": {
+    "epochs": 3400,
+    "multi_epochs": 0,
+    "max_helpers": 1,
+    "max_identity_residual": 0.0,
+    "max_profitable_deviation": 0.0,
+    "median_sweeps": 1.0,
+    "max_sweeps": 2,
+    "median_steps": 0.0,
+    "max_steps": 1,
+    "median_runtime_ms": 25.969600006646942,
+    "max_runtime_ms": 1682.2551999939606,
+    "multi_same_state_phi_gain_mean": null,
+    "multi_same_state_positive": 0,
+    "multi_same_state_zero": 0,
+    "multi_same_state_negative": 0
+  },
+  "periodic": {
+    "epochs": 114,
+    "multi_epochs": 2,
+    "max_helpers": 2,
+    "max_identity_residual": 0.0,
+    "max_profitable_deviation": 0.0,
+    "median_sweeps": 2.0,
+    "max_sweeps": 2,
+    "median_steps": 1.0,
+    "max_steps": 1,
+    "median_runtime_ms": 21.050700008345302,
+    "max_runtime_ms": 946.0110999934841,
+    "multi_same_state_phi_gain_mean": 0.0,
+    "multi_same_state_positive": 0,
+    "multi_same_state_zero": 2,
+    "multi_same_state_negative": 0
+  },
+  "seed_counts": {
+    "development": {
+      "split": "development",
+      "seeds": 180,
+      "newly_run": 180,
+      "policies": 1080,
+      "wall_time_s": 355.1590976000007,
+      "workers": 8,
+      "protocol_sha256": "97cda20fcb92553ea2350c18c2d026d87367ce34049f08ac2ab90b842b86fb6f"
+    },
+    "evaluation": {
+      "split": "evaluation",
+      "seeds": 320,
+      "newly_run": 320,
+      "policies": 1920,
+      "wall_time_s": 655.2961090000026,
+      "workers": 8,
+      "protocol_sha256": "97cda20fcb92553ea2350c18c2d026d87367ce34049f08ac2ab90b842b86fb6f"
+    },
+    "periodic": {
+      "split": "periodic",
+      "seeds": 30,
+      "newly_run": 30,
+      "policies": 60,
+      "wall_time_s": 17.687674899993,
+      "workers": 6,
+      "protocol_sha256": "97cda20fcb92553ea2350c18c2d026d87367ce34049f08ac2ab90b842b86fb6f"
+    }
+  }
+}

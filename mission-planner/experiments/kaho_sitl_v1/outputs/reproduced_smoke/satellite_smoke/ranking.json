@@ -1,0 +1,32 @@
+{
+  "primary": {
+    "estimate": 0.5,
+    "lower": null,
+    "upper": null,
+    "sites": 1,
+    "finite_replicates": 2000,
+    "groups": 2,
+    "defined_groups": 2,
+    "fraction_defined": 1.0,
+    "event_values": {
+      "hurricane-harvey": 0.5
+    },
+    "verdict": "inconclusive"
+  },
+  "exclude_within_event": {
+    "estimate": 0.5,
+    "lower": null,
+    "upper": null,
+    "sites": 1,
+    "finite_replicates": 2000,
+    "groups": 2,
+    "defined_groups": 2,
+    "fraction_defined": 1.0,
+    "event_values": {
+      "hurricane-harvey": 0.5
+    },
+    "verdict": "inconclusive"
+  },
+  "seed": 12017,
+  "draws": 2000
+}

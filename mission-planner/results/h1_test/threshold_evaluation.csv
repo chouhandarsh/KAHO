@@ -1,0 +1,33 @@
+scope,endpoint,baseline,pool,rule,decisions,accepted,accepted_positive,accepted_negative,accepted_tie,rejected_beneficial,rejected_harmful,rejected_tie,auroc_strict_sign,precision,recall,harmful_per_decision,harmful_among_accepted,deployed_mean_gain_pp
+all,ap50_95,source,all directed pairs,absolute cutoff,42,11,8,3,0,19,12,0,0.528395061728395,0.7272727272727273,0.2962962962962963,0.07142857142857142,0.2727272727272727,0.011272954893396624
+all,ap50_95,own,all directed pairs,absolute cutoff,42,11,4,7,0,12,19,0,0.4375,0.36363636363636365,0.25,0.16666666666666666,0.6363636363636364,-0.00484125803371974
+all,ap50_95,own,all directed pairs,positive DeltaK,42,0,0,0,0,16,26,0,0.6442307692307693,,0.0,0.0,,0.0
+all,ap50_95,own,all directed pairs,cutoff and positive DeltaK,42,0,0,0,0,16,26,0,,,0.0,0.0,,0.0
+all,ap50,source,all directed pairs,absolute cutoff,42,11,8,3,0,14,17,0,0.6113636363636363,0.7272727272727273,0.36363636363636365,0.07142857142857142,0.2727272727272727,0.028840540863937645
+all,ap50,own,all directed pairs,absolute cutoff,42,11,5,6,0,7,24,0,0.6416666666666667,0.45454545454545453,0.4166666666666667,0.14285714285714285,0.5454545454545454,-0.02388068220155521
+all,ap50,own,all directed pairs,positive DeltaK,42,0,0,0,0,12,30,0,0.6805555555555556,,0.0,0.0,,0.0
+all,ap50,own,all directed pairs,cutoff and positive DeltaK,42,0,0,0,0,12,30,0,,,0.0,0.0,,0.0
+all,ap50_95,source,highest K per target,absolute cutoff,6,4,3,1,0,1,1,0,0.875,0.75,0.75,0.16666666666666666,0.25,0.03549895057240018
+all,ap50_95,own,highest K per target,absolute cutoff,6,4,2,2,0,0,2,0,0.75,0.5,1.0,0.3333333333333333,0.5,0.009606111563562716
+all,ap50_95,own,highest K per target,positive DeltaK,6,0,0,0,0,2,4,0,1.0,,0.0,0.0,,0.0
+all,ap50_95,own,highest K per target,cutoff and positive DeltaK,6,0,0,0,0,2,4,0,,,0.0,0.0,,0.0
+all,ap50,source,highest K per target,absolute cutoff,6,4,4,0,0,1,1,0,1.0,1.0,0.8,0.0,0.0,0.08468214512574905
+all,ap50,own,highest K per target,absolute cutoff,6,4,2,2,0,0,2,0,0.75,0.5,1.0,0.3333333333333333,0.5,-0.0021321795213527805
+all,ap50,own,highest K per target,positive DeltaK,6,0,0,0,0,2,4,0,1.0,,0.0,0.0,,0.0
+all,ap50,own,highest K per target,cutoff and positive DeltaK,6,0,0,0,0,2,4,0,,,0.0,0.0,,0.0
+exclude_same_event,ap50_95,source,all directed pairs,absolute cutoff,40,10,7,3,0,18,12,0,0.5173333333333333,0.7,0.28,0.075,0.3,0.008922585511276076
+exclude_same_event,ap50_95,own,all directed pairs,absolute cutoff,40,10,3,7,0,12,18,0,0.39466666666666667,0.3,0.2,0.175,0.7,-0.006756480544062688
+exclude_same_event,ap50_95,own,all directed pairs,positive DeltaK,40,0,0,0,0,15,25,0,0.6106666666666667,,0.0,0.0,,0.0
+exclude_same_event,ap50_95,own,all directed pairs,cutoff and positive DeltaK,40,0,0,0,0,15,25,0,,,0.0,0.0,,0.0
+exclude_same_event,ap50,source,all directed pairs,absolute cutoff,40,10,7,3,0,13,17,0,0.605,0.7,0.35,0.075,0.3,0.020825547540392005
+exclude_same_event,ap50,own,all directed pairs,absolute cutoff,40,10,4,6,0,7,23,0,0.6081504702194357,0.4,0.36363636363636365,0.15,0.6,-0.03129523808387919
+exclude_same_event,ap50,own,all directed pairs,positive DeltaK,40,0,0,0,0,11,29,0,0.64576802507837,,0.0,0.0,,0.0
+exclude_same_event,ap50,own,all directed pairs,cutoff and positive DeltaK,40,0,0,0,0,11,29,0,,,0.0,0.0,,0.0
+exclude_same_event,ap50_95,source,highest K per target,absolute cutoff,6,4,3,1,0,1,1,0,0.875,0.75,0.75,0.16666666666666666,0.25,0.023011823204811516
+exclude_same_event,ap50_95,own,highest K per target,absolute cutoff,6,4,1,3,0,0,2,0,0.6,0.25,1.0,0.5,0.75,-0.0028810158040259563
+exclude_same_event,ap50_95,own,highest K per target,positive DeltaK,6,0,0,0,0,1,5,0,1.0,,0.0,0.0,,0.0
+exclude_same_event,ap50_95,own,highest K per target,cutoff and positive DeltaK,6,0,0,0,0,1,5,0,,,0.0,0.0,,0.0
+exclude_same_event,ap50,source,highest K per target,absolute cutoff,6,4,4,0,0,1,1,0,1.0,1.0,0.8,0.0,0.0,0.04845282712710869
+exclude_same_event,ap50,own,highest K per target,absolute cutoff,6,4,2,2,0,0,2,0,0.75,0.5,1.0,0.3333333333333333,0.5,-0.03836149751999313
+exclude_same_event,ap50,own,highest K per target,positive DeltaK,6,0,0,0,0,2,4,0,1.0,,0.0,0.0,,0.0
+exclude_same_event,ap50,own,highest K per target,cutoff and positive DeltaK,6,0,0,0,0,2,4,0,,,0.0,0.0,,0.0

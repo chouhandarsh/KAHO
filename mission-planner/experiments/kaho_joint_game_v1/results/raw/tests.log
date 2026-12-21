@@ -1,0 +1,13 @@
+test_identity_withdrawal_and_local_gap_on_mixed_players (test_joint.GameTests.test_identity_withdrawal_and_local_gap_on_mixed_players) ... ok
+test_optimized_schedule_preserves_legacy_predictions (test_joint.GameTests.test_optimized_schedule_preserves_legacy_predictions) ... ok
+test_g9a_matches_distinct_forecast_and_zero_deficit_blocks_admission (test_joint.RecruitmentTests.test_g9a_matches_distinct_forecast_and_zero_deficit_blocks_admission) ... ok
+test_outbound_reserve_launch_uses_real_airframe_and_arrival (test_joint.RecruitmentTests.test_outbound_reserve_launch_uses_real_airframe_and_arrival) ... ok
+test_reserve_eligibility_and_zero_action_do_not_launch (test_joint.RecruitmentTests.test_reserve_eligibility_and_zero_action_do_not_launch) ... ok
+test_simultaneous_field_helpers_are_batched_without_waiting (test_joint.RecruitmentTests.test_simultaneous_field_helpers_are_batched_without_waiting) ... ok
+test_standby_floor_and_current_retirement_priority (test_joint.RecruitmentTests.test_standby_floor_and_current_retirement_priority) ... ok
+test_trial_does_not_mutate_fleet_routes_or_events (test_joint.RecruitmentTests.test_trial_does_not_mutate_fleet_routes_or_events) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.466s
+
+OK

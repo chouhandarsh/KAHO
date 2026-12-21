@@ -1,0 +1,7 @@
+receiver,donor,exact_frames,frames,shape_mismatches,max_equal_shape_box_difference_px,max_equal_shape_score_difference,load_ms,archive_exact_frames,own_archive_exact_frames,archive_max_box_difference_px,archive_max_score_difference
+fresh,hurricane-michael,36,36,0,0.0,0.0,2.522700000554323,36,36,0.0,0.0
+fresh,midwest-flooding,36,36,0,0.0,0.0,4.520899994531646,36,36,0.0,0.0
+fresh,palu-tsunami,36,36,0,0.0,0.0,2.2838999866507947,36,36,0.0,0.0
+adapted,hurricane-michael,36,36,0,0.0,0.0,2.0853999885730445,36,36,0.0,0.0
+adapted,midwest-flooding,36,36,0,0.0,0.0,3.8713000249117613,36,36,0.0,0.0
+adapted,palu-tsunami,36,36,0,0.0,0.0,3.4454000124242157,36,36,0.0,0.0

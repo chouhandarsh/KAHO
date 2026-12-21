@@ -1,0 +1,221 @@
+{
+  "draws": 2000,
+  "seed": 12017,
+  "geographic_groups": {
+    "hurricane-harvey-north": 25,
+    "hurricane-harvey-south": 9,
+    "hurricane-matthew": 9,
+    "hurricane-michael": 33,
+    "mexico-earthquake": 9,
+    "palu-tsunami": 9
+  },
+  "exact_unit_weight_score_checks": 150,
+  "duplicate_tile_reference_checks": [
+    {
+      "target": "hurricane-harvey-north",
+      "model": "source",
+      "order": 0,
+      "draw": 1,
+      "expanded_tiles": 104,
+      "matched": true
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "model": "source",
+      "order": 0,
+      "draw": 2,
+      "expanded_tiles": 104,
+      "matched": true
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "model": "hurricane-harvey-north",
+      "order": 1729,
+      "draw": 1,
+      "expanded_tiles": 104,
+      "matched": true
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "model": "hurricane-harvey-north",
+      "order": 1729,
+      "draw": 2,
+      "expanded_tiles": 104,
+      "matched": true
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "model": "source",
+      "order": 0,
+      "draw": 1,
+      "expanded_tiles": 36,
+      "matched": true
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "model": "source",
+      "order": 0,
+      "draw": 2,
+      "expanded_tiles": 36,
+      "matched": true
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "model": "hurricane-harvey-south",
+      "order": 1729,
+      "draw": 1,
+      "expanded_tiles": 36,
+      "matched": true
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "model": "hurricane-harvey-south",
+      "order": 1729,
+      "draw": 2,
+      "expanded_tiles": 36,
+      "matched": true
+    },
+    {
+      "target": "hurricane-matthew",
+      "model": "source",
+      "order": 0,
+      "draw": 1,
+      "expanded_tiles": 60,
+      "matched": true
+    },
+    {
+      "target": "hurricane-matthew",
+      "model": "source",
+      "order": 0,
+      "draw": 2,
+      "expanded_tiles": 44,
+      "matched": true
+    },
+    {
+      "target": "hurricane-matthew",
+      "model": "hurricane-matthew",
+      "order": 1729,
+      "draw": 1,
+      "expanded_tiles": 60,
+      "matched": true
+    },
+    {
+      "target": "hurricane-matthew",
+      "model": "hurricane-matthew",
+      "order": 1729,
+      "draw": 2,
+      "expanded_tiles": 44,
+      "matched": true
+    },
+    {
+      "target": "hurricane-michael",
+      "model": "source",
+      "order": 0,
+      "draw": 1,
+      "expanded_tiles": 184,
+      "matched": true
+    },
+    {
+      "target": "hurricane-michael",
+      "model": "source",
+      "order": 0,
+      "draw": 2,
+      "expanded_tiles": 204,
+      "matched": true
+    },
+    {
+      "target": "hurricane-michael",
+      "model": "hurricane-michael",
+      "order": 1729,
+      "draw": 1,
+      "expanded_tiles": 184,
+      "matched": true
+    },
+    {
+      "target": "hurricane-michael",
+      "model": "hurricane-michael",
+      "order": 1729,
+      "draw": 2,
+      "expanded_tiles": 204,
+      "matched": true
+    },
+    {
+      "target": "mexico-earthquake",
+      "model": "source",
+      "order": 0,
+      "draw": 1,
+      "expanded_tiles": 40,
+      "matched": true
+    },
+    {
+      "target": "mexico-earthquake",
+      "model": "source",
+      "order": 0,
+      "draw": 2,
+      "expanded_tiles": 44,
+      "matched": true
+    },
+    {
+      "target": "mexico-earthquake",
+      "model": "mexico-earthquake",
+      "order": 1729,
+      "draw": 1,
+      "expanded_tiles": 40,
+      "matched": true
+    },
+    {
+      "target": "mexico-earthquake",
+      "model": "mexico-earthquake",
+      "order": 1729,
+      "draw": 2,
+      "expanded_tiles": 44,
+      "matched": true
+    },
+    {
+      "target": "palu-tsunami",
+      "model": "source",
+      "order": 0,
+      "draw": 1,
+      "expanded_tiles": 52,
+      "matched": true
+    },
+    {
+      "target": "palu-tsunami",
+      "model": "source",
+      "order": 0,
+      "draw": 2,
+      "expanded_tiles": 56,
+      "matched": true
+    },
+    {
+      "target": "palu-tsunami",
+      "model": "palu-tsunami",
+      "order": 1729,
+      "draw": 1,
+      "expanded_tiles": 52,
+      "matched": true
+    },
+    {
+      "target": "palu-tsunami",
+      "model": "palu-tsunami",
+      "order": 1729,
+      "draw": 2,
+      "expanded_tiles": 56,
+      "matched": true
+    }
+  ],
+  "thresholds": [
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.8999999999999999,
+    0.95
+  ],
+  "label_sha_checks": 460,
+  "frozen_scores_sha256": "19d3ab6c15064f9ba648c3df88341e05a3347948ab44f42eedb5d98180add48b"
+}

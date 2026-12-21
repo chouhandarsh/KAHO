@@ -1,0 +1,45 @@
+{
+  "imagery": "xBD satellite development, no flight pose",
+  "domain": "midwest-flooding",
+  "frames": 82,
+  "annotations": 273,
+  "sample_source": "data/h1_validation/midwest-flooding_00000122_0.npz",
+  "sample_annotation_count": 2,
+  "sample_detections_at_025": 1,
+  "classes": {
+    "0": "building"
+  },
+  "input_size": [
+    512,
+    512
+  ],
+  "feature_scales": {
+    "4": [
+      128,
+      64,
+      64
+    ],
+    "6": [
+      256,
+      32,
+      32
+    ],
+    "9": [
+      512,
+      16,
+      16
+    ]
+  },
+  "preprocessing": "native RGB / 255",
+  "base_entries": 355,
+  "adapter_parameters": 29616,
+  "hardware": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "gpu_peak_bytes": 507630592,
+  "torch": "2.14.0+cu132",
+  "map50": 0.5011103548794069,
+  "map50_95": 0.25429647631812363,
+  "precision": 0.756578947368421,
+  "recall": 0.42124542124542125,
+  "tp": 115,
+  "detections": 152
+}

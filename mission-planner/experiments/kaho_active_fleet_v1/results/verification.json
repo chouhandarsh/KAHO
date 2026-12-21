@@ -1,0 +1,35 @@
+{
+  "primary_scenarios": 151,
+  "stress_scenarios": 3,
+  "randomized_by_category": {
+    "low": 30,
+    "medium": 30,
+    "high": 30,
+    "mixed": 30,
+    "clustered": 30
+  },
+  "grid_cut_partitions": 315392,
+  "fleet_trials": 1996,
+  "route_assignments": 10389,
+  "complete_waypoint_ledgers_checked": 3117,
+  "figures": 5,
+  "png_dpi": 600,
+  "identical_rerun_artifact_count": 7,
+  "sha256": {
+    "summary.csv": "82f039011b41e527fe4f39fd3eabd2f37853a9cc879280e97340c3c46e12f0f4",
+    "raw/scenarios.csv": "82e219e742dca2b27263a806c5d6d3545c2efabcca11fd908edbde5f0e4ce567",
+    "raw/grids.csv": "5825f29819e4ae79d6dc879777caa93d48e53637259a18f93fc03e668fe688a5",
+    "raw/buildings.csv": "5b4868de659eeb07254283957f10142e916bb5f749e2f45407d44ec17af93c53",
+    "raw/fleet_trials.csv": "0c44ea26434ea66a28a7b6c14dd3a4dcfbc6f009f4f4b3695470854b70850f1f",
+    "raw/route_trials.csv": "0a8b579b78a24f6ff68d6f7d68d41363fe47a8c36311004476b33971a919ed36",
+    "raw/waypoints.jsonl.gz": "e00c036fdd6f73c0638e41ac170ca68afbeaf020bde5dd35dac078023cb26983"
+  },
+  "tests": "Passed. See tests.log.",
+  "rerun_simulator_source_sha256": {
+    "environment.py": "a322183aa8845392f8b02b614bbd7b17d9f67e8f68ab78d94d558606a0969ea4",
+    "equations.py": "55a7d3e68c17b524d65d144f352b96267b15b1b594adc33ec16ecd5e5ee7a12c",
+    "fleet.py": "d05b34868d936c0de75cef4c3d7501c8555d43afc60844c960b256a819cdeb32",
+    "routes.py": "5a8887954e5e21204fda87ba6cc8ac0b221733665b8274697ecb733bc963348b",
+    "run.py": "d589ac774d19c75f6aaf0819c14e4a1d972ba204d29fa7946d144e036ffd541a"
+  }
+}

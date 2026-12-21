@@ -1,0 +1,5 @@
+indicator,diagnostic,estimate,lower,upper,sites,finite_replicates,defined_groups
+favorable_discrepancy_change,partial_rank_given_K,0.2414281127003725,-0.12824956327452716,0.5853934170256779,5,2000,18
+favorable_discrepancy_change,without_Matthew,0.2661904761904762,-0.12476190476190481,0.641904761904762,5,2000,18
+confident_foreground_count_change,partial_rank_given_K,0.4269830454036936,0.05150016085677306,0.8024659299506143,5,2000,11
+confident_foreground_count_change,without_Matthew,0.38492071057603877,0.02663693030489178,0.6807417619890705,5,2000,11

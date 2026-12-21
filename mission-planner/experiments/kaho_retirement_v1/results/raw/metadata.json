@@ -1,0 +1,210 @@
+{
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "numpy": "2.3.5",
+  "protocol": {
+    "development_seeds": [
+      0,
+      1,
+      2
+    ],
+    "final_seed_start": 31000,
+    "final_seed_count": 30,
+    "bootstrap_seed": 181921,
+    "bootstrap_draws": 2000,
+    "link": {
+      "bandwidth_mbps": 10.0,
+      "inclusive_upload_w": 160.0,
+      "setup_latency_s": 0.0,
+      "serialization_scale": 1.0,
+      "availability": true,
+      "drop_probability": 0.0,
+      "failed_fraction": 0.25,
+      "cached_every_tasks": 0,
+      "channel_seed": 418
+    },
+    "scenarios": {
+      "default": {
+        "group": "all"
+      },
+      "bandwidth_0p1": {
+        "group": "dynamic",
+        "link": {
+          "bandwidth_mbps": 0.1
+        }
+      },
+      "bandwidth_0p5": {
+        "group": "dynamic",
+        "link": {
+          "bandwidth_mbps": 0.5
+        }
+      },
+      "bandwidth_1": {
+        "group": "dynamic",
+        "link": {
+          "bandwidth_mbps": 1.0
+        }
+      },
+      "bandwidth_5": {
+        "group": "dynamic",
+        "link": {
+          "bandwidth_mbps": 5.0
+        }
+      },
+      "bandwidth_20": {
+        "group": "dynamic",
+        "link": {
+          "bandwidth_mbps": 20.0
+        }
+      },
+      "endurance_20": {
+        "group": "dynamic",
+        "phase0_setting": "endurance_20"
+      },
+      "endurance_40": {
+        "group": "dynamic",
+        "phase0_setting": "endurance_40"
+      },
+      "deadline_60": {
+        "group": "dynamic",
+        "phase0_setting": "deadline_60"
+      },
+      "deadline_120": {
+        "group": "dynamic",
+        "phase0_setting": "deadline_120"
+      },
+      "low_work": {
+        "group": "dynamic",
+        "phase0_setting": "low_work"
+      },
+      "high_work": {
+        "group": "dynamic",
+        "phase0_setting": "high_work"
+      },
+      "mixed": {
+        "group": "dynamic",
+        "phase0_setting": "mixed"
+      },
+      "clustered": {
+        "group": "dynamic",
+        "phase0_setting": "clustered"
+      },
+      "service_05": {
+        "group": "dynamic",
+        "phase0_setting": "service_05"
+      },
+      "direct_charge": {
+        "group": "dynamic",
+        "phase0_setting": "direct_charge"
+      },
+      "cached_current": {
+        "group": "dynamic",
+        "link": {
+          "cached_every_tasks": 1
+        }
+      },
+      "no_link": {
+        "group": "dynamic",
+        "link": {
+          "availability": false
+        }
+      },
+      "packet_failure": {
+        "group": "dynamic",
+        "link": {
+          "drop_probability": 0.25
+        }
+      },
+      "zero_serialization": {
+        "group": "dynamic",
+        "link": {
+          "serialization_scale": 0.0
+        }
+      },
+      "latency_power": {
+        "group": "dynamic",
+        "link": {
+          "setup_latency_s": 0.25,
+          "inclusive_upload_w": 200.0
+        }
+      }
+    }
+  },
+  "lock": {
+    "frozen_at_utc": "2026-12-20T19:10:22.989178+00:00",
+    "final_seeds": [
+      31000,
+      31001,
+      31002,
+      31003,
+      31004,
+      31005,
+      31006,
+      31007,
+      31008,
+      31009,
+      31010,
+      31011,
+      31012,
+      31013,
+      31014,
+      31015,
+      31016,
+      31017,
+      31018,
+      31019,
+      31020,
+      31021,
+      31022,
+      31023,
+      31024,
+      31025,
+      31026,
+      31027,
+      31028,
+      31029
+    ],
+    "phase0_reproduction_sha256": "85bbb8776d303bf2b61d3892751444dc9c24c91bb8ba7337b7bf7b2324c12e23",
+    "protocol_sha256": "afc4a0b5a084e23e5d80c81c1abfa9dcd7ad6a37564156e0acfcb72e77da62de",
+    "code_sha256": {
+      "versioned.py": "7e257d1839c7ecec3e7a5c627a3572300bcd84190a5271dd7add4b6364fb23ec",
+      "preservation.py": "83639ac4a776a030617dbf5eb9578bf67444c82b2f5c0145e2c3200d67e193cc",
+      "policies.py": "002e7938999c5e12461563a1ee15dfe70efdf5784711a92f5741328f9690f634",
+      "integration.py": "00210197276ab9250ee86802cfd82e9d66ff01e3ef85601b38828f61944f9ef3",
+      "retirement_metrics.py": "3a12a8238c65d6bd8e1771646372f363873c7b9dc56e86f24e9f4005fd8fbb1a",
+      "analytical.py": "cfcf557e6de22f11a696f9280be6d26a0b5c61970f88a6a8a5bdc8f8f0a7c555",
+      "retirement_run.py": "fde4ea7e1a605e7115c0f94e40ed6f7f7bde7df4831b1302d4cab365f02dc4b3"
+    },
+    "phase0_engine_sha256": {
+      "base_station.py": "292ae31552df0eb2456d63cf308da93fd2702027735f3256572e2847a8938a8e",
+      "battery.py": "7b316a74e458c7d505e4fb3afb845592d8f79c9fcbd3c1674339fc462a7a92af",
+      "cells.py": "3c71a51e8039af14fc9c95c59fc8f468d36f5c97d829aafe7ef95b6f31e11d61",
+      "config.py": "a13552fe1952fc5eea40ba5423b41a66a01030342b8bc62eb15d0a876ae3151d",
+      "controls.py": "d1c31bee5852ecc63ab930c246fb8241b6e596c538de2cda8525c672ab2b6dc3",
+      "event_log.py": "15f36c3c13364f53999a42d3b38d0dad6d29484bd8fa61ea2fea6b4b3f02b5ec",
+      "geography.py": "8c2965be30606c8592378284eab1cbc6483959a74626d11257ab37f0718030cf",
+      "grids.py": "069dc03032a8c4a518d47ca4665fec0602584580411edfefbc6235b0579181ea",
+      "metrics.py": "8d193046ed399357f64f03214c160da377ae80597a5124d267fd261fee20b34b",
+      "mission.py": "20c0cbaf3b73af61df852e9c6cea6059ba753ec7c1c6fef0c61c8b9999d0cf4d",
+      "routes.py": "a7294706cb852c9529014d5625d43ae60f6cbfd87eeba109bd461323861ba5fb",
+      "servicing.py": "2aaec4c3736b93ff734bada60fd5fdaaba78cafbe2994ac2d7238b27f9731bef",
+      "uav.py": "536f81cbd117bd7da007e722b37ac95aa6ee4dadcfed546750a881a9e044e57e"
+    },
+    "phase0_config_sha256": "329cfeff882e318a2d3ced1092db01b3ddaf07a1b5b7aecc546efd645c04e18f",
+    "manuscript_sha256": "2e65850aa334d323ac0535caf6ac192cb4a7b20ac35b3c31e53dba8321ea8468",
+    "payload_evidence": {
+      "timing_sha256": "f267622cede503b0b2e78af822539444732e37af06311c016f7ee84d4c5b8b39",
+      "summary_sha256": "6b7d4e8e6796bc2bc4940946dc23680800fc234ae52681649c9ade3946d6ac07"
+    },
+    "payloads": {
+      "full": {
+        "bytes": 44872481,
+        "serialization_s": 0.20773945
+      },
+      "light": {
+        "bytes": 137825,
+        "serialization_s": 0.00210975
+      }
+    }
+  }
+}

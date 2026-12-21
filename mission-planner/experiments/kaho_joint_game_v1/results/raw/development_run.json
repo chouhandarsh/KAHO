@@ -1,0 +1,8 @@
+{
+  "seeds": 20,
+  "policy_rows": 140,
+  "newly_run": 20,
+  "seconds": 61.502492499988875,
+  "workers": 8,
+  "protocol_sha256": "8670807ec09b19e21dfc6ebaec2467532a130c80717823907391f254eaae98dd"
+}

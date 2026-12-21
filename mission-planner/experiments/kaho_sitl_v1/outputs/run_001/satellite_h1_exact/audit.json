@@ -1,0 +1,21 @@
+{
+  "test_parents": 115,
+  "test_tiles": 460,
+  "geographic_groups": 94,
+  "exact_source_test_tile_overlap": 0,
+  "exact_descriptor_test_tile_overlap": 0,
+  "donor_rows": 252,
+  "evaluated_model_blocks": 150,
+  "source_descriptor_n": 254,
+  "descriptor_dimension": 896,
+  "epsilon": 1e-06,
+  "tau": 896,
+  "validation_threshold": 0.09604061945329001,
+  "classification": "frozen xBD satellite archive replay",
+  "direct_coco_reference_blocks": 150,
+  "max_metric_difference": 0.0,
+  "compatibility_and_payload_index_sha256": {
+    "compatibility_before_scoring.csv": "628d7aac99d66c5cc0e07a88ac94f867c18a84a175c56f6a7a0b31fec7d2d68a",
+    "payloads.csv": "cd70cc192e94d987efdf9271c9bbcb7dd8085c8ca3df3bd57f46dadd52737bfb"
+  }
+}

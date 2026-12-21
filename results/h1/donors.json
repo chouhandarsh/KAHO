@@ -1,0 +1,25 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "torch": "2.14.0+cu132",
+  "identity": "994d040116ddfd605546b61883ccb3f52c25863b8c12ef0136dad6ef2ff8e89a",
+  "deterministic": true,
+  "domains": [
+    "hurricane-harvey-north",
+    "hurricane-harvey-south",
+    "hurricane-matthew",
+    "hurricane-michael",
+    "mexico-earthquake",
+    "midwest-flooding",
+    "palu-tsunami",
+    "santa-rosa-wildfire"
+  ],
+  "steps": 192,
+  "updates": 192,
+  "clipped": 186,
+  "objects": 857,
+  "empty_steps": 84,
+  "frozen_entries": 355,
+  "adapter_entries": 12,
+  "packages": 72,
+  "vectors": 128
+}

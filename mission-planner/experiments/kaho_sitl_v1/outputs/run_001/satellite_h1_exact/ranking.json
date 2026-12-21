@@ -1,0 +1,40 @@
+{
+  "primary": {
+    "estimate": -0.2166666666666667,
+    "lower": -0.40952380952380957,
+    "upper": -0.030952380952380953,
+    "sites": 5,
+    "finite_replicates": 2000,
+    "groups": 36,
+    "defined_groups": 36,
+    "fraction_defined": 1.0,
+    "event_values": {
+      "hurricane-harvey": -0.03571428571428572,
+      "hurricane-matthew": -0.2976190476190477,
+      "hurricane-michael": -0.5714285714285715,
+      "mexico-earthquake": 0.059523809523809555,
+      "palu-tsunami": -0.23809523809523814
+    },
+    "verdict": "contradicted"
+  },
+  "exclude_within_event": {
+    "estimate": -0.25142857142857145,
+    "lower": -0.4442857142857144,
+    "upper": -0.06571428571428573,
+    "sites": 5,
+    "finite_replicates": 2000,
+    "groups": 36,
+    "defined_groups": 36,
+    "fraction_defined": 1.0,
+    "event_values": {
+      "hurricane-harvey": -0.20952380952380953,
+      "hurricane-matthew": -0.2976190476190477,
+      "hurricane-michael": -0.5714285714285715,
+      "mexico-earthquake": 0.059523809523809555,
+      "palu-tsunami": -0.23809523809523814
+    },
+    "verdict": "contradicted"
+  },
+  "seed": 12017,
+  "draws": 2000
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "file": "1729_conventional.npz",
+    "tiles": 46,
+    "exact_tiles": 46
+  },
+  {
+    "file": "1729_kaho.npz",
+    "tiles": 46,
+    "exact_tiles": 46
+  },
+  {
+    "file": "1729_uninterrupted.npz",
+    "tiles": 46,
+    "exact_tiles": 46
+  },
+  {
+    "file": "2718_conventional.npz",
+    "tiles": 46,
+    "exact_tiles": 46
+  },
+  {
+    "file": "2718_kaho.npz",
+    "tiles": 46,
+    "exact_tiles": 46
+  },
+  {
+    "file": "2718_uninterrupted.npz",
+    "tiles": 46,
+    "exact_tiles": 46
+  },
+  {
+    "file": "31415_conventional.npz",
+    "tiles": 46,
+    "exact_tiles": 46
+  },
+  {
+    "file": "31415_kaho.npz",
+    "tiles": 46,
+    "exact_tiles": 46
+  },
+  {
+    "file": "31415_uninterrupted.npz",
+    "tiles": 46,
+    "exact_tiles": 46
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "reference": 0.8458477402010596,
+  "complete_train_parents": 254,
+  "counts": {
+    "4": 1030,
+    "6": 1030,
+    "9": 1030,
+    "obj": 1029
+  },
+  "zero_residual_matches": 96,
+  "identity": "994d040116ddfd605546b61883ccb3f52c25863b8c12ef0136dad6ef2ff8e89a"
+}

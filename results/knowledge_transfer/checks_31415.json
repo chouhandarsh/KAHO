@@ -1,0 +1,44 @@
+{
+  "seed": 31415,
+  "source_before": {
+    "tiles": 94,
+    "detections": 2452,
+    "equal_tiles": 94,
+    "count_mismatches": 0,
+    "box_max_abs": 0.0,
+    "score_max_abs": 0.0,
+    "class_mismatches": 0
+  },
+  "donor_after": {
+    "tiles": 94,
+    "detections": 2581,
+    "equal_tiles": 94,
+    "count_mismatches": 0,
+    "box_max_abs": 0.0,
+    "score_max_abs": 0.0,
+    "class_mismatches": 0
+  },
+  "source_donor": {
+    "tiles": 94,
+    "detections": 2452,
+    "equal_tiles": 24,
+    "count_mismatches": 40,
+    "box_max_abs": 496.8342590332031,
+    "score_max_abs": 0.12046387791633606,
+    "class_mismatches": 0
+  },
+  "cache_equal": {
+    "anchors": true,
+    "strides": true,
+    "stride": true
+  },
+  "base_keys": 355,
+  "adapter_keys": 12,
+  "buffers": 171,
+  "missing": [],
+  "unexpected": [],
+  "independent_storage": true,
+  "replay_exact": true,
+  "evaluation_unchanged": true,
+  "payload_sha256": "f3552dd5b83541f7dfef2dc74d46a1034050256193c9185e744659cbab588601"
+}

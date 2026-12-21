@@ -1,0 +1,22 @@
+test_A_single_uav_matches_phase0 (test_multihelper.MultiHelperValidation.test_A_single_uav_matches_phase0) ... ok
+test_B_two_concurrent_uavs_own_disjoint_work (test_multihelper.MultiHelperValidation.test_B_two_concurrent_uavs_own_disjoint_work) ... ok
+test_C_direct_field_help_has_physical_travel_and_benefit (test_multihelper.MultiHelperValidation.test_C_direct_field_help_has_physical_travel_and_benefit) ... ok
+test_D_simultaneous_helpers_both_work (test_multihelper.MultiHelperValidation.test_D_simultaneous_helpers_both_work) ... ok
+test_E_only_retiring_aircraft_releases_and_no_reserve_is_requested (test_multihelper.MultiHelperValidation.test_E_only_retiring_aircraft_releases_and_no_reserve_is_requested) ... ok
+test_F_energy_rejects_helper_that_can_finish_own_grid (test_multihelper.MultiHelperValidation.test_F_energy_rejects_helper_that_can_finish_own_grid) ... ok
+test_G_revocation_does_not_interrupt_flight_or_credit_work (test_multihelper.MultiHelperValidation.test_G_revocation_does_not_interrupt_flight_or_credit_work) ... ok
+test_H_arrival_and_retirement_at_same_clock_time (test_multihelper.MultiHelperValidation.test_H_arrival_and_retirement_at_same_clock_time) ... ok
+test_I_overlapping_requests_are_resolved_by_physical_id (test_multihelper.MultiHelperValidation.test_I_overlapping_requests_are_resolved_by_physical_id) ... ok
+test_J_feasible_help_rejected_due_to_travel_overhead (test_multihelper.MultiHelperValidation.test_J_feasible_help_rejected_due_to_travel_overhead) ... ok
+test_deadline_boundary_and_infeasible_mission (test_multihelper.MultiHelperValidation.test_deadline_boundary_and_infeasible_mission) ... ok
+test_exclusive_reservation_and_started_task_cannot_be_released (test_multihelper.MultiHelperValidation.test_exclusive_reservation_and_started_task_cannot_be_released) ... ok
+test_independent_log_reconciliation_for_all_controls (test_multihelper.MultiHelperValidation.test_independent_log_reconciliation_for_all_controls) ... ok
+test_partial_cell_replacement_only_runs_unfinished_followup (test_multihelper.MultiHelperValidation.test_partial_cell_replacement_only_runs_unfinished_followup) ... ok
+test_seeded_nearest_feasible_reproducibility (test_multihelper.MultiHelperValidation.test_seeded_nearest_feasible_reproducibility) ... ok
+test_servicing_serializes_one_charger_and_releases_same_airframe (test_multihelper.MultiHelperValidation.test_servicing_serializes_one_charger_and_releases_same_airframe) ... ok
+test_trajectory_crossing_detected_independently_of_task_ids (test_multihelper.MultiHelperValidation.test_trajectory_crossing_detected_independently_of_task_ids) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 15.973s
+
+OK

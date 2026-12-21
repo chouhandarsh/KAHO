@@ -1,0 +1,17 @@
+test_archive_static_task_ops_and_service_parity (test_game.MissionTests.test_archive_static_task_ops_and_service_parity) ... ok
+test_feasible_but_slower_travel_is_rejected (test_game.MissionTests.test_feasible_but_slower_travel_is_rejected) ... ok
+test_frozen_batch_evaluations_do_not_write_to_mission (test_game.MissionTests.test_frozen_batch_evaluations_do_not_write_to_mission) ... ok
+test_identical_traces_are_reused_only_when_profiles_match (test_game.MissionTests.test_identical_traces_are_reused_only_when_profiles_match) ... ok
+test_periodic_wait_energy_and_batch (test_game.MissionTests.test_periodic_wait_energy_and_batch) ... ok
+test_diminishing_marginal_gain_can_occur (test_game.PotentialTests.test_diminishing_marginal_gain_can_occur) ... ok
+test_progress_integral_matches_independent_step_sweep (test_game.PotentialTests.test_progress_integral_matches_independent_step_sweep) ... ok
+test_residual_is_distinct_and_horizon_limited (test_game.PotentialTests.test_residual_is_distinct_and_horizon_limited) ... ok
+test_terminates_at_an_equilibrium_without_global_optimality (test_game.PotentialTests.test_terminates_at_an_equilibrium_without_global_optimality) ... ok
+test_unreachable_and_zero_contribution_cases (test_game.PotentialTests.test_unreachable_and_zero_contribution_cases) ... ok
+test_weighted_full_structure_and_own_mode (test_game.PotentialTests.test_weighted_full_structure_and_own_mode) ... ok
+test_withdrawal_and_potential_identity_over_feasible_profiles (test_game.PotentialTests.test_withdrawal_and_potential_identity_over_feasible_profiles) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 19.643s
+
+OK

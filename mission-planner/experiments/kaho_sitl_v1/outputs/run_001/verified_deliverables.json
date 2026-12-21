@@ -1,0 +1,18 @@
+{
+  "RESULTS.md": "13b59eb7ffd0a226acc0153a2b7f6542303db7fb5a1a831bea5c9d8c254f951e",
+  "results.tex": "fc1336063c0bcd3a18480b7e96d3c75a8c61589d17d5f289bc668ffea9ae08a7",
+  "lock.json": "c3d0d7b45904036fd9c8fb7d71dd7fcef7e905e51dde481a30a93706df25e1cb",
+  "code_hashes.json": "1b2c1ebc529e556c577baa34563e51e14a0a169ed12de3a9d7e2259ce83dce76",
+  "satellite_h1/donor_matrix.csv": "6602d99a54f0332ece81d2ebd175f2c9e4f2048d680d30f6c8229486ef0c05e7",
+  "satellite_h1/policy_contrasts.csv": "7268a6361cd664e100ac9346d73b4471389bdd3278dd253aae35380a9f56a7ee",
+  "satellite_h1/ranking.json": "cc1bec2a0122945c299b0bfe56f88413f91802ce33f49fca825babd811f57cc9",
+  "satellite_h1/selection_baselines.csv": "9115f33b0a21588aeaaf9c029fe29b245dbca78e17d6c646a93109e6d67400e8",
+  "satellite_h1_exact/scorer_equivalence.csv": "7f0ca0523238b2f2f089ff6db3786e63ad822195f83459ae73db659d5ebde64c",
+  "sitl/routing_observed.json": "3387d85e32b0241525defc10b6d69e5314f875176553d959920816d19561a0af",
+  "sitl/version_request_ack.json": "1dd15c1181fa5b1b06922d72a1186a2d2d03baf31bb06b5c78668584dc9b9435",
+  "label_audit/audit.json": "a57874a3ec259b14a83e189d16b5fcd50432f1cef51286ad6bbe72c349e86788",
+  "detector_smoke/restore_checks.csv": "9bc48762ac5003cea0146a10ed8ead757a609e1b72be374e480d4d2b60beede4",
+  "historical_florence_reproduction/archive_prediction_reproduction.json": "badbbe546b25136f183b4745a4c1c2114944bc2ae54da71e6e5c6d91c1ddb16e",
+  "snapshot_checks/checks.csv": "2091aa62c29a3a9bce077f81878ab66b174d20a91fd484281ae698805cd73e50",
+  "handoff_processing/summary.json": "1b6376e49ab8f47cbbac9d86ef9048251996408ccbf346a079615352017f5a7e"
+}

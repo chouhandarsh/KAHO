@@ -1,0 +1,165 @@
+{
+  "evidence": {
+    "manuscript": "KAHO (17).pdf",
+    "manuscript_sha256": "2e65850aa334d323ac0535caf6ac192cb4a7b20ac35b3c31e53dba8321ea8468",
+    "configuration_sha256": "329cfeff882e318a2d3ced1092db01b3ddaf07a1b5b7aecc546efd645c04e18f",
+    "python": "3.11.9",
+    "numpy": "2.3.5",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "preserved_phase1_hashes": {
+      "summary.csv": "82f039011b41e527fe4f39fd3eabd2f37853a9cc879280e97340c3c46e12f0f4",
+      "raw/scenarios.csv": "82e219e742dca2b27263a806c5d6d3545c2efabcca11fd908edbde5f0e4ce567",
+      "raw/grids.csv": "5825f29819e4ae79d6dc879777caa93d48e53637259a18f93fc03e668fe688a5",
+      "raw/buildings.csv": "5b4868de659eeb07254283957f10142e916bb5f749e2f45407d44ec17af93c53",
+      "raw/fleet_trials.csv": "0c44ea26434ea66a28a7b6c14dd3a4dcfbc6f009f4f4b3695470854b70850f1f",
+      "raw/route_trials.csv": "0a8b579b78a24f6ff68d6f7d68d41363fe47a8c36311004476b33971a919ed36",
+      "raw/waypoints.jsonl.gz": "e00c036fdd6f73c0638e41ac170ca68afbeaf020bde5dd35dac078023cb26983"
+    },
+    "source_sha256": {
+      "base_station.py": "292ae31552df0eb2456d63cf308da93fd2702027735f3256572e2847a8938a8e",
+      "battery.py": "7b316a74e458c7d505e4fb3afb845592d8f79c9fcbd3c1674339fc462a7a92af",
+      "cells.py": "3c71a51e8039af14fc9c95c59fc8f468d36f5c97d829aafe7ef95b6f31e11d61",
+      "config.py": "a13552fe1952fc5eea40ba5423b41a66a01030342b8bc62eb15d0a876ae3151d",
+      "controls.py": "d1c31bee5852ecc63ab930c246fb8241b6e596c538de2cda8525c672ab2b6dc3",
+      "event_log.py": "15f36c3c13364f53999a42d3b38d0dad6d29484bd8fa61ea2fea6b4b3f02b5ec",
+      "geography.py": "8c2965be30606c8592378284eab1cbc6483959a74626d11257ab37f0718030cf",
+      "grids.py": "069dc03032a8c4a518d47ca4665fec0602584580411edfefbc6235b0579181ea",
+      "metrics.py": "8d193046ed399357f64f03214c160da377ae80597a5124d267fd261fee20b34b",
+      "mission.py": "20c0cbaf3b73af61df852e9c6cea6059ba753ec7c1c6fef0c61c8b9999d0cf4d",
+      "routes.py": "a7294706cb852c9529014d5625d43ae60f6cbfd87eeba109bd461323861ba5fb",
+      "run.py": "f171ff409d678a0d5fb11681b330ca9ce028ea9ad2fdfd13246dfa1a168dfbc0",
+      "servicing.py": "2aaec4c3736b93ff734bada60fd5fdaaba78cafbe2994ac2d7238b27f9731bef",
+      "uav.py": "536f81cbd117bd7da007e722b37ac95aa6ee4dadcfed546750a881a9e044e57e"
+    }
+  },
+  "configuration": {
+    "area_m": [
+      2000,
+      2000
+    ],
+    "grid_shape": [
+      2,
+      2
+    ],
+    "base_m": [
+      1000,
+      1000
+    ],
+    "camera_footprint_m": [
+      100,
+      100
+    ],
+    "cross_overlap": 0.2,
+    "along_overlap": 0.2,
+    "survey_speed_mps": 5,
+    "travel_speed_mps": 10,
+    "turn_90_s": 2,
+    "observation_dwell_s": 5,
+    "status_report_s": 0,
+    "airborne_wait_s": 0,
+    "deadline_s": 5400,
+    "endurance_s": 1800,
+    "safety_fraction": 0.2,
+    "power_w": {
+      "survey": 150,
+      "travel": 180,
+      "hover": 150,
+      "turn": 150,
+      "communication": 160,
+      "waiting": 150
+    },
+    "initial_active": 4,
+    "physical_fleet": 6,
+    "service": {
+      "mode": "swap",
+      "swap_bays": 2,
+      "chargers": 2,
+      "spare_packs": 2,
+      "swap_s": 600,
+      "charge_s": 600,
+      "turnaround_s": 0
+    },
+    "buildings": {
+      "layout": "uniform",
+      "density_per_km2": 600,
+      "mixed_multipliers": [
+        0.35,
+        0.75,
+        1.25,
+        1.65
+      ],
+      "cluster_sigma_m": 160,
+      "clusters": 6,
+      "uniform_fraction": 0.2,
+      "followup_probability": 0.08
+    },
+    "master_seed": 12210,
+    "pilots": {
+      "replicates": 30,
+      "settings": {
+        "default": {},
+        "deadline_30": {
+          "deadline_s": 1800
+        },
+        "deadline_60": {
+          "deadline_s": 3600
+        },
+        "deadline_120": {
+          "deadline_s": 7200
+        },
+        "endurance_20": {
+          "endurance_s": 1200
+        },
+        "endurance_40": {
+          "endurance_s": 2400
+        },
+        "service_05": {
+          "service": {
+            "swap_s": 300,
+            "charge_s": 300
+          }
+        },
+        "service_20": {
+          "service": {
+            "swap_s": 1200,
+            "charge_s": 1200
+          }
+        },
+        "low_work": {
+          "buildings": {
+            "density_per_km2": 200
+          }
+        },
+        "high_work": {
+          "buildings": {
+            "density_per_km2": 1000
+          }
+        },
+        "mixed": {
+          "buildings": {
+            "layout": "mixed"
+          }
+        },
+        "clustered": {
+          "buildings": {
+            "layout": "clustered"
+          }
+        },
+        "fleet_04": {
+          "physical_fleet": 4
+        },
+        "fleet_05": {
+          "physical_fleet": 5
+        },
+        "fleet_07": {
+          "physical_fleet": 7
+        },
+        "direct_charge": {
+          "service": {
+            "mode": "charge"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+2026-12-18 15:29:15,700 HEAD xview2 {'error': '<urlopen error [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions>'}
+2026-12-18 15:29:15,701 HEAD yoo {'error': '<urlopen error [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions>'}
+2026-12-18 15:29:15,701 HEAD mirror {'error': '<urlopen error [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions>'}
+2026-12-18 15:29:15,701 HEAD initialization {'error': '<urlopen error [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions>'}
+2026-12-18 15:29:26,084 GPU operators passed. Dataset and detector readiness are separate checks.

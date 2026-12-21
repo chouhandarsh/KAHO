@@ -1,0 +1,21 @@
+test_a_single_sortie (test_simulator.ControlledTimelines.test_a_single_sortie) ... ok
+test_b_natural_replacement_and_analytical_timeline (test_simulator.ControlledTimelines.test_b_natural_replacement_and_analytical_timeline) ... ok
+test_c_no_ready_replacement (test_simulator.ControlledTimelines.test_c_no_ready_replacement) ... ok
+test_d_same_aircraft_redeployed (test_simulator.ControlledTimelines.test_d_same_aircraft_redeployed) ... ok
+test_e_simultaneous_requests_and_charger_queue (test_simulator.ControlledTimelines.test_e_simultaneous_requests_and_charger_queue) ... ok
+test_exact_deadline_capture_and_safe_recovery (test_simulator.ControlledTimelines.test_exact_deadline_capture_and_safe_recovery) ... ok
+test_f_energy_infeasible (test_simulator.ControlledTimelines.test_f_energy_infeasible) ... ok
+test_g_short_mission_zero_handoff (test_simulator.ControlledTimelines.test_g_short_mission_zero_handoff) ... ok
+test_fifo_swap_and_charge_are_finite (test_simulator.ResourceAndWorkInvariants.test_fifo_swap_and_charge_are_finite) ... ok
+test_no_unlimited_batteries (test_simulator.ResourceAndWorkInvariants.test_no_unlimited_batteries) ... ok
+test_operation_intervals_and_energy (test_simulator.ResourceAndWorkInvariants.test_operation_intervals_and_energy) ... ok
+test_overlapping_cameras_cover_partial_edges (test_simulator.ResourceAndWorkInvariants.test_overlapping_cameras_cover_partial_edges) ... ok
+test_preparation_communication_and_airborne_wait_use_distinct_power (test_simulator.ResourceAndWorkInvariants.test_preparation_communication_and_airborne_wait_use_distinct_power) ... ok
+test_seed_and_event_reproduction (test_simulator.ResourceAndWorkInvariants.test_seed_and_event_reproduction) ... ok
+test_work_and_continuation (test_simulator.ResourceAndWorkInvariants.test_work_and_continuation) ... ok
+test_zero_physically_available_aircraft_is_infeasible (test_simulator.ResourceAndWorkInvariants.test_zero_physically_available_aircraft_is_infeasible) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.223s
+
+OK

@@ -1,0 +1,24 @@
+{
+  "checked_at_utc": "2026-12-20T09:18:53.797985+00:00",
+  "checks": {
+    "local_links": 131,
+    "link_anchors": 9,
+    "historical_stage_sections_exact_except_links": 3,
+    "stage12_locked_input_hashes": 15,
+    "archived_donor_payload_hashes": 72,
+    "archived_stage13_prediction_hashes": 300
+  },
+  "latex": "Parsed by Pandoc, with included tables and figure.",
+  "pdf": "Compiled six pages with Typst and visually inspected.",
+  "unit_tests": {
+    "gpu_environment": {
+      "discovered": 26,
+      "passed": 25,
+      "skipped_for_cpu_environment": 1
+    },
+    "cpu_h1_audit_recheck": {
+      "passed": 2,
+      "includes_gpu_skip": "test_pixel_collisions"
+    }
+  }
+}

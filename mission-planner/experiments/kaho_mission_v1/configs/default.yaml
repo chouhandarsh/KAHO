@@ -1,0 +1,61 @@
+# All lengths are metres, time seconds, power watts, and energy joules.
+area_m: [2000, 2000]
+grid_shape: [2, 2]          # columns, rows; four operational grids
+base_m: [1000, 1000]
+camera_footprint_m: [100, 100]   # cross-track width, along-track length
+cross_overlap: 0.20
+along_overlap: 0.20
+survey_speed_mps: 5
+travel_speed_mps: 10
+turn_90_s: 2               # stationary yaw per turn through 90 degrees
+observation_dwell_s: 5     # stationary supplemental view at a marked building
+status_report_s: 0        # optional telemetry before scanning; no model payload
+airborne_wait_s: 0        # optional entry hold before scanning
+deadline_s: 5400           # last survey observation; return can end later
+endurance_s: 1800          # energy of this many seconds at survey power
+safety_fraction: 0.20    # minimum energy at landing as a fraction of full capacity
+power_w:
+  survey: 150
+  travel: 180
+  hover: 150
+  turn: 150
+  communication: 160      # inclusive of flight power during the transmission
+  waiting: 150           # airborne holding; grounded queue is de-energized
+initial_active: 4
+physical_fleet: 6
+service:
+  mode: swap             # swap or direct charge
+  swap_bays: 2
+  chargers: 2
+  spare_packs: 2          # initially charged packs in addition to one per UAV
+  swap_s: 600            # fixed time in ground servicing bay
+  charge_s: 600          # fixed time occupying a charger
+  turnaround_s: 0        # additional ground checks after charging/swapping
+buildings:
+  layout: uniform        # uniform, mixed, clustered
+  density_per_km2: 600
+  mixed_multipliers: [0.35, 0.75, 1.25, 1.65]
+  cluster_sigma_m: 160
+  clusters: 6
+  uniform_fraction: 0.20
+  followup_probability: 0.08
+master_seed: 12210
+pilots:
+  replicates: 30
+  settings:
+    default: {}
+    deadline_30: {deadline_s: 1800}
+    deadline_60: {deadline_s: 3600}
+    deadline_120: {deadline_s: 7200}
+    endurance_20: {endurance_s: 1200}
+    endurance_40: {endurance_s: 2400}
+    service_05: {service: {swap_s: 300, charge_s: 300}}
+    service_20: {service: {swap_s: 1200, charge_s: 1200}}
+    low_work: {buildings: {density_per_km2: 200}}
+    high_work: {buildings: {density_per_km2: 1000}}
+    mixed: {buildings: {layout: mixed}}
+    clustered: {buildings: {layout: clustered}}
+    fleet_04: {physical_fleet: 4}
+    fleet_05: {physical_fleet: 5}
+    fleet_07: {physical_fleet: 7}
+    direct_charge: {service: {mode: charge}}

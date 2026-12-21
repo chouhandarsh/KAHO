@@ -1,0 +1,9 @@
+{
+  "split": "periodic",
+  "seeds": 30,
+  "newly_run": 30,
+  "policies": 60,
+  "wall_time_s": 17.687674899993,
+  "workers": 6,
+  "protocol_sha256": "97cda20fcb92553ea2350c18c2d026d87367ce34049f08ac2ab90b842b86fb6f"
+}

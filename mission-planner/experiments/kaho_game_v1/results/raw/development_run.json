@@ -1,0 +1,9 @@
+{
+  "split": "development",
+  "seeds": 180,
+  "newly_run": 180,
+  "policies": 1080,
+  "wall_time_s": 355.1590976000007,
+  "workers": 8,
+  "protocol_sha256": "97cda20fcb92553ea2350c18c2d026d87367ce34049f08ac2ab90b842b86fb6f"
+}

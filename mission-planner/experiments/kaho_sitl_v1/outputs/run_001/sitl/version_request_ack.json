@@ -1,0 +1,19 @@
+{
+  "connection": "tcp:127.0.0.1:5762",
+  "listener_pid": 16404,
+  "expected_system": 1,
+  "expected_component": 1,
+  "client_system": 246,
+  "client_component": 190,
+  "ack": {
+    "sender_system": 1,
+    "sender_component": 1,
+    "target_system": 246,
+    "target_component": 190,
+    "command": 512,
+    "result": 0,
+    "wall_delay_ms": 32.03110001049936
+  },
+  "flight_sw_version": 67633152,
+  "commands_sent": 1
+}

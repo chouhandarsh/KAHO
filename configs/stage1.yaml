@@ -1,0 +1,13 @@
+{
+  "manuscript": "C:/Users/darsh/Downloads/KAHO (13).pdf",
+  "sha256": "7afbfe9514cace3a221a9f80c462ba150af714ce563c49f93daec440f899582e",
+  "time_budget_minutes": 120,
+  "seeds": [1729, 2718, 31415],
+  "tile_px": 512,
+  "network_checks": {
+    "xview2": "https://xview2.org/download",
+    "yoo": "https://github.com/natureyoo/ContinualTTA_ObjectDetection",
+    "mirror": "https://huggingface.co/datasets/isp-uv-es/xview2-taco",
+    "initialization": "https://download.pytorch.org/models/fasterrcnn_resnet50_fpn_coco-258fb6c6.pth"
+  }
+}

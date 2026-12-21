@@ -1,0 +1,17 @@
+\begin{table*}[tbp]
+\centering\small
+\caption{Processing time in milliseconds over 30 warmed cycles. Full state decoding ends on CPU.}
+\label{tab:kaho-timing}
+\begin{tabular}{lrrr}
+\hline
+Operation & Q1 & Median & Q3 \\
+\hline
+Encode payload & 1.669 & 2.110 & 6.767 \\
+Decode payload & 1.832 & 1.994 & 8.542 \\
+Restore and verify & 2.387 & 2.775 & 17.088 \\
+Combined payload & 6.024 & 6.745 & 33.911 \\
+Encode full state & 184.266 & 207.739 & 567.801 \\
+Decode full state & 43.970 & 46.849 & 209.256 \\
+\hline
+\end{tabular}
+\end{table*}

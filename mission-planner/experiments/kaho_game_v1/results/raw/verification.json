@@ -1,0 +1,180 @@
+{
+  "tests": 12,
+  "controlled_cases": 9,
+  "held_out_missions": 320,
+  "periodic_paired_missions": 30,
+  "all_report_links_valid": true,
+  "core_and_phase2a_hashes_valid": true,
+  "identical_b5_b6_immediate_traces": 320,
+  "verified_trace_files": [
+    {
+      "file": "evaluation_default_22000_0_B6.jsonl.gz",
+      "sha256": "732fc4195062e3cdb146869171d131093321238c54560924f33c436e5a161aac",
+      "events": 8990
+    },
+    {
+      "file": "evaluation_default_22000_0_B1.jsonl.gz",
+      "sha256": "26a751d290a293ac3113b7ef69dd96e2b0c287075fd806e9e2d0aff69f6e8798",
+      "events": 8014
+    },
+    {
+      "file": "evaluation_default_22000_0_B2.jsonl.gz",
+      "sha256": "889f7c30c434a059c94533a2c62e47c0954ecaabe16a921b05ee874219032ec7",
+      "events": 8427
+    },
+    {
+      "file": "evaluation_default_22000_0_B3.jsonl.gz",
+      "sha256": "d7a60f20615fddb1615ab5c1abba4f7931a3d6561a474a45474407d69e6ad7b3",
+      "events": 8916
+    },
+    {
+      "file": "evaluation_low_uniform_22200_0_B6.jsonl.gz",
+      "sha256": "e18b6871bb2280b923d55afbc0a2e741c4672a146904a753ac07285593e1b862",
+      "events": 7515
+    },
+    {
+      "file": "evaluation_low_uniform_22200_0_B1.jsonl.gz",
+      "sha256": "0b56fb5a3d68995d8fa2f200c777aa22a3298879810d554e7bd19bd11fbb2da7",
+      "events": 7511
+    },
+    {
+      "file": "evaluation_low_uniform_22200_0_B2.jsonl.gz",
+      "sha256": "8724e141478229026c7e202f10538cb125ec78a8f9de7c6342d228b8870faeb4",
+      "events": 7529
+    },
+    {
+      "file": "evaluation_low_uniform_22200_0_B3.jsonl.gz",
+      "sha256": "a88b0ea5c6106cd66f7c7e3a1272d2e5309ebf0a58f05b8eb841344f2216c26f",
+      "events": 7721
+    },
+    {
+      "file": "evaluation_mixed_density_22400_0_B6.jsonl.gz",
+      "sha256": "e701147c8c91fb28e66459b8759caccf0b9dd8e0fffd7f57daf158355cfb4e17",
+      "events": 9397
+    },
+    {
+      "file": "evaluation_mixed_density_22400_0_B1.jsonl.gz",
+      "sha256": "5e84493996fb6ba84bd952c6f8f1adc8415d8041044fb8f4d817565d71d92b2c",
+      "events": 8602
+    },
+    {
+      "file": "evaluation_mixed_density_22400_0_B2.jsonl.gz",
+      "sha256": "e4cf31c8f7ea0e4567c7cd6544f696a738955d39fa7f025b2ac3172fb8911982",
+      "events": 8978
+    },
+    {
+      "file": "evaluation_mixed_density_22400_0_B3.jsonl.gz",
+      "sha256": "fa221bf33e7ced887863089b2c2d3b887a70e39b0dc9d278d371f86e02e96205",
+      "events": 9159
+    },
+    {
+      "file": "evaluation_clustered_22600_0_B6.jsonl.gz",
+      "sha256": "926a06a0236ade6e105b57ce6519286827189df5ad527353278608b273e0fa16",
+      "events": 9483
+    },
+    {
+      "file": "evaluation_clustered_22600_0_B1.jsonl.gz",
+      "sha256": "4a66a66c69215b86d09859a621452842d590b7bf22fb7f18b0a8fd0e3b426fe6",
+      "events": 8760
+    },
+    {
+      "file": "evaluation_clustered_22600_0_B2.jsonl.gz",
+      "sha256": "df2e32c5b1df635c143c27df7a627ca25087ee99b7f1bd448dcdc9d5e6ce589d",
+      "events": 9205
+    },
+    {
+      "file": "evaluation_clustered_22600_0_B3.jsonl.gz",
+      "sha256": "e394418940174ce3167df948aceb5cb54ff2abaaae25e0d43219bf7d826e47c4",
+      "events": 9264
+    },
+    {
+      "file": "evaluation_clustered_22600_0_B4.jsonl.gz",
+      "sha256": "8cf88871305b8101ab82d4dc47ed34fe3fc3c4e677ccd482db636620ab105b1d",
+      "events": 9274
+    },
+    {
+      "file": "evaluation_heterogeneous_22800_0_B6.jsonl.gz",
+      "sha256": "857e3492af37ec7f904f4fcc1dad4e4397d73ea13cca36dc3dea572a3f360129",
+      "events": 9301
+    },
+    {
+      "file": "evaluation_heterogeneous_22800_0_B1.jsonl.gz",
+      "sha256": "25b7fdf8d0a0678d471f0af2f4af79524fb40f82e2cb30aeb6cf1f56c59e5bf0",
+      "events": 8165
+    },
+    {
+      "file": "evaluation_heterogeneous_22800_0_B2.jsonl.gz",
+      "sha256": "a867c1c4da829b97200b2922bd06e900d5a07e807dc43a8f3bfa90e74e616787",
+      "events": 9042
+    },
+    {
+      "file": "evaluation_heterogeneous_22800_0_B3.jsonl.gz",
+      "sha256": "2ced860f608e37f46d73f41a5de2a3d516f71f6cd2f9ceb1919c53c2b38acbb3",
+      "events": 9246
+    },
+    {
+      "file": "evaluation_short_three_active_23000_0_B6.jsonl.gz",
+      "sha256": "37b681b8c2cb23c43e4b21d500a30f70d7ec5a5646904e1eed09408bff907fd3",
+      "events": 6121
+    },
+    {
+      "file": "evaluation_short_three_active_23000_0_B1.jsonl.gz",
+      "sha256": "92570241f3977bc20742369862aa214ae9317cbf9785a66b7242e2abf08cdeb4",
+      "events": 5820
+    },
+    {
+      "file": "evaluation_short_three_active_23000_0_B3.jsonl.gz",
+      "sha256": "058dd9a2f317a2ca778da2ef0edb82b34d50a8575cf8a9e01108fab0374e0b50",
+      "events": 6166
+    },
+    {
+      "file": "periodic_heterogeneous_22800_60_B6.jsonl.gz",
+      "sha256": "1b10cfdd05ab8d20e09f5b9b8128d7692e40962f2b037c3dd13a2beefb71cb78",
+      "events": 9287
+    }
+  ],
+  "figure_pairs": [
+    {
+      "png": "01_potential_iterations.png",
+      "png_sha256": "8b1388ea9a2b44fdc6883f8055f3bdaea2a3d661d62e9994b3bf28a64bbbfc56",
+      "pdf_sha256": "d41609cf30ed5ae0a5373e3db744ae4a73493435b73f977e3ee1ac07503241e3",
+      "dpi": 600,
+      "vector": true
+    },
+    {
+      "png": "02_workload_completion.png",
+      "png_sha256": "23f541088d297e9a43f0ef204370bec42319881e636f4d51f7fceea221bc8b66",
+      "pdf_sha256": "6672476671b72b11335402032babcb5459e3334eadbc6ecc4c0844090a94f5f6",
+      "dpi": 600,
+      "vector": true
+    },
+    {
+      "png": "03_optimality_gap.png",
+      "png_sha256": "b75a2bdcdec956069f73b8ba5592437fe5f74b1a6fd3a830b1f00a2402f7226e",
+      "pdf_sha256": "f7ff0a1079012f9a87982b894ce356d073244698229b6215c09b30664f484dfb",
+      "dpi": 600,
+      "vector": true
+    },
+    {
+      "png": "04_solver_runtime.png",
+      "png_sha256": "9a72f751302d5162f560366a8c714d93d3515b4fd8eee484fae234feb89f4c1a",
+      "pdf_sha256": "cfb43a9b6b3b237da1158c59d2e2bbff29a21abdad620122b028c6f1c36ad92f",
+      "dpi": 600,
+      "vector": true
+    },
+    {
+      "png": "05_remaining_workload.png",
+      "png_sha256": "4f9376fbf363dbadf7b960c24da8493af9028e50ce9a3707dc4463daf6aff20e",
+      "pdf_sha256": "cf5e770ba1008865266962660c599ec5874858e72b561372338a9c3329158f0d",
+      "dpi": 600,
+      "vector": true
+    },
+    {
+      "png": "06_geographical_reallocation.png",
+      "png_sha256": "0a287953e170b242f4eb4955392ddfb51e872e7f20b983fce2bb300855d6d7a0",
+      "pdf_sha256": "c06ff1cbaa9e4d358519e219d86bde290acf96b12b837bfdeb642c46f6910283",
+      "dpi": 600,
+      "vector": true
+    }
+  ]
+}

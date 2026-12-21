@@ -1,0 +1,19 @@
+test_exhaustive_masks_and_dynamic_program_agree (test_phase1.Certification.test_exhaustive_masks_and_dynamic_program_agree) ... ok
+test_zero_work_mission (test_phase1.Certification.test_zero_work_mission) ... ok
+test_g1_exact_count_and_empty_region (test_phase1.Equations.test_g1_exact_count_and_empty_region) ... ok
+test_g2_area_task_terms_and_grid_additivity (test_phase1.Equations.test_g2_area_task_terms_and_grid_additivity) ... ok
+test_g3_subtracts_each_cost_before_positive_part (test_phase1.Equations.test_g3_subtracts_each_cost_before_positive_part) ... ok
+test_g4_uses_rate_and_both_capacity_limits (test_phase1.Equations.test_g4_uses_rate_and_both_capacity_limits) ... ok
+test_g5_ceils_per_grid_and_flags_infeasibility (test_phase1.Equations.test_g5_ceils_per_grid_and_flags_infeasibility) ... ok
+test_clipped_grids_and_disjoint_boundary_assignment (test_phase1.Waypoints.test_clipped_grids_and_disjoint_boundary_assignment) ... ok
+test_deadline_is_survey_finish_and_return_is_separate (test_phase1.Waypoints.test_deadline_is_survey_finish_and_return_is_separate) ... ok
+test_infeasible_assignment_stops_without_spending_reserve (test_phase1.Waypoints.test_infeasible_assignment_stops_without_spending_reserve) ... ok
+test_safe_retreat_prefix_with_more_expensive_travel (test_phase1.Waypoints.test_safe_retreat_prefix_with_more_expensive_travel) ... ok
+test_seeded_buildings_and_all_categories_are_reproducible (test_phase1.Waypoints.test_seeded_buildings_and_all_categories_are_reproducible) ... ok
+test_turns_and_followup_detour_have_explicit_cost (test_phase1.Waypoints.test_turns_and_followup_detour_have_explicit_cost) ... ok
+test_waypoint_operations_coverage_and_battery_conservation (test_phase1.Waypoints.test_waypoint_operations_coverage_and_battery_conservation) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.466s
+
+OK

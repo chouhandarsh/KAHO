@@ -1,0 +1,135 @@
+{
+  "field": [
+    3
+  ],
+  "admitted": [
+    4,
+    5
+  ],
+  "horizon": 16.0,
+  "reference": 592.0,
+  "residual": [
+    [
+      1,
+      262.0
+    ],
+    [
+      2,
+      262.0
+    ]
+  ],
+  "actions": [
+    [
+      0
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      2
+    ]
+  ],
+  "players": [
+    {
+      "uid": 3,
+      "point": [
+        196.0,
+        297.0
+      ],
+      "battery_j": 31159.999999999996,
+      "queue": [],
+      "previous": null,
+      "entry": null,
+      "protected": [],
+      "live": null,
+      "live_end_s": null,
+      "block_cell": null,
+      "surveying": false
+    },
+    {
+      "uid": 4,
+      "point": [
+        200,
+        0
+      ],
+      "battery_j": 38000.0,
+      "queue": [],
+      "previous": null,
+      "entry": null,
+      "protected": [],
+      "live": null,
+      "live_end_s": null,
+      "block_cell": null,
+      "surveying": false
+    },
+    {
+      "uid": 5,
+      "point": [
+        200,
+        0
+      ],
+      "battery_j": 38000.0,
+      "queue": [],
+      "previous": null,
+      "entry": null,
+      "protected": [],
+      "live": null,
+      "live_end_s": null,
+      "block_cell": null,
+      "surveying": false
+    }
+  ],
+  "oracle": {
+    "best": [
+      0,
+      0,
+      2
+    ],
+    "phi": 0.017091017418874685,
+    "feasible": 3,
+    "equilibria": [
+      [
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        0
+      ]
+    ],
+    "worst_equilibrium_phi": 0.017091017418874685,
+    "deviations": 4,
+    "residual": 0.0,
+    "seconds": 0.0004528999998001382
+  },
+  "profiles": [
+    {
+      "actions": [
+        0,
+        0,
+        0
+      ],
+      "phi": 0.0
+    },
+    {
+      "actions": [
+        0,
+        0,
+        2
+      ],
+      "phi": 0.017091017418874685
+    },
+    {
+      "actions": [
+        0,
+        2,
+        0
+      ],
+      "phi": 0.017091017418874685
+    }
+  ]
+}

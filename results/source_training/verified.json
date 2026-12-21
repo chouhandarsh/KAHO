@@ -1,0 +1,17 @@
+{
+  "epoch": 6,
+  "building": {
+    "map50": 0.6170363687930461,
+    "map50_95": 0.28519193240188423,
+    "precision": 0.7521367521367521,
+    "recall": 0.5732899022801303,
+    "tp": 528,
+    "detections": 702
+  },
+  "sha256": "18d02b0ab323a887bf497f8c7e248f592132b37f6191aedd98df35c801e3062b",
+  "bytes": 44750657,
+  "identical_prediction_arrays": 180,
+  "frozen_backbone_verified": true,
+  "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "torch": "2.14.0+cu132"
+}

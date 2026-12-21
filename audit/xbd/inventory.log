@@ -1,0 +1,5 @@
+2026-12-18 15:58:12,547 Verified C:\Users\darsh\Downloads\test_images_labels_targets.tar (2786922308 bytes) SHA1 and SHA256
+2026-12-18 15:58:12,550 Verified C:\Users\darsh\Downloads\xview_geotransforms.json.tgz (495061 bytes) SHA1 and SHA256
+2026-12-18 15:58:41,472 Extracted and matched 1866 original PNGs and 1866 annotation files
+2026-12-18 16:00:16,040 Pre-split check {'pairs': 933, 'events': 10, 'hazard_types': 6, 'matching_geotransforms': 1866, 'shared_pixel_hash_groups': [], 'pairs_offset_over_half_pixel': 13, 'maximum_pair_offset_px': 1.4142135627068142, 'necessary_parents': 6, 'undersized_events': ['guatemala-volcano'], 'split_assigned': False}
+2026-12-18 16:00:16,041 STOP before splitting. Review undersized events and repeated pixels.

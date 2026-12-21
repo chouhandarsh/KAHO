@@ -1,0 +1,20 @@
+{
+  "connection": "tcp:127.0.0.1:5762",
+  "listener_pid": 16404,
+  "expected_process": "ArduRover.exe",
+  "system_id": 1,
+  "component_id": 1,
+  "message_counts": {
+    "ATTITUDE": 16,
+    "GLOBAL_POSITION_INT": 16,
+    "GPS_RAW_INT": 16,
+    "HEARTBEAT": 9,
+    "SYSTEM_TIME": 16,
+    "SYS_STATUS": 16
+  },
+  "wall_s": 9.71718239999609,
+  "commands_sent": 0,
+  "sensor_frames": 0,
+  "observed_sim_armed": true,
+  "classification": "SITL telemetry audit"
+}

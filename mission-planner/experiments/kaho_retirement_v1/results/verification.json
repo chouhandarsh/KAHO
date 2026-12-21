@@ -1,0 +1,29 @@
+{
+  "metrics_rows": 2070,
+  "event_streams": 1770,
+  "audited_events": 10007478,
+  "regenerated_default_final_seed": 31000,
+  "byte_identical_policy_replays": {
+    "Fixed-20-KAHO": "274412e2558a3dee948fbc79c372c7fad1968f8fef02949dba21deee29f91808",
+    "Fixed-25-KAHO": "1ac25ee0a7c27a50acc8b25ec5c80d0365e02c9dbb391d777f61abee6cc0e893",
+    "Fixed-30-KAHO": "94fe7f1c4bcc3c0ebeeddc40631cf2e4ae534ad0d5c450c2c65897f15d1500e4",
+    "Dynamic-NoKT": "3ccb00bf16210888acb6a6a11eec110e52595caab1c78b947f9fd581dec5f44c",
+    "Dynamic-FullModel": "9cdb64b9a9d11f0f418d9637d8d941acd1e4f7380a0a5fa0cb9fa5c50bd1af2c",
+    "Dynamic-KAHO": "c5d83da3061432f395ffebeb30772f79e6588bbf7d53f65d0d11896caabc0ab3",
+    "Fixed-20-NoKT": "d37373d611c82e27d008ec8b17d3f5c3b385ac1da00345152e937091c38fa09c",
+    "Fixed-25-NoKT": "d3bba7ff81849d69b7023e181648500b54df2306a243df52f60497b1760df33c",
+    "Fixed-30-NoKT": "1da612c65e9957490c843a929300ca18de4ded1ee47d36959e9e1a3e2f591692"
+  },
+  "passed_phase0_development_reproductions": 30,
+  "energy_safety_violations": 0,
+  "executed_late_tasks": 0,
+  "figure_pairs": 7,
+  "dpi": 600,
+  "files_sha256": {
+    "raw/missions.csv": "25747647ee9b06982c47fad0b3b6f41c51aac28161cf7fc42fb73a54348a9856",
+    "raw/landings.csv": "a0c6bb2acd5d6d85e8303724ec0a49f198989833edd23fc41b4c5c4b72b74cb7",
+    "raw/interruptions.csv": "7c54bba0dcad9dfe79f744cae416439cdfee1678af41457d034188d4f1777afd",
+    "summary.csv": "7a784dffe64807a39f79ecae1e09fe7a2ee7a6cea548154d18a59149408c1912",
+    "paired_differences.csv": "bb9835ac3f144951976223f54de4afa75bdfa6d4aa5ef484b71e5cbe6c80979a"
+  }
+}

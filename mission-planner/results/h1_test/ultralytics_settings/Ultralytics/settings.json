@@ -1,0 +1,19 @@
+{
+  "settings_version": "0.0.8",
+  "datasets_dir": "D:\\IITP\\kaho\\datasets",
+  "weights_dir": "weights",
+  "runs_dir": "runs",
+  "uuid": "09620a9a1556aba6ee9f62da61c52fbc27c3fd55a179e3d0472f182e7beeb80d",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "mlflow": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": true
+}

@@ -1,0 +1,367 @@
+{
+  "config": {
+    "area_m": [
+      100,
+      900
+    ],
+    "grid_shape": [
+      1,
+      1
+    ],
+    "base_m": [
+      50.0,
+      0
+    ],
+    "camera_footprint_m": [
+      100,
+      100
+    ],
+    "cross_overlap": 0.0,
+    "along_overlap": 0.0,
+    "survey_speed_mps": 5,
+    "travel_speed_mps": 10,
+    "turn_90_s": 0.0,
+    "observation_dwell_s": 65.0,
+    "status_report_s": 0,
+    "airborne_wait_s": 0,
+    "deadline_s": 700.0,
+    "endurance_s": 500.0,
+    "safety_fraction": 0.2,
+    "power_w": {
+      "survey": 100.0,
+      "travel": 100.0,
+      "hover": 100.0,
+      "turn": 100.0,
+      "communication": 100.0,
+      "waiting": 100.0
+    },
+    "initial_active": 3,
+    "physical_fleet": 4,
+    "service": {
+      "mode": "charge",
+      "swap_bays": 2,
+      "chargers": 1,
+      "spare_packs": 0,
+      "swap_s": 600,
+      "charge_s": 30,
+      "turnaround_s": 0
+    },
+    "buildings": {
+      "layout": "uniform",
+      "density_per_km2": 0,
+      "mixed_multipliers": [
+        0.35,
+        0.75,
+        1.25,
+        1.65
+      ],
+      "cluster_sigma_m": 160,
+      "clusters": 6,
+      "uniform_fraction": 0.2,
+      "followup_probability": 0.08
+    },
+    "master_seed": 12210
+  },
+  "initial": {
+    "1": [
+      1,
+      2,
+      3
+    ]
+  },
+  "field_helpers": true,
+  "directives": {},
+  "nearest_feasible": true,
+  "initial_charge_j": {
+    "1": 19000.0
+  },
+  "revocations": [],
+  "grids": [
+    {
+      "id": 1,
+      "bounds": [
+        0.0,
+        0.0,
+        100.0,
+        900.0
+      ]
+    }
+  ],
+  "cells": [
+    {
+      "id": "G1:0:0",
+      "grid": 1,
+      "column": 0,
+      "row": 0,
+      "bounds": [
+        0.0,
+        0.0,
+        100.0,
+        100.0
+      ],
+      "center": [
+        50.0,
+        50.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G1:0:1",
+      "grid": 1,
+      "column": 0,
+      "row": 1,
+      "bounds": [
+        0.0,
+        100.0,
+        100.0,
+        200.0
+      ],
+      "center": [
+        50.0,
+        150.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G1:0:2",
+      "grid": 1,
+      "column": 0,
+      "row": 2,
+      "bounds": [
+        0.0,
+        200.0,
+        100.0,
+        300.0
+      ],
+      "center": [
+        50.0,
+        250.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G1:0:3",
+      "grid": 1,
+      "column": 0,
+      "row": 3,
+      "bounds": [
+        0.0,
+        300.0,
+        100.0,
+        400.0
+      ],
+      "center": [
+        50.0,
+        350.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G1:0:4",
+      "grid": 1,
+      "column": 0,
+      "row": 4,
+      "bounds": [
+        0.0,
+        400.0,
+        100.0,
+        500.0
+      ],
+      "center": [
+        50.0,
+        450.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G1:0:5",
+      "grid": 1,
+      "column": 0,
+      "row": 5,
+      "bounds": [
+        0.0,
+        500.0,
+        100.0,
+        600.0
+      ],
+      "center": [
+        50.0,
+        550.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G1:0:6",
+      "grid": 1,
+      "column": 0,
+      "row": 6,
+      "bounds": [
+        0.0,
+        600.0,
+        100.0,
+        700.0
+      ],
+      "center": [
+        50.0,
+        650.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G1:0:7",
+      "grid": 1,
+      "column": 0,
+      "row": 7,
+      "bounds": [
+        0.0,
+        700.0,
+        100.0,
+        800.0
+      ],
+      "center": [
+        50.0,
+        750.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G1:0:8",
+      "grid": 1,
+      "column": 0,
+      "row": 8,
+      "bounds": [
+        0.0,
+        800.0,
+        100.0,
+        900.0
+      ],
+      "center": [
+        50.0,
+        850.0
+      ],
+      "area_m2": 10000.0
+    }
+  ],
+  "buildings": [
+    {
+      "id": 1,
+      "point": [
+        50.0,
+        50.0
+      ],
+      "followup": true
+    }
+  ],
+  "tasks": [
+    {
+      "id": "G1:0:0",
+      "grid": 1,
+      "cell": "G1:0:0",
+      "kind": "coverage",
+      "point": [
+        50.0,
+        50.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G1:0:1",
+      "grid": 1,
+      "cell": "G1:0:1",
+      "kind": "coverage",
+      "point": [
+        50.0,
+        150.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G1:0:2",
+      "grid": 1,
+      "cell": "G1:0:2",
+      "kind": "coverage",
+      "point": [
+        50.0,
+        250.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G1:0:3",
+      "grid": 1,
+      "cell": "G1:0:3",
+      "kind": "coverage",
+      "point": [
+        50.0,
+        350.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G1:0:4",
+      "grid": 1,
+      "cell": "G1:0:4",
+      "kind": "coverage",
+      "point": [
+        50.0,
+        450.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G1:0:5",
+      "grid": 1,
+      "cell": "G1:0:5",
+      "kind": "coverage",
+      "point": [
+        50.0,
+        550.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G1:0:6",
+      "grid": 1,
+      "cell": "G1:0:6",
+      "kind": "coverage",
+      "point": [
+        50.0,
+        650.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G1:0:7",
+      "grid": 1,
+      "cell": "G1:0:7",
+      "kind": "coverage",
+      "point": [
+        50.0,
+        750.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G1:0:8",
+      "grid": 1,
+      "cell": "G1:0:8",
+      "kind": "coverage",
+      "point": [
+        50.0,
+        850.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "B1",
+      "grid": 1,
+      "cell": "G1:0:0",
+      "kind": "followup",
+      "point": [
+        50.0,
+        50.0
+      ],
+      "weight_wu": 65.0
+    }
+  ]
+}

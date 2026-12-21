@@ -1,0 +1,383 @@
+{
+  "gpu": {
+    "locked_inputs": {
+      "results/h1_validation/PROTOCOL.md": "a4bb82ebe9ba8490774d263283ff2c099a8b68dfea4b39ebf391e2967cef2063",
+      "results/h1_validation/calibration.json": "6e95a65736100aeb0802a20b486bc0c2e79dfbaffeb36b54c9498f2090b14413",
+      "results/h1_validation/results.csv": "61b1e8a834e61bb323d1e6dd7b947a73a24b1605a83234875704264c9ac3a65f",
+      "results/h1_validation/intervals.csv": "e67510c5991292f1ef9fd0adecf11e7d20d03aa1a081fee3dc4249680f07676c",
+      "configs/05_source.yaml": "212f6ad5f722a21695768f09d311dd431c1cd28dbd1b9fc475636b46a72a99af",
+      "configs/06_tta.yaml": "71529beec5d2a932688e69a0a8e331d42d259166969986886fd10166226c87d6",
+      "configs/11_h1.yaml": "21cdbce462c2eb75e67b601c0abceade1e36e21629a164cf7a7be50c3d67b244",
+      "configs/12_validation.yaml": "8112d9efd5ff6d3c7fbd75ae01c91a95cc543ffc8ca5e28d7188727b681152d6",
+      "results/h1/locked_parents.csv": "1d33a4fbb12f897ce5296b5471c1ee4977ad5543db4b5ae3afa05aadf84f019b",
+      "results/h1/checkpoints.csv": "1fdc30110d30f33ced757102a5f8968ef90e4549e0f06458526a22b97dc748ef",
+      "results/h1/h0.npz": "94bf8c059aa859cc6049829920d82e13412b28670b15804b35482fabbe660d78",
+      "scripts/12_analysis.py": "f879f0af8d621029bc137160df5b9183466696b4747ac3eeeddfe5d29e3b6fbf",
+      "scripts/kaho_similarity.py": "03f6a51fc1c706383ed3902c4b729002e1c2da2a11e73f1188a637afa6238c13",
+      "scripts/kaho_source.py": "2c1c785f843f9e38306b4fe24cd2fec3a24f7c001a6dc4883b257058219935c4",
+      "scripts/kaho_tta.py": "485088920f9a2216400c03fc86e395b1afdd6f04eb23a6c3db4378d1597ad087"
+    },
+    "frozen_protocol_sha256": "a4bb82ebe9ba8490774d263283ff2c099a8b68dfea4b39ebf391e2967cef2063",
+    "config_sha256": "1000a61026957071efa9dcd170df22ec0be3a294ee9eb56815d75bf9b91c0099",
+    "test_parents": 115,
+    "test_tiles": 460,
+    "geographic_groups": 94,
+    "exact_source_test_tile_overlap": 0,
+    "exact_descriptor_test_tile_overlap": 0,
+    "payload_count": 24,
+    "source_descriptor_originals": 254,
+    "fresh_model_blocks": 150,
+    "exact_archive_prediction_blocks": 150,
+    "device": "NVIDIA GeForce RTX 5050 Laptop GPU",
+    "torch": "2.14.0+cu132",
+    "ultralytics": "8.4.233",
+    "cuda": "13.2",
+    "deterministic": true,
+    "precision": "FP32",
+    "source_classes": {
+      "0": "building"
+    },
+    "frozen_scores_sha256": "19d3ab6c15064f9ba648c3df88341e05a3347948ab44f42eedb5d98180add48b",
+    "all_base_parameters_and_named_buffers_unchanged": true,
+    "exact_adapter_restore": true
+  },
+  "measurement": {
+    "draws": 2000,
+    "seed": 12017,
+    "geographic_groups": {
+      "hurricane-harvey-north": 25,
+      "hurricane-harvey-south": 9,
+      "hurricane-matthew": 9,
+      "hurricane-michael": 33,
+      "mexico-earthquake": 9,
+      "palu-tsunami": 9
+    },
+    "exact_unit_weight_score_checks": 150,
+    "duplicate_tile_reference_checks": [
+      {
+        "target": "hurricane-harvey-north",
+        "model": "source",
+        "order": 0,
+        "draw": 1,
+        "expanded_tiles": 104,
+        "matched": true
+      },
+      {
+        "target": "hurricane-harvey-north",
+        "model": "source",
+        "order": 0,
+        "draw": 2,
+        "expanded_tiles": 104,
+        "matched": true
+      },
+      {
+        "target": "hurricane-harvey-north",
+        "model": "hurricane-harvey-north",
+        "order": 1729,
+        "draw": 1,
+        "expanded_tiles": 104,
+        "matched": true
+      },
+      {
+        "target": "hurricane-harvey-north",
+        "model": "hurricane-harvey-north",
+        "order": 1729,
+        "draw": 2,
+        "expanded_tiles": 104,
+        "matched": true
+      },
+      {
+        "target": "hurricane-harvey-south",
+        "model": "source",
+        "order": 0,
+        "draw": 1,
+        "expanded_tiles": 36,
+        "matched": true
+      },
+      {
+        "target": "hurricane-harvey-south",
+        "model": "source",
+        "order": 0,
+        "draw": 2,
+        "expanded_tiles": 36,
+        "matched": true
+      },
+      {
+        "target": "hurricane-harvey-south",
+        "model": "hurricane-harvey-south",
+        "order": 1729,
+        "draw": 1,
+        "expanded_tiles": 36,
+        "matched": true
+      },
+      {
+        "target": "hurricane-harvey-south",
+        "model": "hurricane-harvey-south",
+        "order": 1729,
+        "draw": 2,
+        "expanded_tiles": 36,
+        "matched": true
+      },
+      {
+        "target": "hurricane-matthew",
+        "model": "source",
+        "order": 0,
+        "draw": 1,
+        "expanded_tiles": 60,
+        "matched": true
+      },
+      {
+        "target": "hurricane-matthew",
+        "model": "source",
+        "order": 0,
+        "draw": 2,
+        "expanded_tiles": 44,
+        "matched": true
+      },
+      {
+        "target": "hurricane-matthew",
+        "model": "hurricane-matthew",
+        "order": 1729,
+        "draw": 1,
+        "expanded_tiles": 60,
+        "matched": true
+      },
+      {
+        "target": "hurricane-matthew",
+        "model": "hurricane-matthew",
+        "order": 1729,
+        "draw": 2,
+        "expanded_tiles": 44,
+        "matched": true
+      },
+      {
+        "target": "hurricane-michael",
+        "model": "source",
+        "order": 0,
+        "draw": 1,
+        "expanded_tiles": 184,
+        "matched": true
+      },
+      {
+        "target": "hurricane-michael",
+        "model": "source",
+        "order": 0,
+        "draw": 2,
+        "expanded_tiles": 204,
+        "matched": true
+      },
+      {
+        "target": "hurricane-michael",
+        "model": "hurricane-michael",
+        "order": 1729,
+        "draw": 1,
+        "expanded_tiles": 184,
+        "matched": true
+      },
+      {
+        "target": "hurricane-michael",
+        "model": "hurricane-michael",
+        "order": 1729,
+        "draw": 2,
+        "expanded_tiles": 204,
+        "matched": true
+      },
+      {
+        "target": "mexico-earthquake",
+        "model": "source",
+        "order": 0,
+        "draw": 1,
+        "expanded_tiles": 40,
+        "matched": true
+      },
+      {
+        "target": "mexico-earthquake",
+        "model": "source",
+        "order": 0,
+        "draw": 2,
+        "expanded_tiles": 44,
+        "matched": true
+      },
+      {
+        "target": "mexico-earthquake",
+        "model": "mexico-earthquake",
+        "order": 1729,
+        "draw": 1,
+        "expanded_tiles": 40,
+        "matched": true
+      },
+      {
+        "target": "mexico-earthquake",
+        "model": "mexico-earthquake",
+        "order": 1729,
+        "draw": 2,
+        "expanded_tiles": 44,
+        "matched": true
+      },
+      {
+        "target": "palu-tsunami",
+        "model": "source",
+        "order": 0,
+        "draw": 1,
+        "expanded_tiles": 52,
+        "matched": true
+      },
+      {
+        "target": "palu-tsunami",
+        "model": "source",
+        "order": 0,
+        "draw": 2,
+        "expanded_tiles": 56,
+        "matched": true
+      },
+      {
+        "target": "palu-tsunami",
+        "model": "palu-tsunami",
+        "order": 1729,
+        "draw": 1,
+        "expanded_tiles": 52,
+        "matched": true
+      },
+      {
+        "target": "palu-tsunami",
+        "model": "palu-tsunami",
+        "order": 1729,
+        "draw": 2,
+        "expanded_tiles": 56,
+        "matched": true
+      }
+    ],
+    "thresholds": [
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.8999999999999999,
+      0.95
+    ],
+    "label_sha_checks": 460,
+    "frozen_scores_sha256": "19d3ab6c15064f9ba648c3df88341e05a3347948ab44f42eedb5d98180add48b"
+  },
+  "secondary": {
+    "payload_hashes_and_orders_verified": 72,
+    "duration_archive_sha256": "374d0d53e49ae8b8144f4cebc2fe1c8f89ad2db4edd28f0de1b586d259eff063",
+    "primary_AP_agreement_blocks": 144,
+    "early_external_prediction_hashes": 252,
+    "verified_spans": 42,
+    "deletion_decisions": 384,
+    "deletion_top_donor_changes": 14
+  },
+  "verified_at_utc": "2026-12-20T07:31:29.552625+00:00",
+  "split_geometry": {
+    "originals_checked": 933,
+    "exact_prior_id_overlap": 0,
+    "exact_cross_role_pixel_overlap": 0,
+    "cross_role_footprint_envelope_overlap": 0,
+    "counts": {
+      "test/VAL": 115,
+      "test/ADAPT": 48,
+      "test/TEST": 115,
+      "test/DESC_B": 48,
+      "validation/TEST": 48,
+      "validation/VAL": 49,
+      "validation/ADAPT": 16,
+      "validation/DESC_B": 16
+    }
+  },
+  "frozen_stage12_lock_sha256": "7e1bd4215e76466ff80c5b341a687916b9e6f4bff5665e36793ef39644363a7e",
+  "read_only_reference_manifest_sha256": "3207a21dc4b61fa3d6a569b3ae8d4e1683b33dfc37914d66cfa676e1ae1469cc",
+  "tile_manifest_sha256": "f771c6b97d7d74fec544ee7272d08953d45fe3fb93b9745b813b7828e3dc156c",
+  "source_checkpoint_sha256": "18d02b0ab323a887bf497f8c7e248f592132b37f6191aedd98df35c801e3062b",
+  "run_001_direct_reference_count": 150,
+  "maximum_reference_metric_absolute_error": 0.0,
+  "source_result_original_sha256": "9e633017f86b6dfbd5f0c9e37f4cfb010e39e497a6367dc5fb2b48680d82b943",
+  "ap300_reference": {
+    "source_blocks": [
+      "hurricane-harvey-north",
+      "hurricane-harvey-south",
+      "hurricane-matthew",
+      "hurricane-michael",
+      "mexico-earthquake",
+      "palu-tsunami"
+    ],
+    "independent_evaluator": "pycocotools.COCOeval",
+    "max_dets": 300
+  },
+  "alternate_encoder": {
+    "descriptor_checkpoint_sha256": "29dae68ac5028cedac1f396333ac89cd9c74232691155243d70d9a1c16cdb24e",
+    "embeddings_sha256": "316ff21559ce0a85fe99fe5ceb746c9ecea770080f226722e581b8cdfc26238b",
+    "parents": 128,
+    "dimension": 896,
+    "checkpoint_version": "8.4.155",
+    "detector_head_used": false
+  },
+  "scripts_sha256": {
+    "analyze.py": "0dda3148784612824b062eb1d6d6351c8b7ae41f4365fb8d4e5fac63f0f8200e",
+    "cap300.py": "66f77da3d0811c43249f0b7382410eda0daed9ed5bc190667930fef02e6d7e79",
+    "descriptor_checks.py": "93539165aa8e0c27ed91bb2995949a623415794c570f50b13117ad320ea6dbea",
+    "figures.py": "d10dd47d09d5970661f7e13b129d3e551562cee8ed4bc7e7b4a30282ac0f31ac",
+    "gpu.py": "93ca9eb312407f1c7506e5229b12721d2d0785fabff69a5e6bebf9a736f3a3f9",
+    "inputs.py": "b6100bf43d716adef87db6a997f1d620590f0006a3dcee421d03c6fb874dabf0",
+    "measure.py": "7bff4d06ec4b6ce2a53cf4000f46f2c997ad0fc116717c17c8e939e0489caf96",
+    "report.py": "217702ba055041a50bc0ccfbad16707d7e024e9580321f23df772cbbab98162b",
+    "sensitivity.py": "fd50b956faa10aa17441277652cd9240f952c6c0c8896ba4b1f03b4ec205a47f"
+  },
+  "figures": [
+    {
+      "name": "01_compatibility_vs_gain",
+      "png_sha256": "a704b2ee69b87e5bb59242de7455b5b65320a2a23b3a5ebb68011545042f461d",
+      "pdf_sha256": "c481851569cfc64dd26aa045303f6f4ef5e95b974b43fc5ff448787ee65b2ea6",
+      "pdf_vector_paths": 278
+    },
+    {
+      "name": "02_donor_target_matrices",
+      "png_sha256": "616e9472a476312a8e43dc342a47dc0bbdef32316cc8aeeae91bbaea40c9cd54",
+      "pdf_sha256": "d5409ed61c8aa714736b8ce00611d8389225f04f879cf570aead84e799e88832",
+      "pdf_vector_paths": 1089
+    },
+    {
+      "name": "03_per_target_ranking",
+      "png_sha256": "279e0ae43755aa91cba0ce324f16c6aeb00705f92cc8ecb0251cffbb8e49241e",
+      "pdf_sha256": "793cc3e0539543b3c0b26c158f472e4abd910de1e8757af34ab2b9ce22bea851",
+      "pdf_vector_paths": 51
+    },
+    {
+      "name": "04_policy_comparison",
+      "png_sha256": "38c882eebe35640e635975076c0180fdcff57a9b02c8102fc468a4c2364ef36a",
+      "pdf_sha256": "3a85c3706a01021aea4ca2983160ab6e093a01f47bd84b1f1d9cd54e76ebaf36",
+      "pdf_vector_paths": 101
+    },
+    {
+      "name": "05_transfer_outcomes",
+      "png_sha256": "b83ad67b403b4878591b0500c5c6b245e25778dd0159052131a0213082526003",
+      "pdf_sha256": "241396bea4123535aa9b9e6e0f052259a4bfc7da3afc2350a9cdd27420b18b5e",
+      "pdf_vector_paths": 24
+    },
+    {
+      "name": "06_threshold_acceptance",
+      "png_sha256": "8917533e18bcc89d0aa5e35350d04487fe2d0e17b32f292253a6149ed640e200",
+      "pdf_sha256": "3e85dfe704678093a3e4059f690d0d9da8532bcd0671fd670322486266aabe96",
+      "pdf_vector_paths": 35
+    },
+    {
+      "name": "07_sensitivity",
+      "png_sha256": "fa99b74369fb6d5c7f7a6d8636733e7c2fc299df8263dd2ac385dc4f4d9877e8",
+      "pdf_sha256": "547df29f5ef7269d83d7fa27fb0f4e0a3af944e11f6820a112725a8d6166b23c",
+      "pdf_vector_paths": 148
+    }
+  ],
+  "platform": "Windows-10-10.0.26300-SP0",
+  "cpu_python": "3.11.9",
+  "software": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.1",
+    "numba": "0.68.0",
+    "matplotlib": "3.11.2",
+    "pymupdf": "1.28.2",
+    "scikit-learn": "1.9.1"
+  }
+}

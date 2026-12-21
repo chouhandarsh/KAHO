@@ -1,0 +1,10 @@
+﻿{
+  "pins": {
+    "results/h1_audit/proposed_parents.csv":"1d33a4fbb12f897ce5296b5471c1ee4977ad5543db4b5ae3afa05aadf84f019b",
+    "results/h1_audit/pixels.csv":"6d68bd77bf2ad5c74189858a61c0a1dc70f02f8567ea58e9a6a499dad2f345f2",
+    "checkpoints/tta/source_stats.pt":"d7c5f697f4b1da8c256889d43cad1d09656651ee9587343aca9dd1d384da4d73",
+    "configs/06_tta.yaml":"71529beec5d2a932688e69a0a8e331d42d259166969986886fd10166226c87d6"
+  },
+  "primary_step":8,"save_steps":[2,4,8],"epsilon":0.000001,"diagnostic_tau":896,
+  "near_zero":0.000001
+}

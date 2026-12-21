@@ -1,0 +1,19 @@
+{
+  "classification": "historical xBD reproduction",
+  "seed_orders": [
+    1729,
+    2718,
+    31415
+  ],
+  "independent_acquisitions": 1,
+  "parents": 12,
+  "frames": 46,
+  "model_updates": {
+    "conventional": 36,
+    "kaho": 36,
+    "uninterrupted": 36
+  },
+  "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "labels_not_provided_to_adaptation": true,
+  "precision_when_no_detections": "undefined"
+}

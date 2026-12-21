@@ -1,0 +1,10 @@
+﻿{
+  "seed":1729,
+  "source":"socal-fire",
+  "previous_target":"hurricane-florence",
+  "min_domains":8,
+  "split_event":"hurricane-harvey",
+  "split_latitude":29.725,
+  "validation_events":["midwest-flooding","santa-rosa-wildfire"],
+  "roles":["ADAPT","DESC_B","VAL","TEST"]
+}

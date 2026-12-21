@@ -1,0 +1,20 @@
+{
+  "test_parents": 115,
+  "test_tiles": 460,
+  "geographic_groups": 94,
+  "exact_source_test_tile_overlap": 0,
+  "exact_descriptor_test_tile_overlap": 0,
+  "evaluated_model_blocks": 150,
+  "donor_rows": 252,
+  "label_source": "xBD clipped footprints",
+  "descriptor_dimension": 896,
+  "source_descriptor_n": 254,
+  "eps": 1e-06,
+  "tau": 896,
+  "validation_threshold": 0.09604061945329001,
+  "protocol_sha256": "b6efdec83c78b431d8eb0635b1d4bf51cf2ab5bb34fcffef8ef63f4202529240",
+  "completed_utc": "2026-12-19T18:13:21.823260+00:00",
+  "evidence": "frozen satellite prediction replay",
+  "archived_live_return_or_camera_timing": false,
+  "raw_index": "D:\\IITP\\kaho\\results\\h1_test\\tiles.csv"
+}

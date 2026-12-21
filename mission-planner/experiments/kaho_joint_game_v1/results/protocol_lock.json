@@ -1,0 +1,22 @@
+{
+  "protocol_sha256": "8670807ec09b19e21dfc6ebaec2467532a130c80717823907391f254eaae98dd",
+  "phase2b_source_sha256": {
+    "src/design.py": "b1b447f86ff9695a8ee3030c147bb66866fe02bb962669eb269328615ef937e9",
+    "src/forecast_game.py": "a4b12ba3aeefed7e9c0adcbbe4e187658066e05880044cda9e81a5979f1accf4",
+    "src/game_bridge.py": "7b633ef21575b4d3ba9616d854d6438f5e70f98b46586a95e87c292cf2a0bb32",
+    "src/game_mission.py": "50c7fc9dda10477c95a8866aa22e778ca35e3e2461612e9e1affa9578ccde338",
+    "src/mission_study.py": "f0d09cd010ec19ce01094c756d43dacc17c62f2e159d833ec5830e92a606f4a3",
+    "src/solver.py": "32f58542ac1875cb6e834905ff383949d9c884b817b1e28b0146e51166356135",
+    "src/study.py": "9ca781e17a1da49bb8980f43dc73a70e576b25c6db50df0ef0110dc001178479"
+  },
+  "sources": {
+    "joint_bridge.py": "920cec45323c0866ee551769ae5a08043ce28cc9fb041371b25484e8a81ecbbd",
+    "joint_design.py": "439f72cf62eb31dde558b220503e4f078454df5bb560c53229c66c594d629ee8",
+    "joint_mission.py": "cd0e43649a842f8c98f2dc7e28d7bbb3d8bb83e7d07775fd703a942900036ccc",
+    "joint_study.py": "67653e90204bd559b652ad7932dd078f788c6364cb6adf66c63d82d9568e563e",
+    "recruitment.py": "461cee3d986daeb3bfb8e909469581c030c43b2c8ccbfbe3f31eaa2db11dbad2",
+    "route_projection.py": "cba926936d5d8555bab2cfcfad98105ebf5183bbffc146a5de796989e3bf7ffd",
+    "run_joint.py": "939a5d2f658acc89734f55e7a8a0dcd477b25a07dd053d4b76a31364abeee1c9"
+  },
+  "frozen_utc": "2026-12-21T07:45:41.222430+00:00"
+}

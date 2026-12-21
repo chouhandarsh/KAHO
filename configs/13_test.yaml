@@ -1,0 +1,5 @@
+﻿{
+ "lock_sha256":"7e1bd4215e76466ff80c5b341a687916b9e6f4bff5665e36793ef39644363a7e",
+ "targets":["hurricane-harvey-north","hurricane-harvey-south","hurricane-matthew","hurricane-michael","mexico-earthquake","palu-tsunami"],
+ "seeds":[1729,2718,31415],"step":8,"bootstrap_seed":12017,"draws":2000
+}

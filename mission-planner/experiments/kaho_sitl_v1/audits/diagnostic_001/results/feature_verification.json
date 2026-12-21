@@ -1,0 +1,29 @@
+{
+  "target_donor_originals": 128,
+  "exact_originals": 128,
+  "target_donor_max_error": 0.0,
+  "source_originals": 254,
+  "exact_source_originals": 254,
+  "source_max_error": 0.0,
+  "shapes": [
+    [
+      128,
+      64,
+      64
+    ],
+    [
+      256,
+      32,
+      32
+    ],
+    [
+      512,
+      16,
+      16
+    ]
+  ],
+  "feature_dimension": 896,
+  "input": "RGB CHW float32 divided by 255",
+  "bypass_invariant_under_install": true,
+  "restored_adapter_changes_unbypassed_features": true
+}

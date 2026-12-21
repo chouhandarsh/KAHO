@@ -1,0 +1,9 @@
+{
+  "payload_hashes_and_orders_verified": 72,
+  "duration_archive_sha256": "374d0d53e49ae8b8144f4cebc2fe1c8f89ad2db4edd28f0de1b586d259eff063",
+  "primary_AP_agreement_blocks": 144,
+  "early_external_prediction_hashes": 252,
+  "verified_spans": 42,
+  "deletion_decisions": 384,
+  "deletion_top_donor_changes": 14
+}

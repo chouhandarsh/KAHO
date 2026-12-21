@@ -1,0 +1,16 @@
+{
+  "verified_tiles": 460,
+  "verified_boxes": 14567,
+  "parent_scoped_ids": 13714,
+  "visual_audit_seed": 20261219,
+  "tiles_in_contact_sheet": 9,
+  "source": "xBD original footprint annotations",
+  "missing_source_uids": 0,
+  "persistent_cross_acquisition_identity_verified": false,
+  "conversion": {
+    "polygons": 13714,
+    "discarded_polygons": 0,
+    "split_polygons": 828,
+    "tiny_fragments": 113
+  }
+}

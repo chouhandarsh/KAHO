@@ -1,0 +1,8 @@
+{
+  "descriptor_checkpoint_sha256": "29dae68ac5028cedac1f396333ac89cd9c74232691155243d70d9a1c16cdb24e",
+  "embeddings_sha256": "316ff21559ce0a85fe99fe5ceb746c9ecea770080f226722e581b8cdfc26238b",
+  "parents": 128,
+  "dimension": 896,
+  "checkpoint_version": "8.4.155",
+  "detector_head_used": false
+}

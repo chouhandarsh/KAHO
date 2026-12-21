@@ -1,0 +1,27 @@
+{
+  "protocol_sha256": "97cda20fcb92553ea2350c18c2d026d87367ce34049f08ac2ab90b842b86fb6f",
+  "phase2a_source_sha256": {
+    "src/coverage.py": "c3b06b581573b66be1084fea885222952f43713ed0cef89d8aeacb8ae694f1d3",
+    "src/evidence.py": "d5b393adf572cdb760fd752568618d2c01aa40fedd3645e7e6c7f601e3495c86",
+    "src/helper_policy.py": "bb37b21acb5a68936a9492b2f6d4d0ac9da5e6599fe3c0f676e6851d16d676e3",
+    "src/legacy_replay.py": "509d9a06af60c67e39bd80a75c59f0444078b10cf4e471cda2e3666c2a2e3e4c",
+    "src/multi_mission.py": "0f28f20f2fd416937a19cd5efaabf8f9b34a6a1dc1ab7fce2ee55a003a813604",
+    "src/phase_bridge.py": "0197b3fc5dc35be161c467e2923231e9fe04da3d50b096590f314339afeabba4",
+    "src/plots.py": "a8919b70e3adb176499a9c28d408cbdbd4ea5325350be052aac8daa34c3a962f",
+    "src/run_multihelper.py": "1f3e922e3f562610a75fe9be3c50da8fd39d95745915faa764d79a37715f0543",
+    "src/scenarios.py": "790dc02314ec03c184c70c3614006c148aacd5820588d8a19a90eb532cc7525f",
+    "src/work_ledger.py": "368400425c111bb93325581f04c7f125a5ed8ae69e4ca7a97b1ad32222f65ff7",
+    "tests/test_multihelper.py": "92fb0980db2ecaf74eb25a539ce1d0b37ab356b0c669b7e4aba29452bd5b5c45"
+  },
+  "source_sha256": {
+    "src/design.py": "b1b447f86ff9695a8ee3030c147bb66866fe02bb962669eb269328615ef937e9",
+    "src/forecast_game.py": "a4b12ba3aeefed7e9c0adcbbe4e187658066e05880044cda9e81a5979f1accf4",
+    "src/game_bridge.py": "7b633ef21575b4d3ba9616d854d6438f5e70f98b46586a95e87c292cf2a0bb32",
+    "src/game_mission.py": "50c7fc9dda10477c95a8866aa22e778ca35e3e2461612e9e1affa9578ccde338",
+    "src/mission_study.py": "f0d09cd010ec19ce01094c756d43dacc17c62f2e159d833ec5830e92a606f4a3",
+    "src/solver.py": "32f58542ac1875cb6e834905ff383949d9c884b817b1e28b0146e51166356135",
+    "src/study.py": "9ca781e17a1da49bb8980f43dc73a70e576b25c6db50df0ef0110dc001178479"
+  },
+  "frozen_utc": "2026-12-21T06:54:29.439740+00:00",
+  "python": "3.11.9"
+}

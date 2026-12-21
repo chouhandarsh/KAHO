@@ -1,0 +1,49 @@
+{
+  "tests": 8,
+  "heldout_missions": 160,
+  "paired_policies": 7,
+  "g_f_trace_pairs_equal": 160,
+  "b_c_trace_pairs_equal": 160,
+  "verified_event_archives": 44,
+  "figure_pairs": [
+    {
+      "name": "01_potential_by_iteration",
+      "png_sha256": "54a76a5068bfb3411907a1bd370d480f974c2f9f3b09af0bf4f46437a5d825dd",
+      "pdf_sha256": "6c6f2a66a0ba542094fa40eb7992046b2bd587814e21dcd9e0503d28e1938d17",
+      "dpi": 600
+    },
+    {
+      "name": "02_workload_by_policy",
+      "png_sha256": "c796d386a46e910ebd2369e6dcbe56c5f042a91a32f1af2754f65ef3180340af",
+      "pdf_sha256": "a018d148d99c4dba30f052296cdf809e2a2f67e9d4e92d9b0bb44eaa0bc147c6",
+      "dpi": 600
+    },
+    {
+      "name": "03_multiplayer_opportunities",
+      "png_sha256": "92354c9e9520d67521b5ed8edaae0f38aa3f765037eb4bdc14e103baeca324ee",
+      "pdf_sha256": "b12308587132bbd6dbb68350f1fe9de284be1df406e45565681ba1b1bae25307",
+      "dpi": 600
+    },
+    {
+      "name": "04_game_vs_marginal_greedy",
+      "png_sha256": "b7c1cad2eaaf65595b518819ad4cd93bac830d77c0d6d1f44518f1d89f5aef7b",
+      "pdf_sha256": "26a3003c5e16c485b9c071e28d5d9db2585dcf72dbb72d33d37def9c298d1589",
+      "dpi": 600
+    },
+    {
+      "name": "05_recruitment_and_shortages",
+      "png_sha256": "2d87fede5963de45edf3178e471998dbfa9ccee7fbd535db5cb8e0ad8e0a4ab2",
+      "pdf_sha256": "950fe5ef16e1aaff1550d6d2b729e62f4c4e80f8f8d59e4ba029eee17f251655",
+      "dpi": 600
+    },
+    {
+      "name": "06_equilibrium_gaps",
+      "png_sha256": "7f70a4be893cb2ca71755f24e1ce89987f8b54e1f3bc1be177e0334fbff71b57",
+      "pdf_sha256": "2e9ab557aadaed6c69ec22d34a78854fbe5fdd91799921a1b513b34b1dc3052d",
+      "dpi": 600
+    }
+  ],
+  "protocol_valid": true,
+  "phase2b_hashes_valid": true,
+  "report_links_valid": true
+}

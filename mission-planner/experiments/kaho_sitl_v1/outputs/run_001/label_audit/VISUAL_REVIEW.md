@@ -1,0 +1,3 @@
+# Visual sample
+
+Reviewed the nine panels in `contact_sheet.png` after the split was frozen. Sampled Harvey boxes follow roof footprints or tile-edge fragments. The Michael and Harvey background examples contain no exported boxes. The sampled Matthew background has a broad black padding region. Dense Mexico and Palu tiles show overlapping and clipped footprints, with 310 boxes in the densest example. These observations support retaining the original clipping and detection-cap caveats. No labels, splits or detector settings were changed. Appearance alone cannot confirm every damaged or obscured footprint is a visible building.

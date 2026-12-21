@@ -1,0 +1,76 @@
+{
+  "ADAPT": {
+    "parents": 24,
+    "components": 20,
+    "tiles": 96
+  },
+  "DESC_B": {
+    "parents": 32,
+    "components": 32,
+    "tiles": 128
+  },
+  "SOURCE_VAL": {
+    "parents": 46,
+    "components": 39,
+    "polygons": 868,
+    "discarded_polygons": 0,
+    "split_polygons": 51,
+    "positive_parents": 25,
+    "boxes": 921,
+    "empty_tiles": 113,
+    "tiles": 180,
+    "tiny_fragments": 9,
+    "blank_excluded": 4
+  },
+  "STREAM": {
+    "parents": 12,
+    "components": 12,
+    "polygons": 280,
+    "discarded_polygons": 0,
+    "split_polygons": 19,
+    "positive_parents": 12,
+    "boxes": 299,
+    "empty_tiles": 18,
+    "tiles": 46,
+    "blank_excluded": 2,
+    "tiny_fragments": 2
+  },
+  "TEST": {
+    "parents": 24,
+    "components": 23,
+    "positive_parents": 20,
+    "boxes": 331,
+    "empty_tiles": 45,
+    "tiles": 94,
+    "polygons": 318,
+    "discarded_polygons": 0,
+    "split_polygons": 13,
+    "tiny_fragments": 7,
+    "blank_excluded": 2
+  },
+  "TRAIN": {
+    "parents": 261,
+    "components": 190,
+    "positive_parents": 134,
+    "boxes": 3662,
+    "empty_tiles": 702,
+    "tiles": 1030,
+    "polygons": 3404,
+    "discarded_polygons": 0,
+    "split_polygons": 246,
+    "tiny_fragments": 32,
+    "blank_excluded": 14
+  },
+  "VAL": {
+    "parents": 10,
+    "components": 9,
+    "polygons": 137,
+    "discarded_polygons": 0,
+    "split_polygons": 8,
+    "positive_parents": 10,
+    "boxes": 145,
+    "empty_tiles": 17,
+    "tiles": 40,
+    "tiny_fragments": 1
+  }
+}

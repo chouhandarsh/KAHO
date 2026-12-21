@@ -1,0 +1,38 @@
+development_seeds: [0, 1, 2]
+final_seed_start: 31000
+final_seed_count: 30
+bootstrap_seed: 181921
+bootstrap_draws: 2000
+link:
+  bandwidth_mbps: 10.0
+  inclusive_upload_w: 160.0
+  setup_latency_s: 0.0
+  serialization_scale: 1.0
+  availability: true
+  drop_probability: 0.0
+  failed_fraction: 0.25
+  cached_every_tasks: 0
+  channel_seed: 418
+# Every non-default experiment changes only the fields shown.
+scenarios:
+  default: {group: all}
+  bandwidth_0p1: {group: dynamic, link: {bandwidth_mbps: 0.1}}
+  bandwidth_0p5: {group: dynamic, link: {bandwidth_mbps: 0.5}}
+  bandwidth_1: {group: dynamic, link: {bandwidth_mbps: 1.0}}
+  bandwidth_5: {group: dynamic, link: {bandwidth_mbps: 5.0}}
+  bandwidth_20: {group: dynamic, link: {bandwidth_mbps: 20.0}}
+  endurance_20: {group: dynamic, phase0_setting: endurance_20}
+  endurance_40: {group: dynamic, phase0_setting: endurance_40}
+  deadline_60: {group: dynamic, phase0_setting: deadline_60}
+  deadline_120: {group: dynamic, phase0_setting: deadline_120}
+  low_work: {group: dynamic, phase0_setting: low_work}
+  high_work: {group: dynamic, phase0_setting: high_work}
+  mixed: {group: dynamic, phase0_setting: mixed}
+  clustered: {group: dynamic, phase0_setting: clustered}
+  service_05: {group: dynamic, phase0_setting: service_05}
+  direct_charge: {group: dynamic, phase0_setting: direct_charge}
+  cached_current: {group: dynamic, link: {cached_every_tasks: 1}}
+  no_link: {group: dynamic, link: {availability: false}}
+  packet_failure: {group: dynamic, link: {drop_probability: 0.25}}
+  zero_serialization: {group: dynamic, link: {serialization_scale: 0.0}}
+  latency_power: {group: dynamic, link: {setup_latency_s: 0.25, inclusive_upload_w: 200.0}}

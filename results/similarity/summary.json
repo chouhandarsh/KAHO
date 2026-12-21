@@ -1,0 +1,29 @@
+{
+  "matched_within_D": 124.38025068448353,
+  "matched_cross_D": 1106.0233557798654,
+  "matched_D_ratio": 8.892274695486218,
+  "matched_within_K": 0.8704018382037733,
+  "matched_cross_K": 0.29546926242932015,
+  "matched_K_gap": 0.5749325757744531,
+  "gap_percentiles_025_975": [
+    0.38990462030374196,
+    0.6542398188855418
+  ],
+  "bootstrap_mean_gap": 0.5392785316277707,
+  "n_bootstrap": 2000,
+  "matched_seeds_both_cross_lower": 3,
+  "mean_by_comparison": {
+    "A vs B": 0.8704018382037733,
+    "A vs Florence": 0.3352292211571625,
+    "B vs Florence": 0.2557093037014779
+  },
+  "max_single_dimension_fraction": 0.05594179472842604,
+  "max_floored_dimensions": 0,
+  "exploratory_control": {
+    "n": 16,
+    "california": 0.7328845366160067,
+    "florence": 0.8063442939334541,
+    "cross": 0.20476567769604223,
+    "all_cross_below_both": 3
+  }
+}

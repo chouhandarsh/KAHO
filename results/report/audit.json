@@ -1,0 +1,11 @@
+{
+  "rows_rescored": {
+    "SOURCE_VAL": 1,
+    "TEST": 12,
+    "STREAM": 54
+  },
+  "matched_donor_detections": 7813,
+  "source_sha256": "18d02b0ab323a887bf497f8c7e248f592132b37f6191aedd98df35c801e3062b",
+  "verified_payloads": 9,
+  "manifest_sha256": "e5def0bae3f955b795b81c6b8322fc7c6f669227a9e05985509c348417c22600"
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "seed": 1729,
+    "last_frozen": 43.93498516082764,
+    "last_adapted": 32.044403076171875,
+    "min_trigger_ratio": 9.606105647926823,
+    "clipped_steps": 24,
+    "last_ema_before": 3.335836944753683
+  },
+  {
+    "seed": 2718,
+    "last_frozen": 44.618120193481445,
+    "last_adapted": 32.43905258178711,
+    "min_trigger_ratio": 10.378151007106073,
+    "clipped_steps": 24,
+    "last_ema_before": 3.1257062574788623
+  },
+  {
+    "seed": 31415,
+    "last_frozen": 44.43813991546631,
+    "last_adapted": 33.08960723876953,
+    "min_trigger_ratio": 9.929174834810782,
+    "clipped_steps": 24,
+    "last_ema_before": 3.3325635610567463
+  }
+]

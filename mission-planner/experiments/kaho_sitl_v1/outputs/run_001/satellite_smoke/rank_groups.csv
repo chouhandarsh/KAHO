@@ -1,0 +1,3 @@
+site,target,handoff,receiver,donors,rho,score_ties,outcome_ties,top_K_ties
+hurricane-harvey,hurricane-harvey-south,hurricane-harvey-south/step8/order1729,fresh,3,0.5,0,0,1
+hurricane-harvey,hurricane-harvey-south,hurricane-harvey-south/step8/order1729,adapted,3,0.5,0,0,1

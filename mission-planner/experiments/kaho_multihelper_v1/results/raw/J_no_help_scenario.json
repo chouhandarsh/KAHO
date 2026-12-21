@@ -1,0 +1,762 @@
+{
+  "config": {
+    "area_m": [
+      500,
+      400
+    ],
+    "grid_shape": [
+      5,
+      1
+    ],
+    "base_m": [
+      250,
+      50
+    ],
+    "camera_footprint_m": [
+      100,
+      100
+    ],
+    "cross_overlap": 0.0,
+    "along_overlap": 0.0,
+    "survey_speed_mps": 5,
+    "travel_speed_mps": 10,
+    "turn_90_s": 0.0,
+    "observation_dwell_s": 10.0,
+    "status_report_s": 0,
+    "airborne_wait_s": 0,
+    "deadline_s": 700.0,
+    "endurance_s": 1000.0,
+    "safety_fraction": 0.2,
+    "power_w": {
+      "survey": 100.0,
+      "travel": 100.0,
+      "hover": 100.0,
+      "turn": 100.0,
+      "communication": 100.0,
+      "waiting": 100.0
+    },
+    "initial_active": 5,
+    "physical_fleet": 5,
+    "service": {
+      "mode": "charge",
+      "swap_bays": 2,
+      "chargers": 1,
+      "spare_packs": 0,
+      "swap_s": 600,
+      "charge_s": 30,
+      "turnaround_s": 0
+    },
+    "buildings": {
+      "layout": "uniform",
+      "density_per_km2": 0,
+      "mixed_multipliers": [
+        0.35,
+        0.75,
+        1.25,
+        1.65
+      ],
+      "cluster_sigma_m": 160,
+      "clusters": 6,
+      "uniform_fraction": 0.2,
+      "followup_probability": 0.08
+    },
+    "master_seed": 12210
+  },
+  "initial": {
+    "1": [
+      1
+    ],
+    "2": [
+      4
+    ],
+    "3": [
+      5
+    ],
+    "4": [
+      3
+    ],
+    "5": [
+      2
+    ]
+  },
+  "field_helpers": false,
+  "directives": {
+    "1": {
+      "grid": 5,
+      "first_cell": "G5:0:3"
+    }
+  },
+  "nearest_feasible": false,
+  "initial_charge_j": {},
+  "revocations": [],
+  "grids": [
+    {
+      "id": 1,
+      "bounds": [
+        0.0,
+        0.0,
+        100.0,
+        400.0
+      ]
+    },
+    {
+      "id": 2,
+      "bounds": [
+        100.0,
+        0.0,
+        200.0,
+        400.0
+      ]
+    },
+    {
+      "id": 3,
+      "bounds": [
+        200.0,
+        0.0,
+        300.0,
+        400.0
+      ]
+    },
+    {
+      "id": 4,
+      "bounds": [
+        300.0,
+        0.0,
+        400.0,
+        400.0
+      ]
+    },
+    {
+      "id": 5,
+      "bounds": [
+        400.0,
+        0.0,
+        500.0,
+        400.0
+      ]
+    }
+  ],
+  "cells": [
+    {
+      "id": "G1:0:0",
+      "grid": 1,
+      "column": 0,
+      "row": 0,
+      "bounds": [
+        0.0,
+        0.0,
+        100.0,
+        100.0
+      ],
+      "center": [
+        50.0,
+        50.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G1:0:1",
+      "grid": 1,
+      "column": 0,
+      "row": 1,
+      "bounds": [
+        0.0,
+        100.0,
+        100.0,
+        200.0
+      ],
+      "center": [
+        50.0,
+        150.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G1:0:2",
+      "grid": 1,
+      "column": 0,
+      "row": 2,
+      "bounds": [
+        0.0,
+        200.0,
+        100.0,
+        300.0
+      ],
+      "center": [
+        50.0,
+        250.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G1:0:3",
+      "grid": 1,
+      "column": 0,
+      "row": 3,
+      "bounds": [
+        0.0,
+        300.0,
+        100.0,
+        400.0
+      ],
+      "center": [
+        50.0,
+        350.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G2:0:0",
+      "grid": 2,
+      "column": 0,
+      "row": 0,
+      "bounds": [
+        100.0,
+        0.0,
+        200.0,
+        100.0
+      ],
+      "center": [
+        150.0,
+        50.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G2:0:1",
+      "grid": 2,
+      "column": 0,
+      "row": 1,
+      "bounds": [
+        100.0,
+        100.0,
+        200.0,
+        200.0
+      ],
+      "center": [
+        150.0,
+        150.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G2:0:2",
+      "grid": 2,
+      "column": 0,
+      "row": 2,
+      "bounds": [
+        100.0,
+        200.0,
+        200.0,
+        300.0
+      ],
+      "center": [
+        150.0,
+        250.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G2:0:3",
+      "grid": 2,
+      "column": 0,
+      "row": 3,
+      "bounds": [
+        100.0,
+        300.0,
+        200.0,
+        400.0
+      ],
+      "center": [
+        150.0,
+        350.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G3:0:0",
+      "grid": 3,
+      "column": 0,
+      "row": 0,
+      "bounds": [
+        200.0,
+        0.0,
+        300.0,
+        100.0
+      ],
+      "center": [
+        250.0,
+        50.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G3:0:1",
+      "grid": 3,
+      "column": 0,
+      "row": 1,
+      "bounds": [
+        200.0,
+        100.0,
+        300.0,
+        200.0
+      ],
+      "center": [
+        250.0,
+        150.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G3:0:2",
+      "grid": 3,
+      "column": 0,
+      "row": 2,
+      "bounds": [
+        200.0,
+        200.0,
+        300.0,
+        300.0
+      ],
+      "center": [
+        250.0,
+        250.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G3:0:3",
+      "grid": 3,
+      "column": 0,
+      "row": 3,
+      "bounds": [
+        200.0,
+        300.0,
+        300.0,
+        400.0
+      ],
+      "center": [
+        250.0,
+        350.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G4:0:0",
+      "grid": 4,
+      "column": 0,
+      "row": 0,
+      "bounds": [
+        300.0,
+        0.0,
+        400.0,
+        100.0
+      ],
+      "center": [
+        350.0,
+        50.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G4:0:1",
+      "grid": 4,
+      "column": 0,
+      "row": 1,
+      "bounds": [
+        300.0,
+        100.0,
+        400.0,
+        200.0
+      ],
+      "center": [
+        350.0,
+        150.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G4:0:2",
+      "grid": 4,
+      "column": 0,
+      "row": 2,
+      "bounds": [
+        300.0,
+        200.0,
+        400.0,
+        300.0
+      ],
+      "center": [
+        350.0,
+        250.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G4:0:3",
+      "grid": 4,
+      "column": 0,
+      "row": 3,
+      "bounds": [
+        300.0,
+        300.0,
+        400.0,
+        400.0
+      ],
+      "center": [
+        350.0,
+        350.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G5:0:0",
+      "grid": 5,
+      "column": 0,
+      "row": 0,
+      "bounds": [
+        400.0,
+        0.0,
+        500.0,
+        100.0
+      ],
+      "center": [
+        450.0,
+        50.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G5:0:1",
+      "grid": 5,
+      "column": 0,
+      "row": 1,
+      "bounds": [
+        400.0,
+        100.0,
+        500.0,
+        200.0
+      ],
+      "center": [
+        450.0,
+        150.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G5:0:2",
+      "grid": 5,
+      "column": 0,
+      "row": 2,
+      "bounds": [
+        400.0,
+        200.0,
+        500.0,
+        300.0
+      ],
+      "center": [
+        450.0,
+        250.0
+      ],
+      "area_m2": 10000.0
+    },
+    {
+      "id": "G5:0:3",
+      "grid": 5,
+      "column": 0,
+      "row": 3,
+      "bounds": [
+        400.0,
+        300.0,
+        500.0,
+        400.0
+      ],
+      "center": [
+        450.0,
+        350.0
+      ],
+      "area_m2": 10000.0
+    }
+  ],
+  "buildings": [
+    {
+      "id": 1,
+      "point": [
+        450.0,
+        50.0
+      ],
+      "followup": true
+    },
+    {
+      "id": 2,
+      "point": [
+        450.0,
+        150.0
+      ],
+      "followup": true
+    },
+    {
+      "id": 3,
+      "point": [
+        450.0,
+        250.0
+      ],
+      "followup": true
+    }
+  ],
+  "tasks": [
+    {
+      "id": "G1:0:0",
+      "grid": 1,
+      "cell": "G1:0:0",
+      "kind": "coverage",
+      "point": [
+        50.0,
+        50.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G1:0:1",
+      "grid": 1,
+      "cell": "G1:0:1",
+      "kind": "coverage",
+      "point": [
+        50.0,
+        150.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G1:0:2",
+      "grid": 1,
+      "cell": "G1:0:2",
+      "kind": "coverage",
+      "point": [
+        50.0,
+        250.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G1:0:3",
+      "grid": 1,
+      "cell": "G1:0:3",
+      "kind": "coverage",
+      "point": [
+        50.0,
+        350.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G2:0:0",
+      "grid": 2,
+      "cell": "G2:0:0",
+      "kind": "coverage",
+      "point": [
+        150.0,
+        50.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G2:0:1",
+      "grid": 2,
+      "cell": "G2:0:1",
+      "kind": "coverage",
+      "point": [
+        150.0,
+        150.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G2:0:2",
+      "grid": 2,
+      "cell": "G2:0:2",
+      "kind": "coverage",
+      "point": [
+        150.0,
+        250.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G2:0:3",
+      "grid": 2,
+      "cell": "G2:0:3",
+      "kind": "coverage",
+      "point": [
+        150.0,
+        350.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G3:0:0",
+      "grid": 3,
+      "cell": "G3:0:0",
+      "kind": "coverage",
+      "point": [
+        250.0,
+        50.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G3:0:1",
+      "grid": 3,
+      "cell": "G3:0:1",
+      "kind": "coverage",
+      "point": [
+        250.0,
+        150.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G3:0:2",
+      "grid": 3,
+      "cell": "G3:0:2",
+      "kind": "coverage",
+      "point": [
+        250.0,
+        250.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G3:0:3",
+      "grid": 3,
+      "cell": "G3:0:3",
+      "kind": "coverage",
+      "point": [
+        250.0,
+        350.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G4:0:0",
+      "grid": 4,
+      "cell": "G4:0:0",
+      "kind": "coverage",
+      "point": [
+        350.0,
+        50.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G4:0:1",
+      "grid": 4,
+      "cell": "G4:0:1",
+      "kind": "coverage",
+      "point": [
+        350.0,
+        150.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G4:0:2",
+      "grid": 4,
+      "cell": "G4:0:2",
+      "kind": "coverage",
+      "point": [
+        350.0,
+        250.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G4:0:3",
+      "grid": 4,
+      "cell": "G4:0:3",
+      "kind": "coverage",
+      "point": [
+        350.0,
+        350.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G5:0:0",
+      "grid": 5,
+      "cell": "G5:0:0",
+      "kind": "coverage",
+      "point": [
+        450.0,
+        50.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G5:0:1",
+      "grid": 5,
+      "cell": "G5:0:1",
+      "kind": "coverage",
+      "point": [
+        450.0,
+        150.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G5:0:2",
+      "grid": 5,
+      "cell": "G5:0:2",
+      "kind": "coverage",
+      "point": [
+        450.0,
+        250.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "G5:0:3",
+      "grid": 5,
+      "cell": "G5:0:3",
+      "kind": "coverage",
+      "point": [
+        450.0,
+        350.0
+      ],
+      "weight_wu": 20.0
+    },
+    {
+      "id": "B1",
+      "grid": 5,
+      "cell": "G5:0:0",
+      "kind": "followup",
+      "point": [
+        450.0,
+        50.0
+      ],
+      "weight_wu": 10.0
+    },
+    {
+      "id": "B2",
+      "grid": 5,
+      "cell": "G5:0:1",
+      "kind": "followup",
+      "point": [
+        450.0,
+        150.0
+      ],
+      "weight_wu": 10.0
+    },
+    {
+      "id": "B3",
+      "grid": 5,
+      "cell": "G5:0:2",
+      "kind": "followup",
+      "point": [
+        450.0,
+        250.0
+      ],
+      "weight_wu": 10.0
+    }
+  ]
+}

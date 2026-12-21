@@ -1,0 +1,11 @@
+[
+  {
+    "setting": "limited_service",
+    "seed": 42800,
+    "trace": "floor_limited_service_42800_G.json.gz",
+    "sha256": "d623eb720cc13ef54e4161671bd6dda9f37549489c3b64c73e8d7f12b5c42c51",
+    "policies": [
+      "G"
+    ]
+  }
+]

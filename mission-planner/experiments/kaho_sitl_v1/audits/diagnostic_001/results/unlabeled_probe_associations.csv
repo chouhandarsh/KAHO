@@ -1,0 +1,3 @@
+indicator,estimate,lower,upper,sites,finite_replicates,defined_groups
+favorable_discrepancy_change,0.17261904761904762,-0.22619047619047622,0.5656249999999993,5,2000,18
+confident_foreground_count_change,0.38272647383963804,0.03402393214517969,0.6850565316276339,5,2000,11

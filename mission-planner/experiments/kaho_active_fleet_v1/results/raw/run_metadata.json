@@ -1,0 +1,58 @@
+{
+  "config": {
+    "region_m": [
+      1000,
+      1000
+    ],
+    "grid_side_m": 500,
+    "base_m": [
+      500,
+      500
+    ],
+    "survey_speed_mps": 5,
+    "travel_speed_mps": 10,
+    "strip_spacing_m": 50,
+    "scan_axis": "y",
+    "survey_power_w": 150,
+    "travel_power_w": 180,
+    "battery_endurance_s": 1800,
+    "safety_fraction": 0.2,
+    "deadline_s": 3600,
+    "setup_s": 0,
+    "turn_90_s": 2,
+    "followup_s": 5,
+    "followup_probability": 0.2,
+    "upload_s": 0,
+    "upload_power_w": 150,
+    "building_density_per_km2": {
+      "low": 100,
+      "medium": 600,
+      "high": 1800,
+      "mixed": [
+        100,
+        600,
+        1200,
+        1800
+      ],
+      "clustered": 900
+    },
+    "cluster_count": 5,
+    "cluster_sigma_m": 65,
+    "cluster_uniform_fraction": 0.2,
+    "master_seed": 12020,
+    "random_seeds": 30,
+    "exhaustive_strip_limit": 12
+  },
+  "config_sha256": "e8f54006764e52fd740cd9dc507f6bc814958d4a2d8205881d242ce43eed7b29",
+  "code_sha256": {
+    "environment.py": "a322183aa8845392f8b02b614bbd7b17d9f67e8f68ab78d94d558606a0969ea4",
+    "equations.py": "55a7d3e68c17b524d65d144f352b96267b15b1b594adc33ec16ecd5e5ee7a12c",
+    "fleet.py": "d05b34868d936c0de75cef4c3d7501c8555d43afc60844c960b256a819cdeb32",
+    "routes.py": "f11889ac254e5836e424a59f6c0ccc472fd2d70a17e05babf022d956921fae4e",
+    "run.py": "d589ac774d19c75f6aaf0819c14e4a1d972ba204d29fa7946d144e036ffd541a"
+  },
+  "manuscript_main_tex_sha256": "9ca9f21be31d451c617c2d0319a198229334eaf12fcf3ef208f07381e3282689",
+  "python": "3.11.9",
+  "numpy": "2.3.5",
+  "platform": "Windows-10-10.0.26300-SP0"
+}

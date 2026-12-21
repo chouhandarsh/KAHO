@@ -1,0 +1,21 @@
+{
+  "checkpoint": "~/.cache/huggingface/hub/models--dronefreak--visdrone-yolov8s/snapshots/1aca1d6caa332a2f0f797bb1cdbf8b9aa9af9a9e/best.pt",
+  "sha256": "29dae68ac5028cedac1f396333ac89cd9c74232691155243d70d9a1c16cdb24e",
+  "extra_library_dir": "~/AppData/Local/Programs/Python/Python311/Lib/site-packages",
+  "source_event": "socal-fire",
+  "source_catalog": "103001008513F200",
+  "target_event": "hurricane-florence",
+  "target_catalog": "1050010012411600",
+  "partition_seed": 20261218,
+  "source_group_n": 150,
+  "descriptor_n": 32,
+  "panel_seeds": [1729, 2718, 31415],
+  "bootstrap_seed": 99117,
+  "bootstrap_reps": 2000,
+  "batch_parents": 2,
+  "tile_size": 512,
+  "backbone_layers": [4, 6, 9],
+  "feature_dim": 896,
+  "eps": 0.000001,
+  "tau": 896.0
+}

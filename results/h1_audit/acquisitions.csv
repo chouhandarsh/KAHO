@@ -1,0 +1,18 @@
+event,hazard,catalog,sensor,parents,groups,complete_singletons,blank_quadrants,status
+guatemala-volcano,volcano,104001003E575F00,WORLDVIEW03_VNIR,5,5,5,0,too few groups
+hurricane-florence,flooding,10500100123A5000,GEOEYE01,6,6,6,0,previous target
+hurricane-florence,flooding,1050010012411600,GEOEYE01,102,96,89,4,previous target
+hurricane-harvey,flooding,105001000B95E100,GEOEYE01,108,100,92,2,candidate
+hurricane-matthew,wind,103001005E6EF000,WORLDVIEW02,6,6,6,0,too few groups
+hurricane-matthew,wind,103001005E8D5E00,WORLDVIEW02,15,14,13,0,too few groups
+hurricane-matthew,wind,103001005F15AA00,WORLDVIEW02,9,9,9,0,too few groups
+hurricane-matthew,wind,10400100233B1C00,WORLDVIEW03_VNIR,3,2,1,0,too few groups
+hurricane-matthew,wind,104001002437EF00,WORLDVIEW03_VNIR,40,34,30,0,candidate
+hurricane-michael,wind,105001001292E000,GEOEYE01,98,82,67,4,candidate
+mexico-earthquake,earthquake,1030010072469D00,WORLDVIEW02,38,35,32,0,candidate
+midwest-flooding,flooding,104001004BC65000,WORLDVIEW03_VNIR,55,48,41,4,candidate
+midwest-flooding,flooding,104001004C36A300,WORLDVIEW03_VNIR,11,11,11,0,too few groups
+midwest-flooding,flooding,1050010016812F00,GEOEYE01,14,14,14,0,too few groups
+palu-tsunami,tsunami,10300100841CB500,WORLDVIEW02,42,34,26,2,candidate
+santa-rosa-wildfire,fire,105001000C5D4200,GEOEYE01,74,62,48,10,candidate
+socal-fire,fire,103001008513F200,WORLDVIEW02,307,229,167,18,source

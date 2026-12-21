@@ -1,0 +1,1311 @@
+{
+  "competing_field_helpers": {
+    "full_snapshot": {
+      "field_trial": {
+        "potential": 0.38706140350877194,
+        "delta_work_wu": 10,
+        "delta_progress_wu_s": 65.0,
+        "workload_weighted_delta_k": 0,
+        "finished": {
+          "A1": {
+            "worker": "field_1",
+            "finish_s": 5.5,
+            "helper": true,
+            "delta_k": 0
+          }
+        },
+        "link": [],
+        "estimated_committed_energy_j": {
+          "field_1": 0.0
+        },
+        "remaining_cells": [
+          "B1"
+        ],
+        "enumerated_profiles": [
+          {
+            "actions": {
+              "field_1": "withdraw",
+              "field_2": "withdraw"
+            },
+            "potential": 0.0,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "field_1": "withdraw",
+              "field_2": "second_to_A"
+            },
+            "potential": 0.3815789473684211,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "field_1": "first_to_A",
+              "field_2": "withdraw"
+            },
+            "potential": 0.38706140350877194,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "field_1": "first_to_A",
+              "field_2": "second_to_A"
+            },
+            "feasible": false,
+            "reason": "cell committed to more than one route"
+          },
+          {
+            "actions": {
+              "field_1": "first_to_B",
+              "field_2": "withdraw"
+            },
+            "potential": 0.3532894736842105,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "field_1": "first_to_B",
+              "field_2": "second_to_A"
+            },
+            "potential": 0.7348684210526316,
+            "feasible": true
+          }
+        ],
+        "accepted": [
+          {
+            "worker": "field_1",
+            "action": "first_to_A",
+            "potential_before": 0.0,
+            "potential_after": 0.38706140350877194
+          }
+        ],
+        "locally_stable": true,
+        "stopping_reason": "no feasible strict unilateral improvement",
+        "optimum": 0.7348684210526316,
+        "global_gap": 0.3478070175438597,
+        "choices": {
+          "field_1": "first_to_A",
+          "field_2": "withdraw"
+        }
+      },
+      "reserve_options": {},
+      "field_trial_committed": false,
+      "residual_demand_wu": {
+        "B": 9.0
+      },
+      "joint_resolve": false,
+      "final": {
+        "potential": 0.38706140350877194,
+        "delta_work_wu": 10,
+        "delta_progress_wu_s": 65.0,
+        "workload_weighted_delta_k": 0,
+        "finished": {
+          "A1": {
+            "worker": "field_1",
+            "finish_s": 5.5,
+            "helper": true,
+            "delta_k": 0
+          }
+        },
+        "link": [],
+        "estimated_committed_energy_j": {
+          "field_1": 0.0
+        },
+        "remaining_cells": [
+          "B1"
+        ],
+        "enumerated_profiles": [
+          {
+            "actions": {
+              "field_1": "withdraw",
+              "field_2": "withdraw"
+            },
+            "potential": 0.0,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "field_1": "withdraw",
+              "field_2": "second_to_A"
+            },
+            "potential": 0.3815789473684211,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "field_1": "first_to_A",
+              "field_2": "withdraw"
+            },
+            "potential": 0.38706140350877194,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "field_1": "first_to_A",
+              "field_2": "second_to_A"
+            },
+            "feasible": false,
+            "reason": "cell committed to more than one route"
+          },
+          {
+            "actions": {
+              "field_1": "first_to_B",
+              "field_2": "withdraw"
+            },
+            "potential": 0.3532894736842105,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "field_1": "first_to_B",
+              "field_2": "second_to_A"
+            },
+            "potential": 0.7348684210526316,
+            "feasible": true
+          }
+        ],
+        "accepted": [
+          {
+            "worker": "field_1",
+            "action": "first_to_A",
+            "potential_before": 0.0,
+            "potential_after": 0.38706140350877194
+          }
+        ],
+        "locally_stable": true,
+        "stopping_reason": "no feasible strict unilateral improvement",
+        "optimum": 0.7348684210526316,
+        "global_gap": 0.3478070175438597,
+        "choices": {
+          "field_1": "first_to_A",
+          "field_2": "withdraw"
+        }
+      },
+      "retained_unfinished": [
+        "B1"
+      ]
+    },
+    "knowledge_removed_field": {
+      "potential": 0.38706140350877194,
+      "delta_work_wu": 10,
+      "delta_progress_wu_s": 65.0,
+      "workload_weighted_delta_k": 0,
+      "finished": {
+        "A1": {
+          "worker": "field_1",
+          "finish_s": 5.5,
+          "helper": true,
+          "delta_k": 0
+        }
+      },
+      "link": [],
+      "estimated_committed_energy_j": {
+        "field_1": 0.0
+      },
+      "remaining_cells": [
+        "B1"
+      ],
+      "enumerated_profiles": [
+        {
+          "actions": {
+            "field_1": "withdraw",
+            "field_2": "withdraw"
+          },
+          "potential": 0.0,
+          "feasible": true
+        },
+        {
+          "actions": {
+            "field_1": "withdraw",
+            "field_2": "second_to_A"
+          },
+          "potential": 0.3815789473684211,
+          "feasible": true
+        },
+        {
+          "actions": {
+            "field_1": "first_to_A",
+            "field_2": "withdraw"
+          },
+          "potential": 0.38706140350877194,
+          "feasible": true
+        },
+        {
+          "actions": {
+            "field_1": "first_to_A",
+            "field_2": "second_to_A"
+          },
+          "feasible": false,
+          "reason": "cell committed to more than one route"
+        },
+        {
+          "actions": {
+            "field_1": "first_to_B",
+            "field_2": "withdraw"
+          },
+          "potential": 0.3532894736842105,
+          "feasible": true
+        },
+        {
+          "actions": {
+            "field_1": "first_to_B",
+            "field_2": "second_to_A"
+          },
+          "potential": 0.7348684210526316,
+          "feasible": true
+        }
+      ],
+      "accepted": [
+        {
+          "worker": "field_1",
+          "action": "first_to_A",
+          "potential_before": 0.0,
+          "potential_after": 0.38706140350877194
+        }
+      ],
+      "locally_stable": true,
+      "stopping_reason": "no feasible strict unilateral improvement",
+      "optimum": 0.7348684210526316,
+      "global_gap": 0.3478070175438597,
+      "choices": {
+        "field_1": "first_to_A",
+        "field_2": "withdraw"
+      }
+    },
+    "own_only_field": {
+      "potential": 0.38706140350877194,
+      "delta_work_wu": 10,
+      "delta_progress_wu_s": 65.0,
+      "workload_weighted_delta_k": 0,
+      "finished": {
+        "A1": {
+          "worker": "field_1",
+          "finish_s": 5.5,
+          "helper": true,
+          "delta_k": 0
+        }
+      },
+      "link": [],
+      "estimated_committed_energy_j": {
+        "field_1": 0.0
+      },
+      "remaining_cells": [
+        "B1"
+      ],
+      "enumerated_profiles": [
+        {
+          "actions": {
+            "field_1": "withdraw",
+            "field_2": "withdraw"
+          },
+          "potential": 0.0,
+          "feasible": true
+        },
+        {
+          "actions": {
+            "field_1": "withdraw",
+            "field_2": "second_to_A"
+          },
+          "potential": 0.3815789473684211,
+          "feasible": true
+        },
+        {
+          "actions": {
+            "field_1": "first_to_A",
+            "field_2": "withdraw"
+          },
+          "potential": 0.38706140350877194,
+          "feasible": true
+        },
+        {
+          "actions": {
+            "field_1": "first_to_A",
+            "field_2": "second_to_A"
+          },
+          "feasible": false,
+          "reason": "cell committed to more than one route"
+        },
+        {
+          "actions": {
+            "field_1": "first_to_B",
+            "field_2": "withdraw"
+          },
+          "potential": 0.3532894736842105,
+          "feasible": true
+        },
+        {
+          "actions": {
+            "field_1": "first_to_B",
+            "field_2": "second_to_A"
+          },
+          "potential": 0.7348684210526316,
+          "feasible": true
+        }
+      ],
+      "accepted": [
+        {
+          "worker": "field_1",
+          "action": "first_to_A",
+          "potential_before": 0.0,
+          "potential_after": 0.38706140350877194
+        }
+      ],
+      "locally_stable": true,
+      "stopping_reason": "no feasible strict unilateral improvement",
+      "optimum": 0.7348684210526316,
+      "global_gap": 0.3478070175438597,
+      "choices": {
+        "field_1": "first_to_A",
+        "field_2": "withdraw"
+      }
+    }
+  },
+  "shared_link_and_reserve": {
+    "full_snapshot": {
+      "field_trial": {
+        "potential": 0.3527951515151515,
+        "delta_work_wu": 12,
+        "delta_progress_wu_s": 79.5896,
+        "workload_weighted_delta_k": 1.7399999999999998,
+        "finished": {
+          "A0": {
+            "worker": "incumbent",
+            "finish_s": 5.1026,
+            "helper": false,
+            "delta_k": 0
+          },
+          "A1": {
+            "worker": "helper_a",
+            "finish_s": 8.0,
+            "helper": true,
+            "delta_k": 0.29
+          },
+          "B1": {
+            "worker": "helper_b",
+            "finish_s": 8.0,
+            "helper": true,
+            "delta_k": 0
+          }
+        },
+        "link": [
+          {
+            "receiver": "helper_a",
+            "donor": "incumbent",
+            "start_s": 0.0,
+            "end_s": 1.1026,
+            "bits": 1102600
+          }
+        ],
+        "estimated_committed_energy_j": {
+          "incumbent": 0.0,
+          "helper_a": 0.0,
+          "helper_b": 0.0
+        },
+        "remaining_cells": [
+          "C1"
+        ],
+        "enumerated_profiles": [
+          {
+            "actions": {
+              "helper_a": "withdraw",
+              "helper_b": "withdraw"
+            },
+            "potential": 0.0,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "withdraw",
+              "helper_b": "B_own"
+            },
+            "potential": 0.16818181818181818,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "withdraw",
+              "helper_b": "B_cached"
+            },
+            "potential": 0.1668181818181818,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "A_own",
+              "helper_b": "withdraw"
+            },
+            "potential": 0.16818181818181818,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "A_own",
+              "helper_b": "B_own"
+            },
+            "potential": 0.33636363636363636,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "A_own",
+              "helper_b": "B_cached"
+            },
+            "potential": 0.335,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "A_cached",
+              "helper_b": "withdraw"
+            },
+            "potential": 0.18461333333333332,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "A_cached",
+              "helper_b": "B_own"
+            },
+            "potential": 0.3527951515151515,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "A_cached",
+              "helper_b": "B_cached"
+            },
+            "potential": 0.35143151515151516,
+            "feasible": true
+          }
+        ],
+        "accepted": [
+          {
+            "worker": "helper_a",
+            "action": "A_cached",
+            "potential_before": 0.0,
+            "potential_after": 0.18461333333333332
+          },
+          {
+            "worker": "helper_b",
+            "action": "B_own",
+            "potential_before": 0.18461333333333332,
+            "potential_after": 0.3527951515151515
+          }
+        ],
+        "locally_stable": true,
+        "stopping_reason": "no feasible strict unilateral improvement",
+        "optimum": 0.3527951515151515,
+        "global_gap": 0.0,
+        "choices": {
+          "helper_a": "A_cached",
+          "helper_b": "B_own"
+        }
+      },
+      "reserve_options": {
+        "reserve_1": [
+          "C_own",
+          "C_wait"
+        ]
+      },
+      "field_trial_committed": false,
+      "residual_demand_wu": {
+        "C": 6.0
+      },
+      "joint_resolve": true,
+      "final": {
+        "potential": 0.523249696969697,
+        "delta_work_wu": 18,
+        "delta_progress_wu_s": 97.58960000000002,
+        "workload_weighted_delta_k": 3.5399999999999996,
+        "finished": {
+          "A0": {
+            "worker": "incumbent",
+            "finish_s": 5.1026,
+            "helper": false,
+            "delta_k": 0
+          },
+          "A1": {
+            "worker": "helper_a",
+            "finish_s": 8.0,
+            "helper": true,
+            "delta_k": 0.29
+          },
+          "B1": {
+            "worker": "helper_b",
+            "finish_s": 8.0,
+            "helper": true,
+            "delta_k": 0
+          },
+          "C1": {
+            "worker": "reserve_1",
+            "finish_s": 12.0,
+            "helper": true,
+            "delta_k": 0.3
+          }
+        },
+        "link": [
+          {
+            "receiver": "helper_a",
+            "donor": "incumbent",
+            "start_s": 0.0,
+            "end_s": 1.1026,
+            "bits": 1102600
+          },
+          {
+            "receiver": "reserve_1",
+            "donor": null,
+            "start_s": 6,
+            "end_s": 7.1026,
+            "bits": 1102600
+          }
+        ],
+        "estimated_committed_energy_j": {
+          "incumbent": 0.0,
+          "helper_a": 0.0,
+          "helper_b": 0.0,
+          "reserve_1": 122.0
+        },
+        "remaining_cells": [],
+        "enumerated_profiles": [
+          {
+            "actions": {
+              "helper_a": "withdraw",
+              "helper_b": "withdraw",
+              "reserve_1": "withdraw"
+            },
+            "potential": 0.0,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "withdraw",
+              "helper_b": "withdraw",
+              "reserve_1": "C_own"
+            },
+            "potential": 0.16363636363636364,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "withdraw",
+              "helper_b": "withdraw",
+              "reserve_1": "C_wait"
+            },
+            "potential": 0.17045454545454544,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "withdraw",
+              "helper_b": "B_own",
+              "reserve_1": "withdraw"
+            },
+            "potential": 0.16818181818181818,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "withdraw",
+              "helper_b": "B_own",
+              "reserve_1": "C_own"
+            },
+            "potential": 0.3318181818181818,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "withdraw",
+              "helper_b": "B_own",
+              "reserve_1": "C_wait"
+            },
+            "potential": 0.3386363636363636,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "withdraw",
+              "helper_b": "B_cached",
+              "reserve_1": "withdraw"
+            },
+            "potential": 0.1668181818181818,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "withdraw",
+              "helper_b": "B_cached",
+              "reserve_1": "C_own"
+            },
+            "potential": 0.33045454545454545,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "withdraw",
+              "helper_b": "B_cached",
+              "reserve_1": "C_wait"
+            },
+            "potential": 0.3372727272727273,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "A_own",
+              "helper_b": "withdraw",
+              "reserve_1": "withdraw"
+            },
+            "potential": 0.16818181818181818,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "A_own",
+              "helper_b": "withdraw",
+              "reserve_1": "C_own"
+            },
+            "potential": 0.3318181818181818,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "A_own",
+              "helper_b": "withdraw",
+              "reserve_1": "C_wait"
+            },
+            "potential": 0.3386363636363636,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "A_own",
+              "helper_b": "B_own",
+              "reserve_1": "withdraw"
+            },
+            "potential": 0.33636363636363636,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "A_own",
+              "helper_b": "B_own",
+              "reserve_1": "C_own"
+            },
+            "potential": 0.5,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "A_own",
+              "helper_b": "B_own",
+              "reserve_1": "C_wait"
+            },
+            "potential": 0.5068181818181817,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "A_own",
+              "helper_b": "B_cached",
+              "reserve_1": "withdraw"
+            },
+            "potential": 0.335,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "A_own",
+              "helper_b": "B_cached",
+              "reserve_1": "C_own"
+            },
+            "potential": 0.49863636363636366,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "A_own",
+              "helper_b": "B_cached",
+              "reserve_1": "C_wait"
+            },
+            "potential": 0.5054545454545454,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "A_cached",
+              "helper_b": "withdraw",
+              "reserve_1": "withdraw"
+            },
+            "potential": 0.18461333333333332,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "A_cached",
+              "helper_b": "withdraw",
+              "reserve_1": "C_own"
+            },
+            "potential": 0.348249696969697,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "A_cached",
+              "helper_b": "withdraw",
+              "reserve_1": "C_wait"
+            },
+            "potential": 0.35506787878787877,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "A_cached",
+              "helper_b": "B_own",
+              "reserve_1": "withdraw"
+            },
+            "potential": 0.3527951515151515,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "A_cached",
+              "helper_b": "B_own",
+              "reserve_1": "C_own"
+            },
+            "potential": 0.5164315151515152,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "A_cached",
+              "helper_b": "B_own",
+              "reserve_1": "C_wait"
+            },
+            "potential": 0.523249696969697,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "A_cached",
+              "helper_b": "B_cached",
+              "reserve_1": "withdraw"
+            },
+            "potential": 0.35143151515151516,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "A_cached",
+              "helper_b": "B_cached",
+              "reserve_1": "C_own"
+            },
+            "potential": 0.5150678787878787,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "helper_a": "A_cached",
+              "helper_b": "B_cached",
+              "reserve_1": "C_wait"
+            },
+            "potential": 0.5218860606060607,
+            "feasible": true
+          }
+        ],
+        "accepted": [
+          {
+            "worker": "helper_a",
+            "action": "A_cached",
+            "potential_before": 0.0,
+            "potential_after": 0.18461333333333332
+          },
+          {
+            "worker": "helper_b",
+            "action": "B_own",
+            "potential_before": 0.18461333333333332,
+            "potential_after": 0.3527951515151515
+          },
+          {
+            "worker": "reserve_1",
+            "action": "C_wait",
+            "potential_before": 0.3527951515151515,
+            "potential_after": 0.523249696969697
+          }
+        ],
+        "locally_stable": true,
+        "stopping_reason": "no feasible strict unilateral improvement",
+        "optimum": 0.523249696969697,
+        "global_gap": 0.0,
+        "choices": {
+          "helper_a": "A_cached",
+          "helper_b": "B_own",
+          "reserve_1": "C_wait"
+        }
+      },
+      "retained_unfinished": []
+    },
+    "knowledge_removed_field": {
+      "potential": 0.33636363636363636,
+      "delta_work_wu": 12,
+      "delta_progress_wu_s": 84.0,
+      "workload_weighted_delta_k": 0,
+      "finished": {
+        "A0": {
+          "worker": "incumbent",
+          "finish_s": 4.0,
+          "helper": false,
+          "delta_k": 0
+        },
+        "A1": {
+          "worker": "helper_a",
+          "finish_s": 8.0,
+          "helper": true,
+          "delta_k": 0
+        },
+        "B1": {
+          "worker": "helper_b",
+          "finish_s": 8.0,
+          "helper": true,
+          "delta_k": 0
+        }
+      },
+      "link": [],
+      "estimated_committed_energy_j": {
+        "incumbent": 0.0,
+        "helper_a": 0.0,
+        "helper_b": 0.0
+      },
+      "remaining_cells": [
+        "C1"
+      ],
+      "enumerated_profiles": [
+        {
+          "actions": {
+            "helper_a": "withdraw",
+            "helper_b": "withdraw"
+          },
+          "potential": 0.0,
+          "feasible": true
+        },
+        {
+          "actions": {
+            "helper_a": "withdraw",
+            "helper_b": "B_own"
+          },
+          "potential": 0.16818181818181818,
+          "feasible": true
+        },
+        {
+          "actions": {
+            "helper_a": "withdraw",
+            "helper_b": "B_cached"
+          },
+          "potential": 0.16818181818181818,
+          "feasible": true
+        },
+        {
+          "actions": {
+            "helper_a": "A_own",
+            "helper_b": "withdraw"
+          },
+          "potential": 0.16818181818181818,
+          "feasible": true
+        },
+        {
+          "actions": {
+            "helper_a": "A_own",
+            "helper_b": "B_own"
+          },
+          "potential": 0.33636363636363636,
+          "feasible": true
+        },
+        {
+          "actions": {
+            "helper_a": "A_own",
+            "helper_b": "B_cached"
+          },
+          "potential": 0.33636363636363636,
+          "feasible": true
+        },
+        {
+          "actions": {
+            "helper_a": "A_cached",
+            "helper_b": "withdraw"
+          },
+          "potential": 0.16484060606060605,
+          "feasible": true
+        },
+        {
+          "actions": {
+            "helper_a": "A_cached",
+            "helper_b": "B_own"
+          },
+          "potential": 0.33302242424242423,
+          "feasible": true
+        },
+        {
+          "actions": {
+            "helper_a": "A_cached",
+            "helper_b": "B_cached"
+          },
+          "potential": 0.33302242424242423,
+          "feasible": true
+        }
+      ],
+      "accepted": [
+        {
+          "worker": "helper_a",
+          "action": "A_own",
+          "potential_before": 0.0,
+          "potential_after": 0.16818181818181818
+        },
+        {
+          "worker": "helper_b",
+          "action": "B_own",
+          "potential_before": 0.16818181818181818,
+          "potential_after": 0.33636363636363636
+        }
+      ],
+      "locally_stable": true,
+      "stopping_reason": "no feasible strict unilateral improvement",
+      "optimum": 0.33636363636363636,
+      "global_gap": 0.0,
+      "choices": {
+        "helper_a": "A_own",
+        "helper_b": "B_own"
+      }
+    },
+    "own_only_field": {
+      "potential": 0.33636363636363636,
+      "delta_work_wu": 12,
+      "delta_progress_wu_s": 84.0,
+      "workload_weighted_delta_k": 0,
+      "finished": {
+        "A0": {
+          "worker": "incumbent",
+          "finish_s": 4.0,
+          "helper": false,
+          "delta_k": 0
+        },
+        "A1": {
+          "worker": "helper_a",
+          "finish_s": 8.0,
+          "helper": true,
+          "delta_k": 0
+        },
+        "B1": {
+          "worker": "helper_b",
+          "finish_s": 8.0,
+          "helper": true,
+          "delta_k": 0
+        }
+      },
+      "link": [],
+      "estimated_committed_energy_j": {
+        "incumbent": 0.0,
+        "helper_a": 0.0,
+        "helper_b": 0.0
+      },
+      "remaining_cells": [
+        "C1"
+      ],
+      "enumerated_profiles": [
+        {
+          "actions": {
+            "helper_a": "withdraw",
+            "helper_b": "withdraw"
+          },
+          "potential": 0.0,
+          "feasible": true
+        },
+        {
+          "actions": {
+            "helper_a": "withdraw",
+            "helper_b": "B_own"
+          },
+          "potential": 0.16818181818181818,
+          "feasible": true
+        },
+        {
+          "actions": {
+            "helper_a": "A_own",
+            "helper_b": "withdraw"
+          },
+          "potential": 0.16818181818181818,
+          "feasible": true
+        },
+        {
+          "actions": {
+            "helper_a": "A_own",
+            "helper_b": "B_own"
+          },
+          "potential": 0.33636363636363636,
+          "feasible": true
+        }
+      ],
+      "accepted": [
+        {
+          "worker": "helper_a",
+          "action": "A_own",
+          "potential_before": 0.0,
+          "potential_after": 0.16818181818181818
+        },
+        {
+          "worker": "helper_b",
+          "action": "B_own",
+          "potential_before": 0.16818181818181818,
+          "potential_after": 0.33636363636363636
+        }
+      ],
+      "locally_stable": true,
+      "stopping_reason": "no feasible strict unilateral improvement",
+      "optimum": 0.33636363636363636,
+      "global_gap": 0.0,
+      "choices": {
+        "helper_a": "A_own",
+        "helper_b": "B_own"
+      }
+    }
+  },
+  "degraded_link_and_unavailable_reserve": {
+    "full_snapshot": {
+      "field_trial": {
+        "potential": 0.3,
+        "delta_work_wu": 5,
+        "delta_progress_wu_s": 20.0,
+        "workload_weighted_delta_k": 0,
+        "finished": {
+          "D1": {
+            "worker": "field_1",
+            "finish_s": 6.0,
+            "helper": true,
+            "delta_k": 0
+          }
+        },
+        "link": [],
+        "estimated_committed_energy_j": {
+          "field_1": 0.0
+        },
+        "remaining_cells": [
+          "E1"
+        ],
+        "enumerated_profiles": [
+          {
+            "actions": {
+              "field_1": "withdraw"
+            },
+            "potential": 0.0,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "field_1": "D_own"
+            },
+            "potential": 0.3,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "field_1": "D_transfer"
+            },
+            "feasible": false,
+            "reason": "link unavailable or payload fails verification"
+          }
+        ],
+        "accepted": [
+          {
+            "worker": "field_1",
+            "action": "D_own",
+            "potential_before": 0.0,
+            "potential_after": 0.3
+          }
+        ],
+        "locally_stable": true,
+        "stopping_reason": "no feasible strict unilateral improvement",
+        "optimum": 0.3,
+        "global_gap": 0.0,
+        "choices": {
+          "field_1": "D_own"
+        }
+      },
+      "reserve_options": {},
+      "field_trial_committed": false,
+      "residual_demand_wu": {
+        "E": 5.0
+      },
+      "joint_resolve": false,
+      "final": {
+        "potential": 0.3,
+        "delta_work_wu": 5,
+        "delta_progress_wu_s": 20.0,
+        "workload_weighted_delta_k": 0,
+        "finished": {
+          "D1": {
+            "worker": "field_1",
+            "finish_s": 6.0,
+            "helper": true,
+            "delta_k": 0
+          }
+        },
+        "link": [],
+        "estimated_committed_energy_j": {
+          "field_1": 0.0
+        },
+        "remaining_cells": [
+          "E1"
+        ],
+        "enumerated_profiles": [
+          {
+            "actions": {
+              "field_1": "withdraw"
+            },
+            "potential": 0.0,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "field_1": "D_own"
+            },
+            "potential": 0.3,
+            "feasible": true
+          },
+          {
+            "actions": {
+              "field_1": "D_transfer"
+            },
+            "feasible": false,
+            "reason": "link unavailable or payload fails verification"
+          }
+        ],
+        "accepted": [
+          {
+            "worker": "field_1",
+            "action": "D_own",
+            "potential_before": 0.0,
+            "potential_after": 0.3
+          }
+        ],
+        "locally_stable": true,
+        "stopping_reason": "no feasible strict unilateral improvement",
+        "optimum": 0.3,
+        "global_gap": 0.0,
+        "choices": {
+          "field_1": "D_own"
+        }
+      },
+      "retained_unfinished": [
+        "E1"
+      ]
+    },
+    "knowledge_removed_field": {
+      "potential": 0.3,
+      "delta_work_wu": 5,
+      "delta_progress_wu_s": 20.0,
+      "workload_weighted_delta_k": 0,
+      "finished": {
+        "D1": {
+          "worker": "field_1",
+          "finish_s": 6.0,
+          "helper": true,
+          "delta_k": 0
+        }
+      },
+      "link": [],
+      "estimated_committed_energy_j": {
+        "field_1": 0.0
+      },
+      "remaining_cells": [
+        "E1"
+      ],
+      "enumerated_profiles": [
+        {
+          "actions": {
+            "field_1": "withdraw"
+          },
+          "potential": 0.0,
+          "feasible": true
+        },
+        {
+          "actions": {
+            "field_1": "D_own"
+          },
+          "potential": 0.3,
+          "feasible": true
+        },
+        {
+          "actions": {
+            "field_1": "D_transfer"
+          },
+          "feasible": false,
+          "reason": "link unavailable or payload fails verification"
+        }
+      ],
+      "accepted": [
+        {
+          "worker": "field_1",
+          "action": "D_own",
+          "potential_before": 0.0,
+          "potential_after": 0.3
+        }
+      ],
+      "locally_stable": true,
+      "stopping_reason": "no feasible strict unilateral improvement",
+      "optimum": 0.3,
+      "global_gap": 0.0,
+      "choices": {
+        "field_1": "D_own"
+      }
+    },
+    "own_only_field": {
+      "potential": 0.3,
+      "delta_work_wu": 5,
+      "delta_progress_wu_s": 20.0,
+      "workload_weighted_delta_k": 0,
+      "finished": {
+        "D1": {
+          "worker": "field_1",
+          "finish_s": 6.0,
+          "helper": true,
+          "delta_k": 0
+        }
+      },
+      "link": [],
+      "estimated_committed_energy_j": {
+        "field_1": 0.0
+      },
+      "remaining_cells": [
+        "E1"
+      ],
+      "enumerated_profiles": [
+        {
+          "actions": {
+            "field_1": "withdraw"
+          },
+          "potential": 0.0,
+          "feasible": true
+        },
+        {
+          "actions": {
+            "field_1": "D_own"
+          },
+          "potential": 0.3,
+          "feasible": true
+        }
+      ],
+      "accepted": [
+        {
+          "worker": "field_1",
+          "action": "D_own",
+          "potential_before": 0.0,
+          "potential_after": 0.3
+        }
+      ],
+      "locally_stable": true,
+      "stopping_reason": "no feasible strict unilateral improvement",
+      "optimum": 0.3,
+      "global_gap": 0.0,
+      "choices": {
+        "field_1": "D_own"
+      }
+    }
+  }
+}

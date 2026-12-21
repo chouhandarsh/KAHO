@@ -1,0 +1,67 @@
+{
+  "competing_field_helpers": {
+    "horizon_s": 12, "reference_work_wu": 19, "weights": [0.6, 0.25, 0.15],
+    "link_bps": 1000000, "threshold": 0.09604061945329001,
+    "cells": {"A1": {"grid": "A", "work_wu": 10}, "B1": {"grid": "B", "work_wu": 9}},
+    "deadlines_s": {"A": 12, "B": 12}, "route_limit": {"A": 1, "B": 1},
+    "incumbents": {}, "requests": ["A", "B"],
+    "field": {
+      "field_1": [
+        {"id": "first_to_A", "cells": ["A1"], "ready_s": 0.5, "rate_wu_s": 2},
+        {"id": "first_to_B", "cells": ["B1"], "ready_s": 0.5, "rate_wu_s": 2}
+      ],
+      "field_2": [{"id": "second_to_A", "cells": ["A1"], "ready_s": 1.0, "rate_wu_s": 2}]
+    },
+    "reserve": {}
+  },
+  "shared_link_and_reserve": {
+    "horizon_s": 15, "reference_work_wu": 22, "weights": [0.5, 0.25, 0.25],
+    "link_bps": 1000000, "threshold": 0.09604061945329001,
+    "cells": {
+      "A0": {"grid": "A", "work_wu": 4}, "A1": {"grid": "A", "work_wu": 6},
+      "B1": {"grid": "B", "work_wu": 6}, "C1": {"grid": "C", "work_wu": 6}
+    },
+    "deadlines_s": {"A": 15, "B": 15, "C": 15}, "route_limit": {"A": 2, "B": 1, "C": 1},
+    "incumbents": {"incumbent": {"cells": ["A0"], "ready_s": 0, "rate_wu_s": 1}},
+    "requests": ["B", "C"],
+    "field": {
+      "helper_a": [
+        {"id": "A_own", "cells": ["A1"], "ready_s": 4, "rate_wu_s": 1.5},
+        {"id": "A_cached", "cells": ["A1"], "ready_s": 4, "rate_wu_s": 1.5,
+         "bytes": 137825, "K_own": 0.14, "K_mode": 0.43, "checkpoint_verified": true,
+         "pause_incumbent": "incumbent", "load_and_latency_s": 0.2}
+      ],
+      "helper_b": [
+        {"id": "B_own", "cells": ["B1"], "ready_s": 4, "rate_wu_s": 1.5},
+        {"id": "B_cached", "cells": ["B1"], "ready_s": 4, "rate_wu_s": 1.5,
+         "bytes": 137825, "K_own": 0.40, "K_mode": 0.38, "checkpoint_verified": true,
+         "load_and_latency_s": 0.2}
+      ]
+    },
+    "reserve": {
+      "reserve_1": [
+        {"id": "C_own", "cells": ["C1"], "ready_s": 5, "rate_wu_s": 1.5,
+         "energy_available_j": 180, "travel_j": 24, "return_j": 30, "safe_j": 28, "survey_w": 10},
+        {"id": "C_wait", "cells": ["C1"], "ready_s": 8, "rate_wu_s": 1.5,
+         "bytes": 137825, "link_release_s": 6, "K_own": 0.2, "K_mode": 0.5,
+         "checkpoint_verified": true, "load_and_latency_s": 0.2,
+         "energy_available_j": 180, "travel_j": 24, "return_j": 30, "safe_j": 28, "survey_w": 10}
+      ]
+    }
+  },
+  "degraded_link_and_unavailable_reserve": {
+    "horizon_s": 10, "reference_work_wu": 10, "weights": [0.5, 0.25, 0.25],
+    "link_bps": 0, "threshold": 0.09604061945329001,
+    "cells": {"D1": {"grid": "D", "work_wu": 5}, "E1": {"grid": "E", "work_wu": 5}},
+    "deadlines_s": {"D": 10, "E": 10}, "route_limit": {"D": 1, "E": 1},
+    "incumbents": {}, "requests": ["D", "E"],
+    "field": {
+      "field_1": [
+        {"id": "D_own", "cells": ["D1"], "ready_s": 1, "rate_wu_s": 1},
+        {"id": "D_transfer", "cells": ["D1"], "ready_s": 1, "rate_wu_s": 1,
+         "bytes": 137825, "K_own": 0.3, "K_mode": 0.41, "checkpoint_verified": true}
+      ]
+    },
+    "reserve": {}
+  }
+}

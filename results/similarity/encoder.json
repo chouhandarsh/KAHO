@@ -1,0 +1,22 @@
+{
+  "torch": "2.14.0+cu132",
+  "ultralytics": "8.4.233",
+  "checkpoint_version": "8.4.155",
+  "class_names": {
+    "0": "pedestrian",
+    "1": "people",
+    "2": "bicycle",
+    "3": "car",
+    "4": "van",
+    "5": "truck",
+    "6": "tricycle",
+    "7": "awning-tricycle",
+    "8": "bus",
+    "9": "motor",
+    "10": "others"
+  },
+  "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "backbone_parameters": 5079712,
+  "sha256": "29dae68ac5028cedac1f396333ac89cd9c74232691155243d70d9a1c16cdb24e",
+  "backbone_trainable": 0
+}

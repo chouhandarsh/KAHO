@@ -1,0 +1,46 @@
+{
+  "tau": 896,
+  "epsilon": 1e-06,
+  "D_cutoff": 2099.313715698239,
+  "zeta": 0.09604061945329001,
+  "distinct_external_directions": 2,
+  "calibration_status": "exploratory only",
+  "metrics": [
+    {
+      "metric": "map50_95",
+      "baseline": "source",
+      "positive": 1,
+      "negative": 1,
+      "auroc": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "metric": "map50_95",
+      "baseline": "own",
+      "positive": 1,
+      "negative": 1,
+      "auroc": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    {
+      "metric": "map50",
+      "baseline": "source",
+      "positive": 2,
+      "negative": 0,
+      "auroc": null,
+      "precision": 1.0,
+      "recall": 0.5
+    },
+    {
+      "metric": "map50",
+      "baseline": "own",
+      "positive": 1,
+      "negative": 1,
+      "auroc": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+    }
+  ]
+}

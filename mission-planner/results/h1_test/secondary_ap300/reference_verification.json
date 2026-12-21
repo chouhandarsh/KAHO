@@ -1,0 +1,12 @@
+{
+  "source_blocks": [
+    "hurricane-harvey-north",
+    "hurricane-harvey-south",
+    "hurricane-matthew",
+    "hurricane-michael",
+    "mexico-earthquake",
+    "palu-tsunami"
+  ],
+  "independent_evaluator": "pycocotools.COCOeval",
+  "max_dets": 300
+}

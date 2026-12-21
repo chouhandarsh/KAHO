@@ -1,0 +1,15 @@
+site,target,handoff,receiver,policy,selected,transfer,harm,zero_transfer,gain_pp,regret_pp
+hurricane-harvey,hurricane-harvey-south,hurricane-harvey-south/step8/order1729,fresh,keep,,0.0,0.0,0.0,0.0,0.14923342713298524
+hurricane-harvey,hurricane-harvey-south,hurricane-harvey-south/step8/order1729,fresh,expected_random,hurricane-michael|midwest-flooding|palu-tsunami,1.0,0.6666666666666666,0.0,0.0013507807115668846,0.14788264642141835
+hurricane-harvey,hurricane-harvey-south,hurricane-harvey-south/step8/order1729,fresh,newest,palu-tsunami,1.0,1.0,0.0,-0.12216740059737621,0.27140082773036145
+hurricane-harvey,hurricane-harvey-south,hurricane-harvey-south/step8/order1729,fresh,highest_K,hurricane-michael,1.0,0.0,0.0,0.14923342713298524,0.0
+hurricane-harvey,hurricane-harvey-south,hurricane-harvey-south/step8/order1729,fresh,threshold_only,,0.0,0.0,0.0,0.0,0.14923342713298524
+hurricane-harvey,hurricane-harvey-south,hurricane-harvey-south/step8/order1729,fresh,positive_DeltaK_diagnostic,,0.0,0.0,0.0,0.0,0.14923342713298524
+hurricane-harvey,hurricane-harvey-south,hurricane-harvey-south/step8/order1729,fresh,oracle,hurricane-michael,1.0,0.0,0.0,0.14923342713298524,0.0
+hurricane-harvey,hurricane-harvey-south,hurricane-harvey-south/step8/order1729,adapted,keep,,0.0,0.0,0.0,0.0,0.0
+hurricane-harvey,hurricane-harvey-south,hurricane-harvey-south/step8/order1729,adapted,expected_random,hurricane-michael|midwest-flooding|palu-tsunami,1.0,1.0,0.0,-0.250911032835216,0.250911032835216
+hurricane-harvey,hurricane-harvey-south,hurricane-harvey-south/step8/order1729,adapted,newest,palu-tsunami,1.0,1.0,0.0,-0.3744292141441591,0.3744292141441591
+hurricane-harvey,hurricane-harvey-south,hurricane-harvey-south/step8/order1729,adapted,highest_K,hurricane-michael,1.0,1.0,0.0,-0.10302838641379763,0.10302838641379763
+hurricane-harvey,hurricane-harvey-south,hurricane-harvey-south/step8/order1729,adapted,threshold_only,,0.0,0.0,0.0,0.0,0.0
+hurricane-harvey,hurricane-harvey-south,hurricane-harvey-south/step8/order1729,adapted,positive_DeltaK_diagnostic,,0.0,0.0,0.0,0.0,0.0
+hurricane-harvey,hurricane-harvey-south,hurricane-harvey-south/step8/order1729,adapted,oracle,,0.0,0.0,0.0,0.0,0.0

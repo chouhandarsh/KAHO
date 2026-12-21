@@ -1,0 +1,14 @@
+{
+  "rows_rescored": {
+    "SOURCE_VAL": 1,
+    "TEST": 12,
+    "STREAM": 54
+  },
+  "matched_donor_detections": 7813,
+  "verified_payloads": 9,
+  "timing_trials": 30,
+  "sizes_bytes": {
+    "payload_bytes": 137825,
+    "full_bytes": 44872481
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "inputs": "only audited DESC_B original RGB images; eight each across the six target grids",
+  "signal": "single pooled target mean, same fixed source quadratic per feature level, summed",
+  "second_signal": "number of region features from the original 0.50 foreground detector cutoff",
+  "feature_extraction": "candidate adapters active, source frozen, no adaptation",
+  "measured_model_blocks": 150,
+  "ground_truth_opened": false
+}

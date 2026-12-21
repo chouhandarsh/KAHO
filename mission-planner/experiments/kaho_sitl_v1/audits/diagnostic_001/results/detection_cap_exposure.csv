@@ -1,0 +1,7 @@
+target,labels,tiles,tiles_above_cap,minimum_unmatchable_under_AP100,max_possible_recall
+hurricane-harvey-north,2658,104,1,31,0.9883370955605718
+hurricane-harvey-south,553,36,0,0,1.0
+hurricane-matthew,259,44,0,0,1.0
+hurricane-michael,2742,176,0,0,1.0
+mexico-earthquake,4108,44,14,1006,0.755111976630964
+palu-tsunami,4247,56,21,1229,0.7106192606545797

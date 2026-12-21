@@ -1,0 +1,38 @@
+﻿% Copy this file, tables/ and figures/ into the LaTeX project root.
+% Requires \usepackage{graphicx}. Add the references from the accompanying PDF.
+\section{Experimental evaluation of detector handoff}
+\label{sec:kaho-handoff}
+We tested whether a reserve detector could reproduce an adapted detector's predictions using only its knowledge payload. We used post-disaster xBD imagery (Gupta et al., 2019) as a satellite proxy for aerial surveys. This experiment repurposes a labeled xView2 release and does not follow the challenge leaderboard protocol. We grouped overlapping geographic footprints before tiling, kept pre/post pairs together, and separated adaptation, fixed evaluation and continuing-stream images.
+
+\input{tables/splits}
+\subsection{Detector and adaptation}
+We initialized YOLOv8s from VisDrone weights, replaced the classification outputs with a single building class, and trained the neck and head on Southern California. The frozen backbone supplied features to three parallel residual adapters, each with a 16-channel bottleneck. We selected epoch 6 by source validation AP averaged over IoU thresholds from 0.50 to 0.95. The source detector achieved 61.70\% AP50 and 28.52\% AP50--95 on that selection split.
+
+We adapted the detector on 24 unlabeled Hurricane Florence images in three orders (seeds 1729, 2718 and 31415). Our YOLO implementation adapts the feature alignment method of Yoo et al.\ (CVPR 2024) using pooled features inside predicted boxes in place of region-head features. For each representation, the moving mean $m_t$ and shared-covariance alignment loss were
+\[
+m_t=(1-\rho)m_{t-1}+\rho\bar f_t,\qquad
+L_t=\tfrac12(m_t-m_s)^\top(S_s+\lambda I)^{-1}(m_t-m_s),
+\]
+where $m_0=m_s$, $\rho=4/128$ and $\lambda=\max(S_s)/30$. Only 29,616 adapter parameters were optimized. The update criterion fired at every step. The single-class frequency factor of $10^{-4}$ gave the object term little influence. The results therefore primarily reflect image-level alignment.
+
+\subsection{Immediate transfer}
+A separately initialized reserve received the step-24 adapter parameters and acquisition metadata. It shared the source detector, reset its local optimizer and alignment statistics, and made no local updates before evaluation. We evaluated all conditions on the same 94 held-out tiles with 331 building annotations. We used a score floor of 0.001 for AP, an NMS IoU threshold of 0.70 and at most 100 detections per tile. Precision and recall use score 0.25 and IoU 0.50.
+\input{tables/handoff}
+\input{tables/gains}
+The mean AP50--95 gain was 0.844 percentage points (paired 95\% percentile interval 0.54 to 1.30). We resampled the 23 spatial groups and three donor orders in 2,000 paired replicates. The reserve reproduced all 7,813 donor detections across the three orders, with zero coordinate, class or score discrepancies. Recall increased by 2.42 percentage points while precision fell by 1.37 points.
+
+\subsection{Continuing survey}
+On a disjoint 12-parent sequence we scored each image before updating on it. Conventional replacement restarted from the source, KAHO restored the donor package, and uninterrupted adaptation retained the donor's parameters and local history. We pooled the original predictions over each prefix before computing AP.
+\input{tables/stream}
+\begin{figure*}[tbp]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/cumulative.pdf}
+\caption{Cumulative building detection scores and KAHO differences in percentage points. Shading spans the three observed donor orders on a single fixed stream.}
+\label{fig:kaho-stream}
+\end{figure*}
+KAHO improved pooled AP50--95 by 0.182 percentage points over conventional replacement and trailed uninterrupted adaptation by 0.004 points. The advantage over conventional replacement reversed in the final four images. None of the strategies detected any of the first 24 boxes at confidence 0.25.
+
+\subsection{Cost and interpretation}
+The payload occupied 137,825 bytes versus 44,872,481 bytes for the complete adapted inference state, a 99.69\% reduction conditional on a shared source model. Median combined encoding, decoding and verified restoration time was 6.745\,ms over 30 warmed trials on an RTX 5050 Laptop GPU. At an assumed 10\,Mbps, the ideal payload transmission time is 110.26\,ms. No radio link was measured.
+
+The pilot establishes immediate reconstruction for this implementation. A single satellite acquisition, clipped annotations, low operating-point recall and one simulated path limit extrapolation to UAV flights. No donor ranking was performed. Whether $K_{Bk}$ predicts detection gains across target grids remains an open question.

@@ -1,0 +1,10 @@
+{
+  "device": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "torch": "2.14.0+cu132",
+  "deterministic": true,
+  "evaluations": 38,
+  "targets": [
+    "midwest-flooding",
+    "santa-rosa-wildfire"
+  ]
+}

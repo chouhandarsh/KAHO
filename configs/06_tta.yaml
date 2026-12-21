@@ -1,0 +1,9 @@
+{
+ "source_sha256":"18d02b0ab323a887bf497f8c7e248f592132b37f6191aedd98df35c801e3062b",
+ "seeds":[1729,2718,31415], "init_seed":1729,
+ "layers":[4,6,9], "width":16, "object_conf":0.5,
+ "rho":0.03125, "lr":0.001, "momentum":0.9, "clip":1.0,
+ "skip_tau":1.1, "skip_beta":1.05, "ema_decay":0.99,
+ "checkpoints":[8,16,24], "window":8, "min_samples":2,
+ "schema":"kaho-y8s-1"
+}

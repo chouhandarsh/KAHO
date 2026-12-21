@@ -1,0 +1,4 @@
+scenario,field_potential,field_global_gap,reserve_potential,reserve_global_gap,fixture_unfinished_cells
+competing_field_helpers,0.38706140350877194,0.3478070175438597,0.38706140350877194,0.3478070175438597,1
+shared_link_and_reserve,0.3527951515151515,0.0,0.523249696969697,0.0,0
+degraded_link_and_unavailable_reserve,0.3,0.0,0.3,0.0,1

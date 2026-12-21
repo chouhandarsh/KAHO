@@ -1,0 +1,9 @@
+{
+  "blocks": 432,
+  "step8_identical": 144,
+  "frozen_base_entries": 355,
+  "torch": "2.14.0+cu132",
+  "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "peak_allocated_bytes": 1088923136,
+  "no_updates_during_evaluation": true
+}

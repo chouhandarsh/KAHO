@@ -1,0 +1,120 @@
+% Include from this directory or copy this file, tables/, and figures/
+% into the manuscript root. Requires graphicx.
+\section{Experimental evaluation}
+\label{sec:kaho-handoff}
+
+\subsection{Environmental similarity with matched groups}
+We evaluated feature-distribution similarity on post-disaster xBD imagery
+(Gupta et al., 2019). Each matched group used 32 original images. For each
+of three sampling seeds, the two Southern California groups were disjoint
+and each group drew from distinct geographic footprint groups. The
+California panels were disjoint across seeds. The same Florence group
+was used throughout. We pooled the 128-, 256-, and 512-channel outputs of
+a frozen VisDrone YOLOv8s backbone over four quadrants per original.
+The population variances were floored at $10^{-6}$ and the score was
+$K=\exp(-D_{\mathrm{sym}}/896)$, where $D_{\mathrm{sym}}$ is the mean of
+the two directional diagonal Gaussian KL divergences.
+
+Mean $K$ was 0.870 within California and 0.295 between California and
+Florence. Every seed had a higher within-California score than both
+cross-acquisition scores. The paired difference was 0.575 with a
+conditional 95\% percentile interval of [0.390, 0.654] from 2,000 paired
+resamples of panels and originals. The interval conditions on the
+sampled acquisitions. Location, sensor, illumination, and event were
+confounded. The endpoint was separation in feature space.
+
+\subsection{Building detector and continual adaptation}
+We used xBD as a satellite proxy for an aerial survey and did not use
+the xView2 leaderboard protocol. We grouped intersecting geographic
+footprints before tiling, kept pre/post pairs together, and separated
+adaptation, fixed evaluation, and continuing-stream imagery.
+\input{tables/splits}
+
+We initialized YOLOv8s from VisDrone weights, replaced the class outputs
+with a single building class, and trained the neck and head on Southern
+California. Epoch 6 was selected by source-validation AP averaged over
+IoU thresholds from 0.50 to 0.95. It achieved 61.70\% AP50 and
+28.52\% AP50--95 on the selection split. Reloading reproduced all 180
+validation prediction arrays.
+
+On Florence, we adapted only three residual adapters with 16-channel
+bottlenecks and 29,616 trainable parameters. Each order (1729, 2718,
+31415) used the same 24 unlabeled originals. The YOLO port of Yoo
+et al.\ (CVPR 2024) uses pooling inside predicted boxes for object
+features. With incoming feature mean $\bar f_t$, source mean $m_s$,
+source covariance $S_s$, and initialization $m_0=m_s$, the alignment
+updates and loss were
+\[
+m_t=(1-\rho)m_{t-1}+\rho\bar f_t,\qquad
+L_t=\tfrac12(m_t-m_s)^\top(S_s+\lambda I)^{-1}(m_t-m_s),
+\]
+where $\rho=4/128$ and $\lambda=\max(S_s)/30$. The gate fired at every
+step and all 72 pre-clipping norms exceeded the cap. The weighted
+object term was small and the runs primarily reflect image alignment.
+\input{tables/adaptation}
+
+\subsection{Immediate transfer to a reserve}
+A separately initialized reserve received the step-24 adapter tensors
+and acquisition metadata. It shared the source detector, reset local
+optimizer and alignment statistics, and made its immediate predictions
+before updating. All conditions used the same 94 held-out tiles with
+331 annotations. AP used a confidence floor of 0.001, NMS IoU of 0.70,
+and at most 100 detections per tile. Precision and recall used
+confidence 0.25 and IoU 0.50.
+\input{tables/handoff}
+\input{tables/gains}
+
+The reserve reproduced all 7,813 donor detections across the three
+orders, with exact box coordinates, labels, and scores. Its mean AP50--95
+gain over the unadapted source was 0.844 percentage points (paired
+95\% percentile interval [0.54, 1.30]). The interval uses 2,000 paired
+replicates over 23 spatial groups and three adaptation orders. Recall
+rose by 2.42 percentage points and precision fell by 1.37 points.
+
+\subsection{Serialized size and communication overhead}
+The package occupied 137,825 bytes and the complete adapted inference
+state occupied 44,872,481 bytes. The 99.69\% reduction assumes that the
+source model is already resident at the reserve. Median combined
+encoding, decoding, and strict restoration was 6.745\,ms over 30 warmed
+trials on an RTX 5050 Laptop GPU. At an assumed 10\,Mbps the ideal package
+transmission time is 110.26\,ms. The link estimates exclude real radio
+latency, protocol overhead, and retries.
+\input{tables/timing}
+\input{tables/network}
+
+\subsection{Replacement and adaptation continuity}
+On a disjoint 12-parent Florence sequence, each arm predicted before
+updating on its new observation. Conventional replacement started
+from the source. KAHO restored the donor package. Uninterrupted
+adaptation kept the donor parameters, optimizer, and alignment history.
+Each prefix and reporting window pooled its original predictions before
+AP evaluation.
+\input{tables/stream}
+\begin{figure*}[tbp]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/cumulative.pdf}
+\caption{Cumulative building detection and KAHO differences in percentage points. Shading spans three adaptation orders on one fixed stream.}
+\label{fig:kaho-stream}
+\end{figure*}
+
+The pooled AP50--95 gain over conventional replacement was 0.182
+percentage points. KAHO trailed uninterrupted adaptation by 0.004
+points. Its advantage over conventional replacement reversed in the
+last four images. At confidence 0.25, all arms missed the first 24
+labeled boxes.
+
+\subsection{Scope and ongoing validation}
+The matched-group study established environmental separation for two
+sampled acquisitions. The Florence pilot demonstrated fidelity of a
+known-donor transfer and measured its detection and size effects. The
+distinct hypothesis that compatibility predicts gains from cross-grid
+transfers remains unresolved. The archived eight-image study reported
+inconclusive held-out evidence, and its calibration used two validation
+directions. See \texttt{ARCHIVED\_8\_IMAGE\_EXPERIMENTS.md} for the
+archived protocol, results, and evidence.
+
+Subsequent work uses separately locked 32-original descriptor roles,
+validation targets, and held-out multi-donor comparisons. Integrated
+Mission Planner and ArduPilot SITL validation uses synchronized
+camera images and telemetry. The reported satellite pilot provides
+no direct measurement of live mission outcomes or radio behavior.

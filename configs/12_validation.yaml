@@ -1,0 +1,12 @@
+﻿{
+  "targets":["midwest-flooding","santa-rosa-wildfire"],
+  "split":"VAL","primary_step":8,"diagnostic_steps":[2,4],
+  "primary_metric":"map50_95","epsilon":1e-6,"tau":896,
+  "temperature_grid":[448,896,1792],
+  "threshold_rule":"exploratory only: exp(-median of validation directed distances / tau); no label fitting",
+  "pins":{
+    "results/h1/locked_parents.csv":"1d33a4fbb12f897ce5296b5471c1ee4977ad5543db4b5ae3afa05aadf84f019b",
+    "results/h1/checkpoints.csv":"1fdc30110d30f33ced757102a5f8968ef90e4549e0f06458526a22b97dc748ef",
+    "results/h1/h0.npz":"94bf8c059aa859cc6049829920d82e13412b28670b15804b35482fabbe660d78"
+  }
+}

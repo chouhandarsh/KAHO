@@ -1,0 +1,91 @@
+{
+  "sizes": {
+    "payload_bytes": 137825,
+    "full_bytes": 44872481
+  },
+  "median_ms": {
+    "serialize_ms": 2.10975,
+    "deserialize_ms": 1.9940499999999999,
+    "restore_ms": 2.77535,
+    "package_total_ms": 6.74465,
+    "full_serialize_ms": 207.73945,
+    "full_deserialize_ms": 46.8485
+  },
+  "means": {
+    "A": {
+      "map50": 0.41898607543522554,
+      "map50_95": 0.19736626795122988,
+      "precision": 0.7872340425531915,
+      "recall": 0.22356495468277945
+    },
+    "B": {
+      "map50": 0.43464004185189437,
+      "map50_95": 0.2058100928114985,
+      "precision": 0.7735714705561293,
+      "recall": 0.2477341389728097
+    },
+    "C_before": {
+      "map50": 0.41898607543522554,
+      "map50_95": 0.19736626795122988,
+      "precision": 0.7872340425531915,
+      "recall": 0.22356495468277945
+    },
+    "C_after": {
+      "map50": 0.43464004185189437,
+      "map50_95": 0.2058100928114985,
+      "precision": 0.7735714705561293,
+      "recall": 0.2477341389728097
+    }
+  },
+  "mean_pp": {
+    "map50_adapt_pp": 1.5653966416668865,
+    "map50_switch_pp": 1.5653966416668865,
+    "map50_abs_switch_pp": 1.5653966416668865,
+    "map50_abs_transfer_error_pp": 0.0,
+    "map50_95_adapt_pp": 0.8443824860268623,
+    "map50_95_switch_pp": 0.8443824860268623,
+    "map50_95_abs_switch_pp": 0.8443824860268623,
+    "map50_95_abs_transfer_error_pp": 0.0,
+    "precision_adapt_pp": -1.366257199706215,
+    "precision_switch_pp": -1.366257199706215,
+    "precision_abs_switch_pp": 1.366257199706215,
+    "precision_abs_transfer_error_pp": 0.0,
+    "recall_adapt_pp": 2.416918429003021,
+    "recall_switch_pp": 2.416918429003021,
+    "recall_abs_switch_pp": 2.416918429003021,
+    "recall_abs_transfer_error_pp": 0.0
+  },
+  "inference": {
+    "seed": 1729,
+    "epochs": 16,
+    "batch": 8,
+    "lr": 0.0005,
+    "weight_decay": 0.0005,
+    "warmup_epochs": 1,
+    "eval_every": 2,
+    "patience_checks": 4,
+    "conf": 0.001,
+    "pr_conf": 0.25,
+    "nms": 0.7,
+    "max_det": 100,
+    "tiles_sha256": "e5def0bae3f955b795b81c6b8322fc7c6f669227a9e05985509c348417c22600"
+  },
+  "options": {
+    "step": 24,
+    "timing_repeats": 10,
+    "link_mbps": [
+      1,
+      10,
+      100
+    ],
+    "test_tiles": 94,
+    "test_boxes": 331,
+    "test_parents": 24,
+    "adapt_parents": 24,
+    "bootstrap_reps": 2000,
+    "bootstrap_seed": 7021
+  },
+  "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "torch": "2.14.0+cu132",
+  "deterministic": true
+}

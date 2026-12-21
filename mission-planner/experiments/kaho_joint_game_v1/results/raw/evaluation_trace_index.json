@@ -1,0 +1,416 @@
+[
+  {
+    "setting": "default",
+    "seed": 41000,
+    "trace": "evaluation_default_41000_C.json.gz",
+    "sha256": "c0a42ad25ac7b29da200f9ff374aa8d48aa206498021a7a56038d50ab9a75bef",
+    "policies": [
+      "B",
+      "C"
+    ]
+  },
+  {
+    "setting": "default",
+    "seed": 41000,
+    "trace": "evaluation_default_41000_A.json.gz",
+    "sha256": "4fd3010026d160884f3cd5037b89980d1fdeafad19e7d07aa0268117c27357d7",
+    "policies": [
+      "A"
+    ]
+  },
+  {
+    "setting": "default",
+    "seed": 41000,
+    "trace": "evaluation_default_41000_G.json.gz",
+    "sha256": "5867a7d255519781d5f68e294d8f03da2a51965c3cdd4b4ac3765d27ce7765d6",
+    "policies": [
+      "F",
+      "G"
+    ]
+  },
+  {
+    "setting": "default",
+    "seed": 41000,
+    "trace": "evaluation_default_41000_D.json.gz",
+    "sha256": "729b908b3c2b5ad6dcf86ffd7a2037bc3ce754eaceabd453cb432ea4c09ee9d9",
+    "policies": [
+      "D"
+    ]
+  },
+  {
+    "setting": "default",
+    "seed": 41000,
+    "trace": "evaluation_default_41000_E.json.gz",
+    "sha256": "7963851986c2bb38ee58ac513e4565ac77cd8b1a8fb05bbf439ea76bd8371dee",
+    "policies": [
+      "E"
+    ]
+  },
+  {
+    "setting": "low_uniform",
+    "seed": 41200,
+    "trace": "evaluation_low_uniform_41200_C.json.gz",
+    "sha256": "faf01d6f5d61a17d6cd51c4933d13dd49d332c1a094a315b54965afb0891210d",
+    "policies": [
+      "B",
+      "C"
+    ]
+  },
+  {
+    "setting": "low_uniform",
+    "seed": 41200,
+    "trace": "evaluation_low_uniform_41200_A.json.gz",
+    "sha256": "69344690613e98a34cdc4ebfcac84801f15f3830afbbf2f26c12cd1584a722b9",
+    "policies": [
+      "A"
+    ]
+  },
+  {
+    "setting": "low_uniform",
+    "seed": 41200,
+    "trace": "evaluation_low_uniform_41200_G.json.gz",
+    "sha256": "7d490d5d8d9447849eb89a9c9eb4eb71af0651249a1e76d374ad6acc1e9f88aa",
+    "policies": [
+      "E",
+      "F",
+      "G"
+    ]
+  },
+  {
+    "setting": "low_uniform",
+    "seed": 41200,
+    "trace": "evaluation_low_uniform_41200_D.json.gz",
+    "sha256": "459dca7a62c36a79712c6230bd49a7308bd4bb5b902549059e0dfde374d37e64",
+    "policies": [
+      "D"
+    ]
+  },
+  {
+    "setting": "mixed_density",
+    "seed": 41400,
+    "trace": "evaluation_mixed_density_41400_C.json.gz",
+    "sha256": "dccda6fa973512e4e8f3d529677718dd8d759461fb63ec8c12f05ed609756f26",
+    "policies": [
+      "B",
+      "C"
+    ]
+  },
+  {
+    "setting": "mixed_density",
+    "seed": 41400,
+    "trace": "evaluation_mixed_density_41400_A.json.gz",
+    "sha256": "5a16e742fe606531333ce46788e27a1762bacc85478e51caeb3cb59902e9a03a",
+    "policies": [
+      "A"
+    ]
+  },
+  {
+    "setting": "mixed_density",
+    "seed": 41400,
+    "trace": "evaluation_mixed_density_41400_G.json.gz",
+    "sha256": "f1e5b94cafce379c6a54bc76c9b7bc47d92af5768835eb2e0908a0d7eab75d47",
+    "policies": [
+      "F",
+      "G"
+    ]
+  },
+  {
+    "setting": "mixed_density",
+    "seed": 41400,
+    "trace": "evaluation_mixed_density_41400_D.json.gz",
+    "sha256": "32f8d1bd603e42e31e0867aab7aa3de6d155e8097983b7acf76c31bb2ea70744",
+    "policies": [
+      "D"
+    ]
+  },
+  {
+    "setting": "mixed_density",
+    "seed": 41400,
+    "trace": "evaluation_mixed_density_41400_E.json.gz",
+    "sha256": "89f5e5f834a5aabc7ae7a32b50afc3cb15cb7fc2be49238d9c093be2c361d96f",
+    "policies": [
+      "E"
+    ]
+  },
+  {
+    "setting": "clustered",
+    "seed": 41600,
+    "trace": "evaluation_clustered_41600_C.json.gz",
+    "sha256": "cf82c458065d386050ab87cbe578b6e4e7f7bd91f3db30095a40879d99e67559",
+    "policies": [
+      "B",
+      "C"
+    ]
+  },
+  {
+    "setting": "clustered",
+    "seed": 41600,
+    "trace": "evaluation_clustered_41600_A.json.gz",
+    "sha256": "592e4b21ffc7fc825c8dfa5142ff0e7c3805313068e9f588b6a44129ff5e5a32",
+    "policies": [
+      "A"
+    ]
+  },
+  {
+    "setting": "clustered",
+    "seed": 41600,
+    "trace": "evaluation_clustered_41600_G.json.gz",
+    "sha256": "dc502e8d841bcc963cb2d1547a29b0d0c8dfe13f5d60f32358ec2476a596bc3d",
+    "policies": [
+      "E",
+      "F",
+      "G"
+    ]
+  },
+  {
+    "setting": "clustered",
+    "seed": 41600,
+    "trace": "evaluation_clustered_41600_D.json.gz",
+    "sha256": "29d41f22440664dc33c1e6a5675981811cc867020dab11d50a3667a464bb151f",
+    "policies": [
+      "D"
+    ]
+  },
+  {
+    "setting": "heterogeneous",
+    "seed": 41800,
+    "trace": "evaluation_heterogeneous_41800_C.json.gz",
+    "sha256": "abf59284b18068c285fcdf221bd083d57f0e09d83451e4fa2c213ddc331f9c99",
+    "policies": [
+      "B",
+      "C"
+    ]
+  },
+  {
+    "setting": "heterogeneous",
+    "seed": 41800,
+    "trace": "evaluation_heterogeneous_41800_A.json.gz",
+    "sha256": "fe6d53992aaeec0798f956ec2e68aea08b6fdc8973e65b095073c941ac9385d9",
+    "policies": [
+      "A"
+    ]
+  },
+  {
+    "setting": "heterogeneous",
+    "seed": 41800,
+    "trace": "evaluation_heterogeneous_41800_G.json.gz",
+    "sha256": "6dbe7278ec2a2ee539a1b684225520bbfdbc66355752835423073102b5851b06",
+    "policies": [
+      "E",
+      "F",
+      "G"
+    ]
+  },
+  {
+    "setting": "heterogeneous",
+    "seed": 41800,
+    "trace": "evaluation_heterogeneous_41800_D.json.gz",
+    "sha256": "a05b6a6a400e24d44dd292ecf414312b6078abe9287c958bdd861676d9f2df8c",
+    "policies": [
+      "D"
+    ]
+  },
+  {
+    "setting": "short_three_active",
+    "seed": 42000,
+    "trace": "evaluation_short_three_active_42000_C.json.gz",
+    "sha256": "669357833f45e9aadd584877490f22a4ad7b4d3e633e9a1f55cf8e86c0cc8459",
+    "policies": [
+      "B",
+      "C"
+    ]
+  },
+  {
+    "setting": "short_three_active",
+    "seed": 42000,
+    "trace": "evaluation_short_three_active_42000_A.json.gz",
+    "sha256": "20ac5384ba9cdf88c052cf06549d2d5fe826ef38a0d6315ba2b6ad494760a014",
+    "policies": [
+      "A"
+    ]
+  },
+  {
+    "setting": "short_three_active",
+    "seed": 42000,
+    "trace": "evaluation_short_three_active_42000_G.json.gz",
+    "sha256": "6e711c320bc889120e03368c027869c98ec08c6ae3f04d08fe4a2154f0aa6eda",
+    "policies": [
+      "E",
+      "F",
+      "G"
+    ]
+  },
+  {
+    "setting": "short_three_active",
+    "seed": 42000,
+    "trace": "evaluation_short_three_active_42000_D.json.gz",
+    "sha256": "9d767c3e6b617604193dd6dcd1e94b0b23663f2e6ab2fc4453c928a995aa2f49",
+    "policies": [
+      "D"
+    ]
+  },
+  {
+    "setting": "no_initial_reserve",
+    "seed": 42200,
+    "trace": "evaluation_no_initial_reserve_42200_C.json.gz",
+    "sha256": "e43f78a16fbb9e9bba967f8992d04c701c7a7595506c9d7cf3e2043e942e802a",
+    "policies": [
+      "B",
+      "C"
+    ]
+  },
+  {
+    "setting": "no_initial_reserve",
+    "seed": 42200,
+    "trace": "evaluation_no_initial_reserve_42200_A.json.gz",
+    "sha256": "d89484fa90c4402ad0f135355c1de35500f9cfc83cb260fc9c5963d8a96c12f2",
+    "policies": [
+      "A"
+    ]
+  },
+  {
+    "setting": "no_initial_reserve",
+    "seed": 42200,
+    "trace": "evaluation_no_initial_reserve_42200_G.json.gz",
+    "sha256": "ca8c89cd4722b39c47cb96857e8d986dd7860d134ac120cfbdd0804ea97f682c",
+    "policies": [
+      "E",
+      "F",
+      "G"
+    ]
+  },
+  {
+    "setting": "no_initial_reserve",
+    "seed": 42200,
+    "trace": "evaluation_no_initial_reserve_42200_D.json.gz",
+    "sha256": "69268fb69dad26718b56c4d9fd1e2dc4a2fda3d57919d36fb6b2005f08cb0ecf",
+    "policies": [
+      "D"
+    ]
+  },
+  {
+    "setting": "more_reserves_dense",
+    "seed": 42400,
+    "trace": "evaluation_more_reserves_dense_42400_C.json.gz",
+    "sha256": "803868509b213eec48cc23820fcb0bcb5e5edd1e21af8e7166ed399680f9d270",
+    "policies": [
+      "B",
+      "C"
+    ]
+  },
+  {
+    "setting": "more_reserves_dense",
+    "seed": 42400,
+    "trace": "evaluation_more_reserves_dense_42400_A.json.gz",
+    "sha256": "6917e70114b2321905e3e31e69be2943a34ca3510bd39b883f4fbdd7a9601f53",
+    "policies": [
+      "A"
+    ]
+  },
+  {
+    "setting": "more_reserves_dense",
+    "seed": 42400,
+    "trace": "evaluation_more_reserves_dense_42400_G.json.gz",
+    "sha256": "48aabd9873aef93719be5f2428eda66cee895929d502fe3552e8c164d0f65d5a",
+    "policies": [
+      "F",
+      "G"
+    ]
+  },
+  {
+    "setting": "more_reserves_dense",
+    "seed": 42400,
+    "trace": "evaluation_more_reserves_dense_42400_D.json.gz",
+    "sha256": "caf16688160c1c25f62bf75075ecc870986c2cb3e24fc28af01cacf333c50e89",
+    "policies": [
+      "D"
+    ]
+  },
+  {
+    "setting": "more_reserves_dense",
+    "seed": 42400,
+    "trace": "evaluation_more_reserves_dense_42400_E.json.gz",
+    "sha256": "851aeb77d7fdbc3bb440d8a8b6a5d6c6d24a597edfcf1ea5d35686ae8960b61b",
+    "policies": [
+      "E"
+    ]
+  },
+  {
+    "setting": "six_grids",
+    "seed": 42600,
+    "trace": "evaluation_six_grids_42600_C.json.gz",
+    "sha256": "6996bcb21c5107d5d29290ffa20f658136430421144cff06fcbfe6135f05d42f",
+    "policies": [
+      "B",
+      "C"
+    ]
+  },
+  {
+    "setting": "six_grids",
+    "seed": 42600,
+    "trace": "evaluation_six_grids_42600_A.json.gz",
+    "sha256": "f82817331a1982239ece49b5b6718fa34a61a2dd48a94a69aec87e22b7a59fec",
+    "policies": [
+      "A"
+    ]
+  },
+  {
+    "setting": "six_grids",
+    "seed": 42600,
+    "trace": "evaluation_six_grids_42600_G.json.gz",
+    "sha256": "30acc456992c48f0428f066a5d93a8ef35c077d44f5a044fd17d21dca822e841",
+    "policies": [
+      "F",
+      "G"
+    ]
+  },
+  {
+    "setting": "six_grids",
+    "seed": 42600,
+    "trace": "evaluation_six_grids_42600_D.json.gz",
+    "sha256": "d52ba9673d5ea6c4e3e65753e95a2a9d69e9fdfb5da71c9f12d3dc6f83871c08",
+    "policies": [
+      "D"
+    ]
+  },
+  {
+    "setting": "six_grids",
+    "seed": 42600,
+    "trace": "evaluation_six_grids_42600_E.json.gz",
+    "sha256": "44161a68797d7788058be158a699cc73fe4205b6d62660b9edc2581f8b751f5d",
+    "policies": [
+      "E"
+    ]
+  },
+  {
+    "setting": "limited_service",
+    "seed": 42800,
+    "trace": "evaluation_limited_service_42800_C.json.gz",
+    "sha256": "3b580e4d86c7139f0bab9073157a52de24a37245212b493c6b431ef4836d31f0",
+    "policies": [
+      "B",
+      "C"
+    ]
+  },
+  {
+    "setting": "limited_service",
+    "seed": 42800,
+    "trace": "evaluation_limited_service_42800_A.json.gz",
+    "sha256": "2f49082b77920ed3c9bc8968cb9e91f27fe700900a96a7034af1dd4c5415a8f8",
+    "policies": [
+      "A"
+    ]
+  },
+  {
+    "setting": "limited_service",
+    "seed": 42800,
+    "trace": "evaluation_limited_service_42800_G.json.gz",
+    "sha256": "cff6fee0555b8683943ff29a173538eeb1e99dd2cb50e86c75b04651086a0bf6",
+    "policies": [
+      "D",
+      "E",
+      "F",
+      "G"
+    ]
+  }
+]

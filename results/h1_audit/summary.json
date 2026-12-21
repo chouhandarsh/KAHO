@@ -1,0 +1,28 @@
+{
+  "pairs": 933,
+  "events": 10,
+  "acquisitions": 17,
+  "prior_parents": 409,
+  "fresh_acquisitions": 7,
+  "proposed_grids": 8,
+  "distinct_events": 7,
+  "proposed_parents": 455,
+  "reserved": 69,
+  "max_equal_groups": 8,
+  "proposed_tiles": 1798,
+  "failed_roles": [],
+  "validation": [
+    "midwest-flooding",
+    "santa-rosa-wildfire"
+  ],
+  "test": [
+    "hurricane-harvey-north",
+    "hurricane-harvey-south",
+    "hurricane-matthew",
+    "hurricane-michael",
+    "mexico-earthquake",
+    "palu-tsunami"
+  ],
+  "verified_partition": true,
+  "approved": false
+}

@@ -1,0 +1,15 @@
+{
+  "reproduced": 128,
+  "unique_weights": {
+    "hurricane-harvey-north": 3,
+    "hurricane-harvey-south": 3,
+    "hurricane-matthew": 3,
+    "hurricane-michael": 3,
+    "mexico-earthquake": 3,
+    "midwest-flooding": 3,
+    "palu-tsunami": 3,
+    "santa-rosa-wildfire": 3
+  },
+  "matthew_peak": 0.34041109681129456,
+  "seed": 1729
+}

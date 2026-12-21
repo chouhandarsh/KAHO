@@ -1,0 +1,153 @@
+{
+  "field": [
+    3
+  ],
+  "admitted": [
+    4
+  ],
+  "horizon": 142.0,
+  "reference": 592.0,
+  "residual": [
+    [
+      1,
+      154.0
+    ],
+    [
+      2,
+      120.0
+    ]
+  ],
+  "actions": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      2
+    ]
+  ],
+  "players": [
+    {
+      "uid": 3,
+      "point": [
+        298.0,
+        482.0
+      ],
+      "battery_j": 31159.999999999996,
+      "queue": [],
+      "previous": null,
+      "entry": null,
+      "protected": [],
+      "live": null,
+      "live_end_s": null,
+      "block_cell": null,
+      "surveying": false
+    },
+    {
+      "uid": 4,
+      "point": [
+        200,
+        0
+      ],
+      "battery_j": 38000.0,
+      "queue": [],
+      "previous": null,
+      "entry": null,
+      "protected": [],
+      "live": null,
+      "live_end_s": null,
+      "block_cell": null,
+      "surveying": false
+    }
+  ],
+  "oracle": {
+    "best": [
+      2,
+      2
+    ],
+    "phi": 0.1337988289850687,
+    "feasible": 9,
+    "equilibria": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "worst_equilibrium_phi": 0.13010479133145897,
+    "deviations": 36,
+    "residual": 0.0,
+    "seconds": 0.009847899986198172
+  },
+  "profiles": [
+    {
+      "actions": [
+        0,
+        0
+      ],
+      "phi": 0.0
+    },
+    {
+      "actions": [
+        0,
+        1
+      ],
+      "phi": 0.061426677697744125
+    },
+    {
+      "actions": [
+        0,
+        2
+      ],
+      "phi": 0.06014151041216301
+    },
+    {
+      "actions": [
+        1,
+        0
+      ],
+      "phi": 0.06131342347325802
+    },
+    {
+      "actions": [
+        1,
+        1
+      ],
+      "phi": 0.13010479133145897
+    },
+    {
+      "actions": [
+        1,
+        2
+      ],
+      "phi": 0.12145493388542103
+    },
+    {
+      "actions": [
+        2,
+        0
+      ],
+      "phi": 0.06400541091333521
+    },
+    {
+      "actions": [
+        2,
+        1
+      ],
+      "phi": 0.12543208861107932
+    },
+    {
+      "actions": [
+        2,
+        2
+      ],
+      "phi": 0.1337988289850687
+    }
+  ]
+}

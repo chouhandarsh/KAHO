@@ -1,0 +1,9 @@
+{
+  "estimate": -0.2166666666666667,
+  "lower": -0.40952380952380957,
+  "upper": -0.030952380952380953,
+  "sites": 5,
+  "finite_replicates": 2000,
+  "receiver_groups": 36,
+  "unique_target_order_groups": 18
+}

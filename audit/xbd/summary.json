@@ -1,0 +1,14 @@
+{
+  "pairs": 933,
+  "events": 10,
+  "hazard_types": 6,
+  "matching_geotransforms": 1866,
+  "shared_pixel_hash_groups": [],
+  "pairs_offset_over_half_pixel": 13,
+  "maximum_pair_offset_px": 1.4142135627068142,
+  "necessary_parents": 6,
+  "undersized_events": [
+    "guatemala-volcano"
+  ],
+  "split_assigned": false
+}

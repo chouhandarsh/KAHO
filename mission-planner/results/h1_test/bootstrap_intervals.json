@@ -1,0 +1,4046 @@
+{
+  "design": {
+    "draws": 2000,
+    "seed": 12017,
+    "geographic_groups": {
+      "hurricane-harvey-north": 25,
+      "hurricane-harvey-south": 9,
+      "hurricane-matthew": 9,
+      "hurricane-michael": 33,
+      "mexico-earthquake": 9,
+      "palu-tsunami": 9
+    },
+    "exact_unit_weight_score_checks": 150,
+    "duplicate_tile_reference_checks": [
+      {
+        "target": "hurricane-harvey-north",
+        "model": "source",
+        "order": 0,
+        "draw": 1,
+        "expanded_tiles": 104,
+        "matched": true
+      },
+      {
+        "target": "hurricane-harvey-north",
+        "model": "source",
+        "order": 0,
+        "draw": 2,
+        "expanded_tiles": 104,
+        "matched": true
+      },
+      {
+        "target": "hurricane-harvey-north",
+        "model": "hurricane-harvey-north",
+        "order": 1729,
+        "draw": 1,
+        "expanded_tiles": 104,
+        "matched": true
+      },
+      {
+        "target": "hurricane-harvey-north",
+        "model": "hurricane-harvey-north",
+        "order": 1729,
+        "draw": 2,
+        "expanded_tiles": 104,
+        "matched": true
+      },
+      {
+        "target": "hurricane-harvey-south",
+        "model": "source",
+        "order": 0,
+        "draw": 1,
+        "expanded_tiles": 36,
+        "matched": true
+      },
+      {
+        "target": "hurricane-harvey-south",
+        "model": "source",
+        "order": 0,
+        "draw": 2,
+        "expanded_tiles": 36,
+        "matched": true
+      },
+      {
+        "target": "hurricane-harvey-south",
+        "model": "hurricane-harvey-south",
+        "order": 1729,
+        "draw": 1,
+        "expanded_tiles": 36,
+        "matched": true
+      },
+      {
+        "target": "hurricane-harvey-south",
+        "model": "hurricane-harvey-south",
+        "order": 1729,
+        "draw": 2,
+        "expanded_tiles": 36,
+        "matched": true
+      },
+      {
+        "target": "hurricane-matthew",
+        "model": "source",
+        "order": 0,
+        "draw": 1,
+        "expanded_tiles": 60,
+        "matched": true
+      },
+      {
+        "target": "hurricane-matthew",
+        "model": "source",
+        "order": 0,
+        "draw": 2,
+        "expanded_tiles": 44,
+        "matched": true
+      },
+      {
+        "target": "hurricane-matthew",
+        "model": "hurricane-matthew",
+        "order": 1729,
+        "draw": 1,
+        "expanded_tiles": 60,
+        "matched": true
+      },
+      {
+        "target": "hurricane-matthew",
+        "model": "hurricane-matthew",
+        "order": 1729,
+        "draw": 2,
+        "expanded_tiles": 44,
+        "matched": true
+      },
+      {
+        "target": "hurricane-michael",
+        "model": "source",
+        "order": 0,
+        "draw": 1,
+        "expanded_tiles": 184,
+        "matched": true
+      },
+      {
+        "target": "hurricane-michael",
+        "model": "source",
+        "order": 0,
+        "draw": 2,
+        "expanded_tiles": 204,
+        "matched": true
+      },
+      {
+        "target": "hurricane-michael",
+        "model": "hurricane-michael",
+        "order": 1729,
+        "draw": 1,
+        "expanded_tiles": 184,
+        "matched": true
+      },
+      {
+        "target": "hurricane-michael",
+        "model": "hurricane-michael",
+        "order": 1729,
+        "draw": 2,
+        "expanded_tiles": 204,
+        "matched": true
+      },
+      {
+        "target": "mexico-earthquake",
+        "model": "source",
+        "order": 0,
+        "draw": 1,
+        "expanded_tiles": 40,
+        "matched": true
+      },
+      {
+        "target": "mexico-earthquake",
+        "model": "source",
+        "order": 0,
+        "draw": 2,
+        "expanded_tiles": 44,
+        "matched": true
+      },
+      {
+        "target": "mexico-earthquake",
+        "model": "mexico-earthquake",
+        "order": 1729,
+        "draw": 1,
+        "expanded_tiles": 40,
+        "matched": true
+      },
+      {
+        "target": "mexico-earthquake",
+        "model": "mexico-earthquake",
+        "order": 1729,
+        "draw": 2,
+        "expanded_tiles": 44,
+        "matched": true
+      },
+      {
+        "target": "palu-tsunami",
+        "model": "source",
+        "order": 0,
+        "draw": 1,
+        "expanded_tiles": 52,
+        "matched": true
+      },
+      {
+        "target": "palu-tsunami",
+        "model": "source",
+        "order": 0,
+        "draw": 2,
+        "expanded_tiles": 56,
+        "matched": true
+      },
+      {
+        "target": "palu-tsunami",
+        "model": "palu-tsunami",
+        "order": 1729,
+        "draw": 1,
+        "expanded_tiles": 52,
+        "matched": true
+      },
+      {
+        "target": "palu-tsunami",
+        "model": "palu-tsunami",
+        "order": 1729,
+        "draw": 2,
+        "expanded_tiles": 56,
+        "matched": true
+      }
+    ],
+    "thresholds": [
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.8999999999999999,
+      0.95
+    ],
+    "label_sha_checks": 460,
+    "frozen_scores_sha256": "19d3ab6c15064f9ba648c3df88341e05a3347948ab44f42eedb5d98180add48b"
+  },
+  "ranking": {
+    "all": {
+      "ap50_95_gain_vs_source_pp": {
+        "average_target": {
+          "estimate": -0.15476190476190474,
+          "lower": -0.321577380952381,
+          "upper": 0.1488095238095238,
+          "defined": 2000,
+          "undefined": 0
+        },
+        "pooled": {
+          "estimate": 0.10444858601409934,
+          "lower": -0.11401426140507252,
+          "upper": 0.2127866461388862,
+          "defined": 2000,
+          "undefined": 0
+        },
+        "pooled_kendall_tau_b": 0.06155632984901278,
+        "positive_targets": 2,
+        "negative_targets": 4,
+        "zero_targets": 0,
+        "undefined_targets": 0,
+        "all_targets_defined_draws": 2000
+      },
+      "ap50_95_gain_vs_own_pp": {
+        "average_target": {
+          "estimate": -0.15476190476190474,
+          "lower": -0.321577380952381,
+          "upper": 0.1488095238095238,
+          "defined": 2000,
+          "undefined": 0
+        },
+        "pooled": {
+          "estimate": 0.3687707641196013,
+          "lower": 0.14073818977392433,
+          "upper": 0.544295437970991,
+          "defined": 2000,
+          "undefined": 0
+        },
+        "pooled_kendall_tau_b": 0.2497096399535424,
+        "positive_targets": 2,
+        "negative_targets": 4,
+        "zero_targets": 0,
+        "undefined_targets": 0,
+        "all_targets_defined_draws": 2000
+      },
+      "ap50_gain_vs_source_pp": {
+        "average_target": {
+          "estimate": -0.1488095238095238,
+          "lower": -0.2501488095238096,
+          "upper": 0.17857142857142858,
+          "defined": 2000,
+          "undefined": 0
+        },
+        "pooled": {
+          "estimate": 0.12924398346973504,
+          "lower": -0.11954460740620695,
+          "upper": 0.2422777732760712,
+          "defined": 2000,
+          "undefined": 0
+        },
+        "pooled_kendall_tau_b": 0.08013937282229966,
+        "positive_targets": 2,
+        "negative_targets": 4,
+        "zero_targets": 0,
+        "undefined_targets": 0,
+        "all_targets_defined_draws": 2000
+      },
+      "ap50_gain_vs_own_pp": {
+        "average_target": {
+          "estimate": -0.1488095238095238,
+          "lower": -0.2501488095238096,
+          "upper": 0.17857142857142858,
+          "defined": 2000,
+          "undefined": 0
+        },
+        "pooled": {
+          "estimate": 0.4313264727331659,
+          "lower": 0.09033708775625962,
+          "upper": 0.5944129325014178,
+          "defined": 2000,
+          "undefined": 0
+        },
+        "pooled_kendall_tau_b": 0.289198606271777,
+        "positive_targets": 2,
+        "negative_targets": 4,
+        "zero_targets": 0,
+        "undefined_targets": 0,
+        "all_targets_defined_draws": 2000
+      }
+    },
+    "exclude_same_event": {
+      "ap50_95_gain_vs_source_pp": {
+        "average_target": {
+          "estimate": -0.22857142857142856,
+          "lower": -0.39407738095238093,
+          "upper": 0.0880952380952381,
+          "defined": 2000,
+          "undefined": 0
+        },
+        "pooled": {
+          "estimate": 0.07786116322701689,
+          "lower": -0.15444652908067544,
+          "upper": 0.1894981238273921,
+          "defined": 2000,
+          "undefined": 0
+        },
+        "pooled_kendall_tau_b": 0.04102564102564103,
+        "positive_targets": 1,
+        "negative_targets": 5,
+        "zero_targets": 0,
+        "undefined_targets": 0,
+        "all_targets_defined_draws": 2000
+      },
+      "ap50_95_gain_vs_own_pp": {
+        "average_target": {
+          "estimate": -0.22857142857142856,
+          "lower": -0.39407738095238093,
+          "upper": 0.0880952380952381,
+          "defined": 2000,
+          "undefined": 0
+        },
+        "pooled": {
+          "estimate": 0.31088180112570357,
+          "lower": 0.07410881801125703,
+          "upper": 0.5037757973733582,
+          "defined": 2000,
+          "undefined": 0
+        },
+        "pooled_kendall_tau_b": 0.2076923076923077,
+        "positive_targets": 1,
+        "negative_targets": 5,
+        "zero_targets": 0,
+        "undefined_targets": 0,
+        "all_targets_defined_draws": 2000
+      },
+      "ap50_gain_vs_source_pp": {
+        "average_target": {
+          "estimate": -0.22380952380952382,
+          "lower": -0.3107738095238095,
+          "upper": 0.1309821428571427,
+          "defined": 2000,
+          "undefined": 0
+        },
+        "pooled": {
+          "estimate": 0.1052532833020638,
+          "lower": -0.159859287054409,
+          "upper": 0.21745778611632263,
+          "defined": 2000,
+          "undefined": 0
+        },
+        "pooled_kendall_tau_b": 0.06410256410256411,
+        "positive_targets": 1,
+        "negative_targets": 5,
+        "zero_targets": 0,
+        "undefined_targets": 0,
+        "all_targets_defined_draws": 2000
+      },
+      "ap50_gain_vs_own_pp": {
+        "average_target": {
+          "estimate": -0.22380952380952382,
+          "lower": -0.3107738095238095,
+          "upper": 0.1309821428571427,
+          "defined": 2000,
+          "undefined": 0
+        },
+        "pooled": {
+          "estimate": 0.37279549718574106,
+          "lower": 0.005980300187617262,
+          "upper": 0.558935272045028,
+          "defined": 2000,
+          "undefined": 0
+        },
+        "pooled_kendall_tau_b": 0.2435897435897436,
+        "positive_targets": 1,
+        "negative_targets": 5,
+        "zero_targets": 0,
+        "undefined_targets": 0,
+        "all_targets_defined_draws": 2000
+      }
+    }
+  },
+  "policies": {
+    "all": {
+      "source": {
+        "KAHO KL": {
+          "gain_pp": {
+            "lower": -0.014939852069296728,
+            "upper": 0.082913988595032,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.019486358222041873,
+            "upper": 0.10006619111336634,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.5,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.019487008847695032,
+            "upper": 0.10071200003229341,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 0.16666666666666666,
+            "upper": 0.5,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 0.16666666666666666,
+            "upper": 0.6666666666666666,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "Cosine": {
+          "gain_pp": {
+            "lower": -0.02819571097542856,
+            "upper": 0.06459529935275253,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.03217272749471368,
+            "upper": 0.11659213787324127,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.5,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.03217272749471368,
+            "upper": 0.11686896111495275,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 0.0,
+            "upper": 0.3333333333333333,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 0.16666666666666666,
+            "upper": 0.6666666666666666,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "Euclidean": {
+          "gain_pp": {
+            "lower": -0.02819571097542856,
+            "upper": 0.06459529935275253,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.03217272749471368,
+            "upper": 0.11659213787324127,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.5,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.03217272749471368,
+            "upper": 0.11686896111495275,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 0.0,
+            "upper": 0.3333333333333333,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 0.16666666666666666,
+            "upper": 0.6666666666666666,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "Frechet": {
+          "gain_pp": {
+            "lower": 0.01640428457152758,
+            "upper": 0.07992997241146246,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.024023830363266233,
+            "upper": 0.07291655462168625,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.5,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.024409475867342427,
+            "upper": 0.07304235658950466,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 0.0,
+            "upper": 0.3333333333333333,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 0.3333333333333333,
+            "upper": 1.0,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "MMD": {
+          "gain_pp": {
+            "lower": -0.02819571097542856,
+            "upper": 0.06459529935275253,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.03217272749471368,
+            "upper": 0.11659213787324127,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.5,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.03217272749471368,
+            "upper": 0.11686896111495275,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 0.0,
+            "upper": 0.3333333333333333,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 0.0,
+            "upper": 0.5,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "Uniform random": {
+          "gain_pp": {
+            "lower": -0.008884895375544783,
+            "upper": 0.038588744586608575,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.05524358266291075,
+            "upper": 0.10576351974250185,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.2851190476190476,
+            "upper": 0.6190476190476191,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.05524358266291075,
+            "upper": 0.10607260245880502,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 0.14285714285714282,
+            "upper": 0.14285714285714282,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 0.42857142857142844,
+            "upper": 0.42857142857142844,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "External oracle": {
+          "gain_pp": {
+            "lower": 0.061070473377446845,
+            "upper": 0.1297391492462031,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.3333333333333333,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.0,
+            "upper": 0.0031960277071092953,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 1.0,
+            "upper": 1.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 1.0,
+            "upper": 1.0,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "No transfer": {
+          "gain_pp": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.061070473377446845,
+            "upper": 0.1297391492462031,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.06209340727487037,
+            "upper": 0.12976959142689792,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          },
+          "top3_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          }
+        },
+        "Keep own": {
+          "gain_pp": {
+            "lower": 0.0017977688205144163,
+            "upper": 0.09744331288089791,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": -0.0017694671040307246,
+            "upper": 0.0844880085110654,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.5,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": -0.001541897164292851,
+            "upper": 0.08513544267337853,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          },
+          "top3_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          }
+        },
+        "Oracle including retention": {
+          "gain_pp": {
+            "lower": 0.06209340727487037,
+            "upper": 0.12976959142689792,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": -0.003196027707109301,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          },
+          "top3_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          }
+        },
+        "KAHO cutoff": {
+          "gain_pp": {
+            "lower": -0.028231933291510483,
+            "upper": 0.05830676318064787,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.035802550544722304,
+            "upper": 0.12285965460879467,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.3333333333333333,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.03596906136166745,
+            "upper": 0.12285965460879467,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          },
+          "top3_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          }
+        },
+        "KAHO minus random": {
+          "estimate_pp": 0.028184078001092946,
+          "lower": -0.015932695298798906,
+          "upper": 0.0561076426124836,
+          "defined": 2000,
+          "undefined": 0
+        }
+      },
+      "own": {
+        "KAHO KL": {
+          "gain_pp": {
+            "lower": -0.04591577929539424,
+            "upper": 0.011843275124032738,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.019486358222041873,
+            "upper": 0.10006619111336634,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.3333333333333333,
+            "upper": 0.8333333333333334,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.03334200949103391,
+            "upper": 0.11579298055671342,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 0.16666666666666666,
+            "upper": 0.5,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 0.16666666666666666,
+            "upper": 0.6666666666666666,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "Cosine": {
+          "gain_pp": {
+            "lower": -0.058598500340569355,
+            "upper": -0.0057979416452724345,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.03217272749471368,
+            "upper": 0.11659213787324127,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.5,
+            "upper": 1.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.047133542722899706,
+            "upper": 0.13002929299733762,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 0.0,
+            "upper": 0.3333333333333333,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 0.16666666666666666,
+            "upper": 0.6666666666666666,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "Euclidean": {
+          "gain_pp": {
+            "lower": -0.058598500340569355,
+            "upper": -0.0057979416452724345,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.03217272749471368,
+            "upper": 0.11659213787324127,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.5,
+            "upper": 1.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.047133542722899706,
+            "upper": 0.13002929299733762,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 0.0,
+            "upper": 0.3333333333333333,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 0.16666666666666666,
+            "upper": 0.6666666666666666,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "Frechet": {
+          "gain_pp": {
+            "lower": -0.04756650586331562,
+            "upper": 0.035475906221464716,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.024023830363266233,
+            "upper": 0.07291655462168625,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.3333333333333333,
+            "upper": 0.8333333333333334,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.03814243443505953,
+            "upper": 0.08611150366172819,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 0.0,
+            "upper": 0.3333333333333333,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 0.3333333333333333,
+            "upper": 1.0,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "MMD": {
+          "gain_pp": {
+            "lower": -0.058598500340569355,
+            "upper": -0.0057979416452724345,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.03217272749471368,
+            "upper": 0.11659213787324127,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.5,
+            "upper": 1.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.047133542722899706,
+            "upper": 0.13002929299733762,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 0.0,
+            "upper": 0.3333333333333333,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 0.0,
+            "upper": 0.5,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "Uniform random": {
+          "gain_pp": {
+            "lower": -0.07509358215456464,
+            "upper": 0.000854881675086129,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.05524358266291075,
+            "upper": 0.10576351974250185,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.5,
+            "upper": 0.8095238095238094,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.062214955704217506,
+            "upper": 0.12128906307008475,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 0.14285714285714282,
+            "upper": 0.14285714285714282,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 0.42857142857142844,
+            "upper": 0.42857142857142844,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "External oracle": {
+          "gain_pp": {
+            "lower": -0.0017694671040307246,
+            "upper": 0.0844880085110654,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.5,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.0,
+            "upper": 0.030940147623122822,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 1.0,
+            "upper": 1.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 1.0,
+            "upper": 1.0,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "No transfer": {
+          "gain_pp": {
+            "lower": -0.09744331288089791,
+            "upper": -0.0017977688205144421,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.061070473377446845,
+            "upper": 0.1297391492462031,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.5,
+            "upper": 1.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.06984751159721918,
+            "upper": 0.14570196301570468,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          },
+          "top3_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          }
+        },
+        "Keep own": {
+          "gain_pp": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": -0.0017694671040307246,
+            "upper": 0.0844880085110654,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.019605565567545103,
+            "upper": 0.09430082416277899,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          },
+          "top3_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          }
+        },
+        "Oracle including retention": {
+          "gain_pp": {
+            "lower": 0.019605565567545103,
+            "upper": 0.09430082416277899,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": -0.030940147623122843,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          },
+          "top3_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          }
+        },
+        "KAHO cutoff": {
+          "gain_pp": {
+            "lower": -0.01060173982916894,
+            "upper": 0.0353840549322739,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": -0.010302731750910493,
+            "upper": 0.07484583340380856,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.5,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.011493872705098345,
+            "upper": 0.08254739190744947,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          },
+          "top3_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          }
+        },
+        "KAHO cutoff and positive DeltaK": {
+          "gain_pp": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": -0.0017694671040307246,
+            "upper": 0.0844880085110654,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.019605565567545103,
+            "upper": 0.09430082416277899,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          },
+          "top3_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          }
+        },
+        "KAHO minus random": {
+          "estimate_pp": 0.028184078001092953,
+          "lower": -0.01593269529879891,
+          "upper": 0.0561076426124836,
+          "defined": 2000,
+          "undefined": 0
+        }
+      }
+    },
+    "exclude_same_event": {
+      "source": {
+        "KAHO KL": {
+          "gain_pp": {
+            "lower": -0.02819571097542856,
+            "upper": 0.06459529935275253,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.022241124816169498,
+            "upper": 0.10360745238235773,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.5,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.0223962416369427,
+            "upper": 0.10395473315660296,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 0.0,
+            "upper": 0.3333333333333333,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 0.0,
+            "upper": 0.6666666666666666,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "Cosine": {
+          "gain_pp": {
+            "lower": -0.02819571097542856,
+            "upper": 0.06459529935275253,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.022241124816169498,
+            "upper": 0.10360745238235773,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.5,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.0223962416369427,
+            "upper": 0.10395473315660296,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 0.0,
+            "upper": 0.3333333333333333,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 0.0,
+            "upper": 0.6666666666666666,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "Euclidean": {
+          "gain_pp": {
+            "lower": -0.02819571097542856,
+            "upper": 0.06459529935275253,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.022241124816169498,
+            "upper": 0.10360745238235773,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.5,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.0223962416369427,
+            "upper": 0.10395473315660296,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 0.0,
+            "upper": 0.3333333333333333,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 0.0,
+            "upper": 0.6666666666666666,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "Frechet": {
+          "gain_pp": {
+            "lower": 0.01640428457152758,
+            "upper": 0.07992997241146246,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.013967021469604277,
+            "upper": 0.0601001257762316,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.5,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.014194335671267237,
+            "upper": 0.06042009932821556,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 0.0,
+            "upper": 0.5,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 0.3333333333333333,
+            "upper": 0.8333333333333334,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "MMD": {
+          "gain_pp": {
+            "lower": -0.02819571097542856,
+            "upper": 0.06459529935275253,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.022241124816169498,
+            "upper": 0.10360745238235773,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.5,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.0223962416369427,
+            "upper": 0.10395473315660296,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 0.0,
+            "upper": 0.3333333333333333,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 0.0,
+            "upper": 0.6666666666666666,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "Uniform random": {
+          "gain_pp": {
+            "lower": -0.014379113601682505,
+            "upper": 0.033182655062114506,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.05128813971443734,
+            "upper": 0.09636034176294006,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.2974206349206349,
+            "upper": 0.6428571428571429,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.05139239553035325,
+            "upper": 0.09663354089856764,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 0.15079365079365079,
+            "upper": 0.15079365079365079,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 0.4523809523809523,
+            "upper": 0.4523809523809523,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "External oracle": {
+          "gain_pp": {
+            "lower": 0.05175107798430464,
+            "upper": 0.11400574048782557,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.3333333333333333,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.0,
+            "upper": 0.0031960277071092953,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 1.0,
+            "upper": 1.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 1.0,
+            "upper": 1.0,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "No transfer": {
+          "gain_pp": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.05175107798430464,
+            "upper": 0.11400574048782557,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.05251467194968588,
+            "upper": 0.11440378576262045,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          },
+          "top3_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          }
+        },
+        "Keep own": {
+          "gain_pp": {
+            "lower": 0.0017977688205144163,
+            "upper": 0.09744331288089791,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": -0.010566643421374092,
+            "upper": 0.06958793192862363,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.5,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": -0.010072646083684036,
+            "upper": 0.07002090773561605,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          },
+          "top3_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          }
+        },
+        "Oracle including retention": {
+          "gain_pp": {
+            "lower": 0.05251467194968588,
+            "upper": 0.11440378576262045,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": -0.003196027707109301,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          },
+          "top3_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          }
+        },
+        "KAHO cutoff": {
+          "gain_pp": {
+            "lower": -0.040687515278693694,
+            "upper": 0.03754060449810709,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.03923632585034227,
+            "upper": 0.12378302496832233,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.3333333333333333,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.039523577175400275,
+            "upper": 0.12379514007746006,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          },
+          "top3_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          }
+        },
+        "KAHO minus random": {
+          "estimate_pp": 0.020901815949456063,
+          "lower": -0.02473129847593641,
+          "upper": 0.0466542820968405,
+          "defined": 2000,
+          "undefined": 0
+        }
+      },
+      "own": {
+        "KAHO KL": {
+          "gain_pp": {
+            "lower": -0.058598500340569355,
+            "upper": -0.0057979416452724345,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.022241124816169498,
+            "upper": 0.10360745238235773,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.5,
+            "upper": 1.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.03784743952820731,
+            "upper": 0.12068981951436647,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 0.0,
+            "upper": 0.3333333333333333,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 0.0,
+            "upper": 0.6666666666666666,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "Cosine": {
+          "gain_pp": {
+            "lower": -0.058598500340569355,
+            "upper": -0.0057979416452724345,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.022241124816169498,
+            "upper": 0.10360745238235773,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.5,
+            "upper": 1.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.03784743952820731,
+            "upper": 0.12068981951436647,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 0.0,
+            "upper": 0.3333333333333333,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 0.0,
+            "upper": 0.6666666666666666,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "Euclidean": {
+          "gain_pp": {
+            "lower": -0.058598500340569355,
+            "upper": -0.0057979416452724345,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.022241124816169498,
+            "upper": 0.10360745238235773,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.5,
+            "upper": 1.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.03784743952820731,
+            "upper": 0.12068981951436647,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 0.0,
+            "upper": 0.3333333333333333,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 0.0,
+            "upper": 0.6666666666666666,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "Frechet": {
+          "gain_pp": {
+            "lower": -0.04756650586331562,
+            "upper": 0.035475906221464716,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.013967021469604277,
+            "upper": 0.0601001257762316,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.3333333333333333,
+            "upper": 0.8333333333333334,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.028831859688186273,
+            "upper": 0.07733734620748307,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 0.0,
+            "upper": 0.5,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 0.3333333333333333,
+            "upper": 0.8333333333333334,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "MMD": {
+          "gain_pp": {
+            "lower": -0.058598500340569355,
+            "upper": -0.0057979416452724345,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.022241124816169498,
+            "upper": 0.10360745238235773,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.5,
+            "upper": 1.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.03784743952820731,
+            "upper": 0.12068981951436647,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 0.0,
+            "upper": 0.3333333333333333,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 0.0,
+            "upper": 0.6666666666666666,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "Uniform random": {
+          "gain_pp": {
+            "lower": -0.08207277729470484,
+            "upper": -0.0038278702040341374,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.05128813971443734,
+            "upper": 0.09636034176294006,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.5158730158730158,
+            "upper": 0.8293650793650794,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.05860198417025611,
+            "upper": 0.11601378980246176,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 0.15079365079365079,
+            "upper": 0.15079365079365079,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 0.4523809523809523,
+            "upper": 0.4523809523809523,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "External oracle": {
+          "gain_pp": {
+            "lower": -0.010566643421374092,
+            "upper": 0.06958793192862363,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.16666666666666666,
+            "upper": 0.5,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.0003027988269847486,
+            "upper": 0.03225743011667661,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": 1.0,
+            "upper": 1.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top3_hit": {
+            "lower": 1.0,
+            "upper": 1.0,
+            "defined": 2000,
+            "undefined": 0
+          }
+        },
+        "No transfer": {
+          "gain_pp": {
+            "lower": -0.09744331288089791,
+            "upper": -0.0017977688205144421,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": 0.05175107798430464,
+            "upper": 0.11400574048782557,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.5,
+            "upper": 1.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.06077340749578729,
+            "upper": 0.13341242172543766,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          },
+          "top3_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          }
+        },
+        "Keep own": {
+          "gain_pp": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": -0.010566643421374092,
+            "upper": 0.06958793192862363,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.012846514319974437,
+            "upper": 0.08259746456525777,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          },
+          "top3_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          }
+        },
+        "Oracle including retention": {
+          "gain_pp": {
+            "lower": 0.012846514319974437,
+            "upper": 0.08259746456525777,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": -0.03225743011667664,
+            "upper": -0.00030279882698475353,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          },
+          "top3_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          }
+        },
+        "KAHO cutoff": {
+          "gain_pp": {
+            "lower": -0.022167251564634782,
+            "upper": 0.016273752587276157,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": -0.0062702010140350374,
+            "upper": 0.07545735050212146,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.16666666666666666,
+            "upper": 0.6666666666666666,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.01631928732426879,
+            "upper": 0.0878083970660956,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          },
+          "top3_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          }
+        },
+        "KAHO cutoff and positive DeltaK": {
+          "gain_pp": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "external_oracle_gap_pp": {
+            "lower": -0.010566643421374092,
+            "upper": 0.06958793192862363,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "negative_fraction": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "retention_oracle_gap_pp": {
+            "lower": 0.012846514319974437,
+            "upper": 0.08259746456525777,
+            "defined": 2000,
+            "undefined": 0
+          },
+          "top1_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          },
+          "top3_hit": {
+            "lower": null,
+            "upper": null,
+            "defined": 0,
+            "undefined": 2000
+          }
+        },
+        "KAHO minus random": {
+          "estimate_pp": 0.020901815949456056,
+          "lower": -0.0247312984759364,
+          "upper": 0.04665428209684051,
+          "defined": 2000,
+          "undefined": 0
+        }
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "hurricane-harvey-south",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.11656068507161522,
+      "lower": 0.04478788886975208,
+      "upper": 0.230831622156616,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "hurricane-harvey-south",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.06692638434627844,
+      "lower": 0.0033259081786768748,
+      "upper": 0.17992534798465537,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "hurricane-harvey-south",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": 0.378280814669701,
+      "lower": 0.13365156365124367,
+      "upper": 0.8297311547022277,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "hurricane-harvey-south",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": 0.24882087088984872,
+      "lower": 0.04906021970366908,
+      "upper": 0.7139147744651696,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "hurricane-matthew",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.06257321063111686,
+      "lower": 0.011209939303159751,
+      "upper": 0.12302985517291772,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "hurricane-matthew",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.012938909905780074,
+      "lower": -0.023544673770401228,
+      "upper": 0.07348211286560662,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "hurricane-matthew",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": 0.16481478164871213,
+      "lower": -0.011827327147963633,
+      "upper": 0.3381983856759248,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "hurricane-matthew",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": 0.03535483786885988,
+      "lower": -0.17213886035744405,
+      "upper": 0.3046869517163235,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "hurricane-michael",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.04163792086608319,
+      "lower": -0.011232434547023152,
+      "upper": 0.09359275674382536,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "hurricane-michael",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.007996379859253588,
+      "lower": -0.06165083669281663,
+      "upper": 0.06018950810828068,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "hurricane-michael",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": 0.16090490667785887,
+      "lower": -0.062240583701656214,
+      "upper": 0.42092804621571667,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "hurricane-michael",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": 0.03144496289800661,
+      "lower": -0.17695472742099702,
+      "upper": 0.35814163455918113,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "mexico-earthquake",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.017823369743629146,
+      "lower": -0.04877134353555429,
+      "upper": 0.001381515510446808,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "mexico-earthquake",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.06745767046896593,
+      "lower": -0.12618271979732126,
+      "upper": -0.017102193674574905,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "mexico-earthquake",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": -0.0682803740804085,
+      "lower": -0.19946750803495783,
+      "upper": -0.010342396395582407,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "mexico-earthquake",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.19774031786026072,
+      "lower": -0.5007855007010331,
+      "upper": 0.07973198484846568,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "midwest-flooding",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.022181895678463973,
+      "lower": -0.033571424264782865,
+      "upper": 0.0807616693382257,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "midwest-flooding",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.02745240504687281,
+      "lower": -0.08589901105463096,
+      "upper": 0.02722461520727956,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "midwest-flooding",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": -0.05801767258689824,
+      "lower": -0.34736380628759844,
+      "upper": 0.1802166349892235,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "midwest-flooding",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.1874776163667505,
+      "lower": -0.48750767831206193,
+      "upper": 0.06572559939923069,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "palu-tsunami",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.056567928072751246,
+      "lower": -0.11508678084595993,
+      "upper": -0.011910487025290706,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "palu-tsunami",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.10620222879808804,
+      "lower": -0.21150020987258453,
+      "upper": -0.020039857733237732,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "palu-tsunami",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": -0.20298071221653743,
+      "lower": -0.392463830464096,
+      "upper": -0.07094387365879655,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "palu-tsunami",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.33244065599638967,
+      "lower": -0.702979849232116,
+      "upper": 0.04265982690386685,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "santa-rosa-wildfire",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.014867762991958855,
+      "lower": -0.03581882357446446,
+      "upper": 0.060410741856595014,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "santa-rosa-wildfire",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.03476653773337793,
+      "lower": -0.07634760567143545,
+      "upper": -0.0003490419328514966,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "santa-rosa-wildfire",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": -0.07705861088957017,
+      "lower": -0.315290645829614,
+      "upper": 0.12928379631526318,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-north",
+      "donor": "santa-rosa-wildfire",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.2065185546694224,
+      "lower": -0.3952656539233962,
+      "upper": -0.013546452348945344,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "hurricane-harvey-north",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.10912364132110049,
+      "lower": -0.011697464774356476,
+      "upper": 0.30008053725817074,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "hurricane-harvey-north",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.15184722191900502,
+      "lower": -0.30549913093107806,
+      "upper": 0.02540823516665026,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "hurricane-harvey-north",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": 0.293850113698015,
+      "lower": -0.00039211365215334324,
+      "upper": 0.8120775413896859,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "hurricane-harvey-north",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.6443907233938247,
+      "lower": -1.0188658469421146,
+      "upper": -0.18321938089138273,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "hurricane-matthew",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.14818137173699233,
+      "lower": 0.0729553195749333,
+      "upper": 0.23459698373345542,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "hurricane-matthew",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.11278949150311317,
+      "lower": -0.21150776946127392,
+      "upper": 0.013994038636446899,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "hurricane-matthew",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": 0.5538468933522963,
+      "lower": 0.22568849373638483,
+      "upper": 1.0080635784991137,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "hurricane-matthew",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.38439394373954344,
+      "lower": -0.7128302272248265,
+      "upper": -0.0018339527362701365,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "hurricane-michael",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.13107496466145951,
+      "lower": -0.008787634678307475,
+      "upper": 0.24823050437605915,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "hurricane-michael",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.129895898578646,
+      "lower": -0.23120943578204894,
+      "upper": -0.0246936701282785,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "hurricane-michael",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": 0.5537489924078024,
+      "lower": 0.14358295399420706,
+      "upper": 0.9344485050127277,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "hurricane-michael",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.3844918446840373,
+      "lower": -0.7649158898879121,
+      "upper": -0.14941200437558547,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "mexico-earthquake",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.10825769993181254,
+      "lower": -0.16663071140657715,
+      "upper": 0.009254790368262,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "mexico-earthquake",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.3692285631719181,
+      "lower": -0.46062884080330874,
+      "upper": -0.17456007729918543,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "mexico-earthquake",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": -0.21820865834040007,
+      "lower": -0.42207146098826953,
+      "upper": 0.3205256667613503,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "mexico-earthquake",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -1.1564494954322397,
+      "lower": -1.3948302097049023,
+      "upper": -0.6461065049587177,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "midwest-flooding",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.03006432560913319,
+      "lower": -0.13333407848474407,
+      "upper": 0.056740227442478954,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "midwest-flooding",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.2910351888492387,
+      "lower": -0.4622411650992147,
+      "upper": -0.08003794118679171,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "midwest-flooding",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": 0.08126122494862369,
+      "lower": -0.14906281750727987,
+      "upper": 0.30862317426579355,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "midwest-flooding",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.856979612143216,
+      "lower": -1.294209825305252,
+      "upper": -0.5124265912852399,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "palu-tsunami",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.16347269556337327,
+      "lower": -0.29241448166770967,
+      "upper": 0.02530369084807513,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "palu-tsunami",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.4244435588034787,
+      "lower": -0.6233865852720879,
+      "upper": -0.141874857472368,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "palu-tsunami",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": -0.20698587407667243,
+      "lower": -0.5337561136521729,
+      "upper": 0.32016457172366647,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "palu-tsunami",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -1.1452267111685122,
+      "lower": -1.4938950986123438,
+      "upper": -0.7067397566123599,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "santa-rosa-wildfire",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.0018512089089530355,
+      "lower": -0.09806332761531202,
+      "upper": 0.06894626446998815,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "santa-rosa-wildfire",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.26282207214905856,
+      "lower": -0.43820953225667003,
+      "upper": -0.056386015783104676,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "santa-rosa-wildfire",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": 0.06036288231395792,
+      "lower": -0.17939132076815828,
+      "upper": 0.40766495843540623,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-harvey-south",
+      "donor": "santa-rosa-wildfire",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.8778779547778818,
+      "lower": -1.3118717508001254,
+      "upper": -0.3204827075579956,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "hurricane-harvey-north",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.01029557314777881,
+      "lower": -0.0986434012645121,
+      "upper": 0.00811713078316721,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "hurricane-harvey-north",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.044661256959094585,
+      "lower": -0.16302771701480628,
+      "upper": 0.0028317033963364555,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "hurricane-harvey-north",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": -0.04706675242156475,
+      "lower": -0.07511135089281805,
+      "upper": 0.022693095021216844,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "hurricane-harvey-north",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.0666447051315671,
+      "lower": -0.5247410037680496,
+      "upper": 0.02132268642761636,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "hurricane-harvey-south",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.0439740781715256,
+      "lower": -0.03555551295805137,
+      "upper": 0.1296460754652153,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "hurricane-harvey-south",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.009608394360209835,
+      "lower": -0.04194977371360788,
+      "upper": 0.06141883142712657,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "hurricane-harvey-south",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": 0.04416130051320249,
+      "lower": -0.2449690736296433,
+      "upper": 0.7279555437376602,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "hurricane-harvey-south",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": 0.02458334780320014,
+      "lower": -0.2582348086187388,
+      "upper": 0.3445125163902189,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "hurricane-michael",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.041181555753548246,
+      "lower": -0.014201069584010533,
+      "upper": 0.12421884176483959,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "hurricane-michael",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.006815871942232483,
+      "lower": -0.05278646445357021,
+      "upper": 0.055443613707272424,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "hurricane-michael",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": -0.02199320481351801,
+      "lower": -0.11769048696127543,
+      "upper": 0.3191755674594354,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "hurricane-michael",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.041571157523520356,
+      "lower": -0.4927436958297148,
+      "upper": 0.17571727289607017,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "mexico-earthquake",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.001247416215944894,
+      "lower": -0.01941983555145767,
+      "upper": 0.007836251916640084,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "mexico-earthquake",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.035613100027260654,
+      "lower": -0.102462354494443,
+      "upper": 0.0021361305862388972,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "mexico-earthquake",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": -0.0031017717808385727,
+      "lower": -0.06409860397575201,
+      "upper": 0.039893962120580106,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "mexico-earthquake",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.02267972449084092,
+      "lower": -0.5383861326863404,
+      "upper": 0.07138354306093038,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "midwest-flooding",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.0020251879483429726,
+      "lower": -0.00812450689596394,
+      "upper": 0.00403531010941042,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "midwest-flooding",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.03639087175965874,
+      "lower": -0.10330075052685116,
+      "upper": 0.0006806647703662059,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "midwest-flooding",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": -0.052278769798170276,
+      "lower": -0.08718926314180594,
+      "upper": 0.009237826505548788,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "midwest-flooding",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.07185672250817263,
+      "lower": -0.538017717824676,
+      "upper": 0.0172454155091573,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "palu-tsunami",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.0002316567112560508,
+      "lower": -0.10034912279028983,
+      "upper": 0.05210260914853208,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "palu-tsunami",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.034134027100059715,
+      "lower": -0.12517635051418396,
+      "upper": 0.001695823436857077,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "palu-tsunami",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": -0.013030087018539466,
+      "lower": -0.058174348063129634,
+      "upper": 0.24589636451255492,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "palu-tsunami",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.03260803972854181,
+      "lower": -0.4053625677859231,
+      "upper": 0.06837439036024529,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "santa-rosa-wildfire",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.0011768215317728599,
+      "lower": -0.020516717252908854,
+      "upper": 0.00698663433096743,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "santa-rosa-wildfire",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.03554250534308862,
+      "lower": -0.11187289103208355,
+      "upper": 0.0035152382416647645,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "santa-rosa-wildfire",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": -0.015095983814715497,
+      "lower": -0.0757752163567116,
+      "upper": 0.04045551164651117,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-matthew",
+      "donor": "santa-rosa-wildfire",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.034673936524717834,
+      "lower": -0.5321265001973414,
+      "upper": 0.060922096498737394,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "hurricane-harvey-north",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.09524128475415598,
+      "lower": 0.027663403281250158,
+      "upper": 0.17099481547393325,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "hurricane-harvey-north",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.026786340190123232,
+      "lower": -0.09988226976413703,
+      "upper": 0.0352311045638595,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "hurricane-harvey-north",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": 0.25978699242335906,
+      "lower": 0.11183823980049024,
+      "upper": 0.4795139247794471,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "hurricane-harvey-north",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.1310528319051337,
+      "lower": -0.44765690454172335,
+      "upper": 0.13446116781139666,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "hurricane-harvey-south",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.1164559781221856,
+      "lower": 0.04198499542647293,
+      "upper": 0.1985068472044784,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "hurricane-harvey-south",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.005571646822093619,
+      "lower": -0.0620550661616372,
+      "upper": 0.05405488163619637,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "hurricane-harvey-south",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": 0.3843222629456855,
+      "lower": 0.23677697919309654,
+      "upper": 0.6126148909655338,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "hurricane-harvey-south",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.006517561382807235,
+      "lower": -0.27775184794794794,
+      "upper": 0.23928786564447993,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "hurricane-matthew",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.14413942138393246,
+      "lower": 0.05149540502601694,
+      "upper": 0.2648136786695435,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "hurricane-matthew",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.022111796439653237,
+      "lower": -0.03620808234895929,
+      "upper": 0.10366381997101895,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "hurricane-matthew",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": 0.2968881305856393,
+      "lower": 0.10649833479638077,
+      "upper": 0.5194657088533982,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "hurricane-matthew",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.09395169374285343,
+      "lower": -0.39044216538096227,
+      "upper": 0.13707222491071297,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "mexico-earthquake",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.03357928702346543,
+      "lower": -0.08186996341153215,
+      "upper": 0.019665162215914224,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "mexico-earthquake",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.15560691196774465,
+      "lower": -0.25805400114286164,
+      "upper": -0.046940985387426935,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "mexico-earthquake",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": -0.013994604549011358,
+      "lower": -0.19019600796120195,
+      "upper": 0.1900784911802274,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "mexico-earthquake",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.4048344288775041,
+      "lower": -0.774496907417182,
+      "upper": -0.08519669620068637,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "midwest-flooding",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.10985962365560135,
+      "lower": 0.01123620285738456,
+      "upper": 0.20950594998637495,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "midwest-flooding",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.012168001288677862,
+      "lower": -0.09017017192034661,
+      "upper": 0.06405443388839985,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "midwest-flooding",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": 0.4336682596008908,
+      "lower": 0.12528554152742288,
+      "upper": 0.7848937602676768,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "midwest-flooding",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": 0.04282843527239807,
+      "lower": -0.21021954566224105,
+      "upper": 0.22288811680925,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "palu-tsunami",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.10822227345143275,
+      "lower": -0.20946366416377335,
+      "upper": -0.007926752704877513,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "palu-tsunami",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.23024989839571197,
+      "lower": -0.3748698873930465,
+      "upper": -0.1107906292730739,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "palu-tsunami",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": -0.1602303878089517,
+      "lower": -0.41325260084837306,
+      "upper": 0.04577050707525516,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "palu-tsunami",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.5510702121374444,
+      "lower": -0.8946856348934963,
+      "upper": -0.2829850179674308,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "santa-rosa-wildfire",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.06964812575425416,
+      "lower": 0.015343798488804128,
+      "upper": 0.13756977290515235,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "santa-rosa-wildfire",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.05237949919002505,
+      "lower": -0.12725913174867784,
+      "upper": 0.04129506396280928,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "santa-rosa-wildfire",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": 0.12447796819273216,
+      "lower": 0.00397642176417329,
+      "upper": 0.2748851937717722,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "hurricane-michael",
+      "donor": "santa-rosa-wildfire",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.2663618561357606,
+      "lower": -0.5613883766775176,
+      "upper": 0.016532789571593355,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "hurricane-harvey-north",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.04684001205594821,
+      "lower": -0.06111818109839361,
+      "upper": 0.07621245714778303,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "hurricane-harvey-north",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.06781033790265838,
+      "lower": -0.059192816453972355,
+      "upper": 0.28500947155401757,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "hurricane-harvey-north",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": -0.21956783645975486,
+      "lower": -0.298163523173064,
+      "upper": 0.043754707706515905,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "hurricane-harvey-north",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.2656848934052038,
+      "lower": -0.42126078390738086,
+      "upper": 0.0429366286369132,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "hurricane-harvey-south",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.0017211892684793756,
+      "lower": -0.025052104297651513,
+      "upper": 0.02970107825658667,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "hurricane-harvey-south",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.022691515115189537,
+      "lower": -0.014506795342958288,
+      "upper": 0.30263535525125584,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "hurricane-harvey-south",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": 0.018819585436794888,
+      "lower": -0.07230463079716415,
+      "upper": 0.21290725142880995,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "hurricane-harvey-south",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.02729747150865408,
+      "lower": -0.23429713287906512,
+      "upper": 0.13562665645573566,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "hurricane-matthew",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.029943792667997775,
+      "lower": -0.04594281687563828,
+      "upper": 0.0737237443355517,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "hurricane-matthew",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.05091411851470793,
+      "lower": -0.042105158844957656,
+      "upper": 0.29938061377461717,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "hurricane-matthew",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": -0.192078565467201,
+      "lower": -0.23574692306311482,
+      "upper": 0.05982319444429466,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "hurricane-matthew",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.23819562241264994,
+      "lower": -0.3469034315084149,
+      "upper": 0.055255044519005335,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "hurricane-michael",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.052951952224677044,
+      "lower": -0.04342606853331745,
+      "upper": 0.08504217180757856,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "hurricane-michael",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.0739222780713872,
+      "lower": -0.04329052608299627,
+      "upper": 0.29193854988582774,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "hurricane-michael",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": -0.19651853153665325,
+      "lower": -0.24169294056479862,
+      "upper": 0.12201939458045298,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "hurricane-michael",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.24263558848210223,
+      "lower": -0.3476967098224366,
+      "upper": 0.08858131475135676,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "midwest-flooding",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.038181666879158124,
+      "lower": -0.30772452978223175,
+      "upper": 0.009831863810483787,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "midwest-flooding",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.017211341032447963,
+      "lower": -0.049578558380238766,
+      "upper": 0.19252321811746967,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "midwest-flooding",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": -0.21446016271566837,
+      "lower": -0.2758919960397147,
+      "upper": 0.0499969075307518,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "midwest-flooding",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.26057721966111735,
+      "lower": -0.397507816817364,
+      "upper": 0.03498465893402433,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "palu-tsunami",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.02173166840799927,
+      "lower": -0.29753402227054004,
+      "upper": 0.030602240370493552,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "palu-tsunami",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.0007613425612891059,
+      "lower": -0.023216757150001054,
+      "upper": 0.0417836121826001,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "palu-tsunami",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": 0.0016448252770959182,
+      "lower": -0.1721835968316327,
+      "upper": 0.22100387621953965,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "palu-tsunami",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.04447223166835305,
+      "lower": -0.24920864733938483,
+      "upper": 0.09207581573903462,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "santa-rosa-wildfire",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.023434295384892428,
+      "lower": -0.0499655071066751,
+      "upper": 0.008261847378801729,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "santa-rosa-wildfire",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": -0.002463969538182264,
+      "lower": -0.050204745928368745,
+      "upper": 0.2966040267727411,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "santa-rosa-wildfire",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": -0.19536732486442518,
+      "lower": -0.24803271437192018,
+      "upper": 0.03932090928115194,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "mexico-earthquake",
+      "donor": "santa-rosa-wildfire",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": -0.2414843818098741,
+      "lower": -0.36586364355047796,
+      "upper": 0.024024488832006325,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "hurricane-harvey-north",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.07135361523103016,
+      "lower": -0.07197871522255142,
+      "upper": 0.09338530502518387,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "hurricane-harvey-north",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.06668818100091119,
+      "lower": -0.04747170185629306,
+      "upper": 0.129212470264848,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "hurricane-harvey-north",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": 0.015676051037032585,
+      "lower": -0.3941010745969385,
+      "upper": 0.20807359519925303,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "hurricane-harvey-north",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": 0.061206928208215605,
+      "lower": -0.27912678042150196,
+      "upper": 0.3508505206122087,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "hurricane-harvey-south",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.013141423731032284,
+      "lower": -0.03836500031237579,
+      "upper": 0.06651643595474674,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "hurricane-harvey-south",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.0084759895009133,
+      "lower": -0.03894753994849649,
+      "upper": 0.11163120519658667,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "hurricane-harvey-south",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": -0.041205755131761466,
+      "lower": -0.39314008604798373,
+      "upper": 0.30327481007471174,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "hurricane-harvey-south",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": 0.004325122039421554,
+      "lower": -0.20374498596231672,
+      "upper": 0.4112980816483716,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "hurricane-matthew",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.08133934423598412,
+      "lower": -0.05486104692644109,
+      "upper": 0.09614979561366702,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "hurricane-matthew",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.07667391000586513,
+      "lower": -0.03956161454441357,
+      "upper": 0.13512315729201554,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "hurricane-matthew",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": 0.06287135608727401,
+      "lower": -0.3038749228124483,
+      "upper": 0.11036264216450262,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "hurricane-matthew",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": 0.10840223325845703,
+      "lower": -0.21455222437990223,
+      "upper": 0.35418994363779915,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "hurricane-michael",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.048516561016530985,
+      "lower": -0.06447081035840295,
+      "upper": 0.08980165998542274,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "hurricane-michael",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.043851126786412,
+      "lower": -0.04174580146720071,
+      "upper": 0.1066243080635236,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "hurricane-michael",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": 0.0036892626149651977,
+      "lower": -0.37607797243959196,
+      "upper": 0.1818914654056708,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "hurricane-michael",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": 0.04922013978614822,
+      "lower": -0.2525177638405585,
+      "upper": 0.37300207719661804,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "mexico-earthquake",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.08136648769460815,
+      "lower": -0.024896404489832703,
+      "upper": 0.1067732825576461,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "mexico-earthquake",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.07670105346448917,
+      "lower": 0.004962886940309847,
+      "upper": 0.13579484151971133,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "mexico-earthquake",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": 0.09505794020106817,
+      "lower": -0.17986241881234313,
+      "upper": 0.2089684671615635,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "mexico-earthquake",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": 0.14058881737225118,
+      "lower": -0.02256954476314535,
+      "upper": 0.3471731526740454,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "midwest-flooding",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.06773695910599643,
+      "lower": -0.09159439386164642,
+      "upper": 0.07703755176785418,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "midwest-flooding",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.06307152487587744,
+      "lower": -0.07033386276458332,
+      "upper": 0.109477669509446,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "midwest-flooding",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": 0.004332568076733286,
+      "lower": -0.4413303807087582,
+      "upper": 0.1804323794014963,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "midwest-flooding",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": 0.049863445247916305,
+      "lower": -0.3491037030037584,
+      "upper": 0.3287115780131399,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "santa-rosa-wildfire",
+      "baseline": "source",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.07259855322562052,
+      "lower": -0.06993191937271992,
+      "upper": 0.08423621359456637,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "santa-rosa-wildfire",
+      "baseline": "own",
+      "endpoint": "ap50_95",
+      "estimate_pp": 0.06793311899550153,
+      "lower": -0.04624881490733496,
+      "upper": 0.11203978415042486,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "santa-rosa-wildfire",
+      "baseline": "source",
+      "endpoint": "ap50",
+      "estimate_pp": 0.02903781180705241,
+      "lower": -0.36513625693812723,
+      "upper": 0.05714243393724838,
+      "defined": 2000,
+      "undefined": 0
+    },
+    {
+      "target": "palu-tsunami",
+      "donor": "santa-rosa-wildfire",
+      "baseline": "own",
+      "endpoint": "ap50",
+      "estimate_pp": 0.07456868897823543,
+      "lower": -0.24503468798487982,
+      "upper": 0.25488133670221147,
+      "defined": 2000,
+      "undefined": 0
+    }
+  ],
+  "conditioning": "Conditional on these target acquisitions, descriptors and donor bank."
+}

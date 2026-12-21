@@ -1,0 +1,38 @@
+{
+  "observed_world": {
+    "vehicles": 1,
+    "type": "Windows ArduRover SITL",
+    "route_evidence": "outputs/run_001/sitl/routing_observed.json",
+    "synchronized_camera": false,
+    "evaluation_use": "telemetry audit only"
+  },
+  "recorded_satellite_replay": {
+    "world_type": "xBD acquisitions",
+    "manifest": "outputs/run_001/locked_satellite_parents.csv",
+    "split_unit": "independent acquisition event, with both Harvey grids grouped"
+  },
+  "planned_aircraft_routes": [
+    {"role": "active", "sysid": 101, "sitl_instance": 0, "inspection_tcp": 5850, "controller_udp": 14601, "camera": "/kaho/u101/image", "odom": "/kaho/u101/odom"},
+    {"role": "active", "sysid": 102, "sitl_instance": 1, "inspection_tcp": 5851, "controller_udp": 14602, "camera": "/kaho/u102/image", "odom": "/kaho/u102/odom"},
+    {"role": "active", "sysid": 103, "sitl_instance": 2, "inspection_tcp": 5852, "controller_udp": 14603, "camera": "/kaho/u103/image", "odom": "/kaho/u103/odom"},
+    {"role": "reserve", "sysid": 104, "sitl_instance": 3, "inspection_tcp": 5853, "controller_udp": 14604, "camera": "/kaho/u104/image", "odom": "/kaho/u104/odom"}
+  ],
+  "deployment_camera_split": {
+    "status": "pending",
+    "reason": "No camera-bearing aircraft world or independently reviewed simulated house annotations were available",
+    "required_fields": ["scene_hash", "scene_role", "site_block", "building_id_namespace", "camera_calibration", "verified_vehicle_spawn_xyz_m", "source_clock"]
+  },
+  "mission_scenario_design": [
+    "nominal",
+    "one battery retirement",
+    "simultaneous retirement requests",
+    "finished-grid field helper",
+    "competing helpers",
+    "unavailable reserves",
+    "degraded connectivity",
+    "receiver already has a similar adapter"
+  ],
+  "mission_evidence_status": "untested",
+  "mission_primary_proposed": "Paired full-region absolute unique-house-count error by deadline, full policy versus same scheduler without transfer and knowledge term",
+  "qualification": "Reserved routes and scenario names do not represent executed missions"
+}

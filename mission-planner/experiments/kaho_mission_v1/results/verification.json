@@ -1,0 +1,26 @@
+{
+  "control_logs": 7,
+  "pilot_logs": 480,
+  "events_reconciled": 2548994,
+  "byte_identical_seed_zero_replays": {
+    "default": "4da8edf6437935614ea504ff7684c654a0b102c70a5cda6b95b4931ee4104e2c",
+    "deadline_30": "6904b9574cc1be7df4c297e75ed366e0ea04148721a8e02093a34185adf1fdc6",
+    "deadline_60": "68b52b306eff31fadf91a81db29d19623484bfd72f218a434851f94ac52601b9",
+    "deadline_120": "59ed7e3d904530518cef45b6baa41751442e3539b24e90f2c5f402136cd167f5",
+    "endurance_20": "f3f2e85008e36727136e991164220cecd3c2b088de899b136aabedf73a6f67bf",
+    "endurance_40": "bb0e7d3092acbed731d78fe838cc35d3500598e492b7cbe3dc8f2cd510ab51c8",
+    "service_05": "e1928e8a2676024fcd8cd523ea27de213dbac5af872b9945bfcb858001188ff0",
+    "service_20": "5c3c508638bb7ffebbf0df5745770d8237f33fb173539d40e4be2f6967213185",
+    "low_work": "182c4e3da4d0f68d4b90b69aa4f6bdf51a6695fe688f1f39e7ab2d2fdcfcdb55",
+    "high_work": "4534c5045f5fd764f289f1a1248ceddff765b82fe673548400eba01e65077e93",
+    "mixed": "18efa92df241b8b5b26e22dce86cafbc378f96022a2271d6f95be0353396c74b",
+    "clustered": "bc51ff7997bf6a94138e1f700d4e8b95338cbf89f7bf9a51e21e3b4acab14219",
+    "fleet_04": "5034eddafd40cf45bec4e7786b942aa2d91c7f922d753779a8845d5ad492baae",
+    "fleet_05": "8fd13bc96c4ce1b6fa7cd196d73df738f082b1d357035b347abe16fed0bc4aa1",
+    "fleet_07": "13d36999062ce17dd7c942237975a96490a65357b0cf869e1b14ad71cb03c81e",
+    "direct_charge": "79d30388c67f77fea050cae5f81f36de45882b876e1ac2429ba92faaffb494d6"
+  },
+  "vector_pdf_and_600_dpi_pairs": 7,
+  "summary_sha256": "3a106298767b4ce780f61e59091f95f848a3518d6c62c8e5f64391d1f327b556",
+  "tests": "Passed. See tests.log."
+}

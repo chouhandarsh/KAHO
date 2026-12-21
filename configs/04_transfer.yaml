@@ -1,0 +1,9 @@
+{
+  "seed": 1729,
+  "source": {"TRAIN": 261, "SOURCE_VAL": 46},
+  "target": {"ADAPT": 24, "VAL": 10, "STREAM": 12, "TEST": 24},
+  "min_components": 8,
+  "min_positive_parents_labeled": 3,
+  "tile": 512,
+  "min_side": 2
+}

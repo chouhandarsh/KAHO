@@ -1,0 +1,30 @@
+region_m: [1000, 1000]
+grid_side_m: 500
+base_m: [500, 500]
+survey_speed_mps: 5
+travel_speed_mps: 10
+strip_spacing_m: 50
+scan_axis: y
+survey_power_w: 150
+travel_power_w: 180
+battery_endurance_s: 1800
+safety_fraction: 0.20
+deadline_s: 3600
+setup_s: 0
+turn_90_s: 2
+followup_s: 5
+followup_probability: 0.20
+upload_s: 0
+upload_power_w: 150
+building_density_per_km2:
+  low: 100
+  medium: 600
+  high: 1800
+  mixed: [100, 600, 1200, 1800]
+  clustered: 900
+cluster_count: 5
+cluster_sigma_m: 65
+cluster_uniform_fraction: 0.20
+master_seed: 12020
+random_seeds: 30
+exhaustive_strip_limit: 12

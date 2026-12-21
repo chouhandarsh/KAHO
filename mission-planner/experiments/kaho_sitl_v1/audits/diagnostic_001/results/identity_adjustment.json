@@ -1,0 +1,7 @@
+{
+  "note": "Descriptive partial rank association; fixed decision and donor intercepts; not a new selection rule",
+  "blocks": 18,
+  "raw_rank_correlation": -0.18650793650793654,
+  "partial_rank_correlation": 0.05091362155330444,
+  "ap_rank_variance_explained_by_donor_and_block": 0.4235080143168378
+}

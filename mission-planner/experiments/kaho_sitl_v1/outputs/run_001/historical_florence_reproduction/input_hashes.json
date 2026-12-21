@@ -1,0 +1,12 @@
+{
+  "scripts/08_stream.py": "cffbbe9ac50be40f830eb2444c2e539416a60afb9163ebfbd82d9202509292a7",
+  "scripts/07_transfer.py": "8a50c17ccbb2c0917c390a92e109d05a69cb21211bc6ae3d27d71bb4628bea25",
+  "configs/08_stream.yaml": "7f681515f46f8d868ba0d5c57ea1b9ac8d32f44e04a75f76bfb11afcf5f1695f",
+  "results/transfer/splits/parents.csv": "2b9e883a00aad1a2f0f1b1668b2f3af5d0476e2633acbfbaf620aefbd0b9bd26",
+  "results/transfer/splits/tiles.csv": "e5def0bae3f955b795b81c6b8322fc7c6f669227a9e05985509c348417c22600",
+  "checkpoints/tta/source_stats.pt": "d7c5f697f4b1da8c256889d43cad1d09656651ee9587343aca9dd1d384da4d73",
+  "results/continual_tta/summary.json": "46c0435f846432a9a2ec39700dd6317b75e844e22c7caba79b996f898cd00a88",
+  "checkpoints/tta/adapter_1729_24.kaho": "5eba96cbf072f7009436fce47c1a58b63b67617ea4a8f1f8cc2e737d6ce142b1",
+  "checkpoints/tta/adapter_2718_24.kaho": "bd7a480b995c164468aaa76e285ec528c62290d6cc456cf289b708c8e21041d3",
+  "checkpoints/tta/adapter_31415_24.kaho": "f3552dd5b83541f7dfef2dc74d46a1034050256193c9185e744659cbab588601"
+}

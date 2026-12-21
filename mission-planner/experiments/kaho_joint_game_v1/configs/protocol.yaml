@@ -1,0 +1,26 @@
+revision: phase2c-v1
+manuscript_sha256: b314e260323a47562dd4d49c920d09c84a508ad93d359fb273b16d55a096463a
+weights: {alpha: 0.5, beta: 0.5, gamma: 0.0}
+standby_floor: 1
+slot_blocks: 2
+max_slots: 10
+development_seed_base: 31000
+development_per_setting: 2
+evaluation_seed_base: 41000
+stride: 200
+primary: [default, heterogeneous]
+bootstrap_seed: 91383
+bootstrap_replicates: 4000
+floor_sensitivity_setting: limited_service
+floor_sensitivity_seeds: 12
+settings:
+  default: {seeds: 32, changes: {}}
+  low_uniform: {seeds: 12, changes: {deadline_s: 7200, buildings: {density_per_km2: 200}}}
+  mixed_density: {seeds: 12, changes: {buildings: {layout: mixed}}}
+  clustered: {seeds: 12, changes: {buildings: {layout: clustered}}}
+  heterogeneous: {seeds: 32, changes: {buildings: {layout: mixed, mixed_multipliers: [2.4, 0.04, 0.09, 1.6]}}}
+  short_three_active: {seeds: 12, changes: {deadline_s: 3600, initial_active: 3, physical_fleet: 5}}
+  no_initial_reserve: {seeds: 12, changes: {physical_fleet: 4}}
+  more_reserves_dense: {seeds: 12, changes: {physical_fleet: 8, buildings: {density_per_km2: 950}}}
+  six_grids: {seeds: 12, changes: {area_m: [2400, 1800], base_m: [1200, 900], grid_shape: [3, 2], initial_active: 6, physical_fleet: 9, buildings: {layout: mixed, mixed_multipliers: [1.9, 0.25, 1.2, 0.4, 1.8, 0.8]}}}
+  limited_service: {seeds: 12, changes: {deadline_s: 4800, endurance_s: 1200, service: {swap_bays: 1, chargers: 1, spare_packs: 1, swap_s: 900, charge_s: 1200}}}

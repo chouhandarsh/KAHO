@@ -1,0 +1,17 @@
+{
+  "temperature": 896,
+  "epsilon": 1e-06,
+  "measurements": 192,
+  "external_rows": 168,
+  "external_min": 8.631491871757707e-09,
+  "external_max": 0.2575971044832912,
+  "external_median": 0.040486194185028954,
+  "near_zero": 9,
+  "exact_zero": 0,
+  "near_one": 0,
+  "own_median": 0.4517599969435598,
+  "own_max_count": 24,
+  "max_seed_spread": 1.1102230246251565e-16,
+  "max_floored": 0,
+  "max_dimension_share": 0.26026334401677076
+}

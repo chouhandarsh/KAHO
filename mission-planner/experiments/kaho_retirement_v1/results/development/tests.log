@@ -1,0 +1,14 @@
+test_cached_current_avoids_both_costs (test_retirement.Retirement.test_cached_current_avoids_both_costs) ... ok
+test_control_b_both_continuity_endpoints (test_retirement.Retirement.test_control_b_both_continuity_endpoints) ... ok
+test_failed_transmission_does_not_cache_checkpoint (test_retirement.Retirement.test_failed_transmission_does_not_cache_checkpoint) ... ok
+test_fixed_threshold_does_not_bypass_guard (test_retirement.Retirement.test_fixed_threshold_does_not_bypass_guard) ... ok
+test_reference_equations_and_monotonicity (test_retirement.Retirement.test_reference_equations_and_monotonicity) ... ok
+test_retire_without_successor_and_report_censoring (test_retirement.Retirement.test_retire_without_successor_and_report_censoring) ... ok
+test_serialize_transmit_return_energy_conserved (test_retirement.Retirement.test_serialize_transmit_return_energy_conserved) ... ok
+test_stale_version_does_not_suppress_upload (test_retirement.Retirement.test_stale_version_does_not_suppress_upload) ... ok
+test_unavailable_or_impossible_link_recovers (test_retirement.Retirement.test_unavailable_or_impossible_link_recovers) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.075s
+
+OK

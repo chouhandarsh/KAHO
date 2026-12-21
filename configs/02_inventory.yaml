@@ -1,0 +1,13 @@
+# Official Challenge test release. The .tar download is gzip compressed.
+input_dir: ~/Downloads
+archives:
+  images:
+    filename: test_images_labels_targets.tar
+    sha1: 86ed3dba2f8d16ceceb75d451005054fefa9616f
+    sha256: 0fcdbfe3ee7d0842729dd2230217e74b2f12be35546ff666df4dae5388e2541c
+  transforms:
+    filename: xview_geotransforms.json.tgz
+    sha1: 0b3bda08084ac102d8b540261ebbba0094203a2f
+    sha256: b15f68fa47b3d02c812ce81ef86266975dd8a43a748a2ccc93918e6fab24619f
+# Necessary counts only. Passing this bound does not establish statistical adequacy.
+minimum_distinct_parents: {ADAPT: 2, DESC_B: 2, VAL: 1, TEST: 1}

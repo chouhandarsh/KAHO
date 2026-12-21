@@ -1,0 +1,7 @@
+target,tiles,labels,crowded_tiles,boxes_beyond_cap,hard_recall_ceiling
+hurricane-harvey-north,104,2658,1,31,0.9883370955605718
+hurricane-harvey-south,36,553,0,0,1.0
+hurricane-matthew,44,259,0,0,1.0
+hurricane-michael,176,2742,0,0,1.0
+mexico-earthquake,44,4108,14,1006,0.755111976630964
+palu-tsunami,56,4247,21,1229,0.7106192606545797

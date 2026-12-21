@@ -1,0 +1,11 @@
+event,disaster_type,paired_parents,post_catalogs,below_necessary_bound
+guatemala-volcano,volcano,5,1,True
+hurricane-florence,flooding,108,2,False
+hurricane-harvey,flooding,108,1,False
+hurricane-matthew,wind,73,5,False
+hurricane-michael,wind,98,1,False
+mexico-earthquake,earthquake,38,1,False
+midwest-flooding,flooding,80,3,False
+palu-tsunami,tsunami,42,1,False
+santa-rosa-wildfire,fire,74,1,False
+socal-fire,fire,307,1,False

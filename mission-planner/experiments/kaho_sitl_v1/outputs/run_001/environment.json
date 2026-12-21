@@ -1,0 +1,70 @@
+{
+  "observed_utc": "2026-12-19T17:46:25.019865+00:00",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "cpu_architecture": "AMD64",
+  "logical_cpus": 20,
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "executable": "C:\\Users\\darsh\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+  "executables": {
+    "python": "C:\\Users\\darsh\\AppData\\Local\\Programs\\Python\\Python311\\python.EXE",
+    "uv": "C:\\Users\\darsh\\.local\\bin\\uv.EXE",
+    "wsl": "C:\\Windows\\system32\\wsl.EXE",
+    "ffmpeg": null,
+    "gst-launch-1.0": null,
+    "gz": null,
+    "nvidia-smi": "C:\\Windows\\system32\\nvidia-smi.EXE"
+  },
+  "probes": [
+    {
+      "command": [
+        "wsl.exe",
+        "--list",
+        "--verbose"
+      ],
+      "returncode": 0,
+      "stdout": "NAME              STATE           VERSION\r\n* Ubuntu-24.04      Stopped         2\r\n  docker-desktop    Stopped         2",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "nvidia-smi",
+        "--query-gpu=name,memory.total,memory.used,driver_version",
+        "--format=csv,noheader"
+      ],
+      "returncode": 0,
+      "stdout": "NVIDIA GeForce RTX 5050 Laptop GPU, 8151 MiB, 2006 MiB, 610.74",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "powershell.exe",
+        "-NoProfile",
+        "-Command",
+        "Get-Process -Name MissionPlanner,ArduRover,ArduCopter,gz,gzserver,ffmpeg -ErrorAction SilentlyContinue | Select-Object Name,Id,Path | ConvertTo-Json -Compress"
+      ],
+      "returncode": 1,
+      "stdout": "[{\"Name\":\"ArduRover\",\"Id\":16404,\"Path\":\"C:\\\\Users\\\\darsh\\\\OneDrive\\\\Documents\\\\Mission Planner\\\\sitl\\\\ArduRover.exe\"},{\"Name\":\"MissionPlanner\",\"Id\":49612,\"Path\":\"D:\\\\MissionPlanner.exe\"}]",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "D:\\Pytorch\\venv\\Scripts\\python.exe",
+        "-B",
+        "-c",
+        "import sys, torch, torchvision, numpy, PIL; print(sys.version); print(torch.__version__,torchvision.__version__,numpy.__version__,PIL.__version__); print(torch.cuda.get_device_name() if torch.cuda.is_available() else 'unavailable')"
+      ],
+      "returncode": 0,
+      "stdout": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]\r\n2.14.0+cu132 0.29.0+cu132 2.2.6 12.3.0\r\nNVIDIA GeForce RTX 5050 Laptop GPU",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "netstat",
+        "-ano"
+      ],
+      "returncode": 0,
+      "stdout": "TCP    0.0.0.0:5760           0.0.0.0:0              LISTENING       16404\nTCP    0.0.0.0:5762           0.0.0.0:0              LISTENING       16404\nTCP    127.0.0.1:5760         127.0.0.1:58125        ESTABLISHED     16404\nTCP    127.0.0.1:58125        127.0.0.1:5760         ESTABLISHED     49612\nUDP    0.0.0.0:5600           *:*                                    49612\nUDP    0.0.0.0:5601           *:*                                    49612\nUDP    0.0.0.0:14550          *:*                                    49612\nUDP    0.0.0.0:14551          *:*                                    49612",
+      "stderr": ""
+    }
+  ]
+}

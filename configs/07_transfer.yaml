@@ -1,0 +1,5 @@
+{
+ "step":24, "timing_repeats":10, "link_mbps":[1,10,100],
+ "test_tiles":94, "test_boxes":331, "test_parents":24,
+ "adapt_parents":24, "bootstrap_reps":2000, "bootstrap_seed":7021
+}

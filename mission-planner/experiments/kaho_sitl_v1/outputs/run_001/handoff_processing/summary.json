@@ -1,0 +1,16 @@
+{
+  "repeats": 15,
+  "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "torch": "2.14.0+cu132",
+  "image": "data/h1_validation/midwest-flooding_00000104_0.npz",
+  "transport_measured": false,
+  "assumptions": "ideal 1 Mbps serialization of bits only; no loss, contention or round trip",
+  "median": {
+    "serialize_ms": 5.586299987044185,
+    "verify_ms": 7.318699994357303,
+    "load_ms": 9.254800010239705,
+    "predict_one_frame_ms": 67.12679998599924,
+    "local_total_ms": 90.8556999929715,
+    "ideal_1_mbps_ms": 1102.6
+  }
+}

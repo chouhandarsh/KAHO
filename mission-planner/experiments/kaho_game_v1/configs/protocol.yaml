@@ -1,0 +1,43 @@
+revision: phase2b-v1
+manuscript_sha256: 2e65850aa334d323ac0535caf6ac192cb4a7b20ac35b3c31e53dba8321ea8468
+weights: {alpha: 0.5, beta: 0.5, gamma: 0.0}
+comparison: [B6, B5]
+workload_reference: total_initial_mission_wu
+slot_blocks: 2
+max_slots: 10
+improvement_tolerance: 1.0e-12
+bootstrap_replicates: 4000
+bootstrap_seed: 91382
+separation_screen_m: 10.0
+development_seed_base: 18000
+development_seeds_per_setting: 30
+evaluation_seed_base: 22000
+per_setting_stride: 200
+periodic_setting: heterogeneous
+periodic_seconds: 60
+periodic_seeds: 30
+settings:
+  default:
+    seeds: 100
+    primary: true
+    changes: {}
+  low_uniform:
+    seeds: 30
+    primary: false
+    changes: {deadline_s: 7200, buildings: {density_per_km2: 200}}
+  mixed_density:
+    seeds: 30
+    primary: false
+    changes: {buildings: {layout: mixed}}
+  clustered:
+    seeds: 30
+    primary: false
+    changes: {buildings: {layout: clustered}}
+  heterogeneous:
+    seeds: 100
+    primary: true
+    changes: {buildings: {layout: mixed, mixed_multipliers: [2.4, 0.04, 0.09, 1.6]}}
+  short_three_active:
+    seeds: 30
+    primary: false
+    changes: {deadline_s: 3600, initial_active: 3, physical_fleet: 5}

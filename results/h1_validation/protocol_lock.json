@@ -1,0 +1,17 @@
+{
+  "results/h1_validation/PROTOCOL.md": "a4bb82ebe9ba8490774d263283ff2c099a8b68dfea4b39ebf391e2967cef2063",
+  "results/h1_validation/calibration.json": "6e95a65736100aeb0802a20b486bc0c2e79dfbaffeb36b54c9498f2090b14413",
+  "results/h1_validation/results.csv": "61b1e8a834e61bb323d1e6dd7b947a73a24b1605a83234875704264c9ac3a65f",
+  "results/h1_validation/intervals.csv": "e67510c5991292f1ef9fd0adecf11e7d20d03aa1a081fee3dc4249680f07676c",
+  "configs/05_source.yaml": "212f6ad5f722a21695768f09d311dd431c1cd28dbd1b9fc475636b46a72a99af",
+  "configs/06_tta.yaml": "71529beec5d2a932688e69a0a8e331d42d259166969986886fd10166226c87d6",
+  "configs/11_h1.yaml": "21cdbce462c2eb75e67b601c0abceade1e36e21629a164cf7a7be50c3d67b244",
+  "configs/12_validation.yaml": "8112d9efd5ff6d3c7fbd75ae01c91a95cc543ffc8ca5e28d7188727b681152d6",
+  "results/h1/locked_parents.csv": "1d33a4fbb12f897ce5296b5471c1ee4977ad5543db4b5ae3afa05aadf84f019b",
+  "results/h1/checkpoints.csv": "1fdc30110d30f33ced757102a5f8968ef90e4549e0f06458526a22b97dc748ef",
+  "results/h1/h0.npz": "94bf8c059aa859cc6049829920d82e13412b28670b15804b35482fabbe660d78",
+  "scripts/12_analysis.py": "f879f0af8d621029bc137160df5b9183466696b4747ac3eeeddfe5d29e3b6fbf",
+  "scripts/kaho_similarity.py": "03f6a51fc1c706383ed3902c4b729002e1c2da2a11e73f1188a637afa6238c13",
+  "scripts/kaho_source.py": "2c1c785f843f9e38306b4fe24cd2fec3a24f7c001a6dc4883b257058219935c4",
+  "scripts/kaho_tta.py": "485088920f9a2216400c03fc86e395b1afdd6f04eb23a6c3db4378d1597ad087"
+}

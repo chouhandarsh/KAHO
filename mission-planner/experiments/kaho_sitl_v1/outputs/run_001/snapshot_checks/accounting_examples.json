@@ -1,0 +1,31 @@
+{
+  "classification": "declared static input examples; no flown mission",
+  "reserve_quantile": {
+    "conditional_mean_occupied": 1.0,
+    "conditional_quantile": 2,
+    "physical_reserves": 3
+  },
+  "readiness": {
+    "waiting_s": 8,
+    "cached_s": 2.5,
+    "own_s": 1.2
+  },
+  "energy_uncached": {
+    "upload_s": 1.0,
+    "upload_j": 11.0,
+    "threshold_j": 111.0,
+    "guard_j": 15.0,
+    "retire": true,
+    "upload_budget_available": true,
+    "uplink_available": true
+  },
+  "energy_cached": {
+    "upload_s": 0.0,
+    "upload_j": 0.0,
+    "threshold_j": 100.0,
+    "guard_j": 15.0,
+    "retire": false,
+    "upload_budget_available": false,
+    "uplink_available": true
+  }
+}

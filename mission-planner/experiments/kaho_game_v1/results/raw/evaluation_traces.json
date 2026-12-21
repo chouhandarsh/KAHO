@@ -1,0 +1,2046 @@
+[
+  {
+    "split": "evaluation",
+    "setting": "default",
+    "seed": 22000,
+    "period_s": 0.0,
+    "policies": "B4|B5|B6",
+    "file": "evaluation_default_22000_0_B6.jsonl.gz",
+    "conflicts": [
+      {
+        "uav_a": 1,
+        "uav_b": 2,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 3,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 5,
+        "uav_b": 6,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 1281.0680836830666,
+        "overlap_end_s": 1383.5180714819921,
+        "closest_s": 1281.0680836830666,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      }
+    ]
+  },
+  {
+    "split": "evaluation",
+    "setting": "default",
+    "seed": 22000,
+    "period_s": 0.0,
+    "policies": "B1",
+    "file": "evaluation_default_22000_0_B1.jsonl.gz",
+    "conflicts": [
+      {
+        "uav_a": 1,
+        "uav_b": 2,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 3,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 5,
+        "uav_b": 6,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 1281.0680836830666,
+        "overlap_end_s": 1383.5180714819921,
+        "closest_s": 1281.0680836830666,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      }
+    ]
+  },
+  {
+    "split": "evaluation",
+    "setting": "default",
+    "seed": 22000,
+    "period_s": 0.0,
+    "policies": "B2",
+    "file": "evaluation_default_22000_0_B2.jsonl.gz",
+    "conflicts": [
+      {
+        "uav_a": 1,
+        "uav_b": 2,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 3,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 5,
+        "uav_b": 6,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 1281.0680836830666,
+        "overlap_end_s": 1383.5180714819921,
+        "closest_s": 1281.0680836830666,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      }
+    ]
+  },
+  {
+    "split": "evaluation",
+    "setting": "default",
+    "seed": 22000,
+    "period_s": 0.0,
+    "policies": "B3",
+    "file": "evaluation_default_22000_0_B3.jsonl.gz",
+    "conflicts": [
+      {
+        "uav_a": 1,
+        "uav_b": 2,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 3,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 5,
+        "uav_b": 6,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 1281.0680836830666,
+        "overlap_end_s": 1383.5180714819921,
+        "closest_s": 1281.0680836830666,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      }
+    ]
+  },
+  {
+    "split": "evaluation",
+    "setting": "low_uniform",
+    "seed": 22200,
+    "period_s": 0.0,
+    "policies": "B4|B5|B6",
+    "file": "evaluation_low_uniform_22200_0_B6.jsonl.gz",
+    "conflicts": [
+      {
+        "uav_a": 1,
+        "uav_b": 2,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 3,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 5,
+        "uav_b": 6,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 1290.4242279508767,
+        "overlap_end_s": 1344.8301099858184,
+        "closest_s": 1290.4242279508767,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      }
+    ]
+  },
+  {
+    "split": "evaluation",
+    "setting": "low_uniform",
+    "seed": 22200,
+    "period_s": 0.0,
+    "policies": "B1",
+    "file": "evaluation_low_uniform_22200_0_B1.jsonl.gz",
+    "conflicts": [
+      {
+        "uav_a": 1,
+        "uav_b": 2,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 3,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 5,
+        "uav_b": 6,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 1290.4242279508767,
+        "overlap_end_s": 1344.8301099858184,
+        "closest_s": 1290.4242279508767,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      }
+    ]
+  },
+  {
+    "split": "evaluation",
+    "setting": "low_uniform",
+    "seed": 22200,
+    "period_s": 0.0,
+    "policies": "B2",
+    "file": "evaluation_low_uniform_22200_0_B2.jsonl.gz",
+    "conflicts": [
+      {
+        "uav_a": 1,
+        "uav_b": 2,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 3,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 5,
+        "uav_b": 6,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 1290.4242279508767,
+        "overlap_end_s": 1344.8301099858184,
+        "closest_s": 1290.4242279508767,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      }
+    ]
+  },
+  {
+    "split": "evaluation",
+    "setting": "low_uniform",
+    "seed": 22200,
+    "period_s": 0.0,
+    "policies": "B3",
+    "file": "evaluation_low_uniform_22200_0_B3.jsonl.gz",
+    "conflicts": [
+      {
+        "uav_a": 1,
+        "uav_b": 2,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 4,
+        "kind_a": "return",
+        "kind_b": "outbound",
+        "overlap_start_s": 3276.6555805472913,
+        "overlap_end_s": 3319.2105456660147,
+        "closest_s": 3280.96821137501,
+        "minimum_horizontal_m": 7.192419762778443,
+        "at_base": false
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 3,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 5,
+        "uav_b": 6,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 1290.4242279508767,
+        "overlap_end_s": 1344.8301099858184,
+        "closest_s": 1290.4242279508767,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      }
+    ]
+  },
+  {
+    "split": "evaluation",
+    "setting": "mixed_density",
+    "seed": 22400,
+    "period_s": 0.0,
+    "policies": "B4|B5|B6",
+    "file": "evaluation_mixed_density_22400_0_B6.jsonl.gz",
+    "conflicts": [
+      {
+        "uav_a": 1,
+        "uav_b": 2,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 3,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 5,
+        "uav_b": 6,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 1319.0582752668759,
+        "overlap_end_s": 1392.4885142696191,
+        "closest_s": 1319.0582752668759,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      }
+    ]
+  },
+  {
+    "split": "evaluation",
+    "setting": "mixed_density",
+    "seed": 22400,
+    "period_s": 0.0,
+    "policies": "B1",
+    "file": "evaluation_mixed_density_22400_0_B1.jsonl.gz",
+    "conflicts": [
+      {
+        "uav_a": 1,
+        "uav_b": 2,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 3,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 5,
+        "uav_b": 6,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 1319.0582752668759,
+        "overlap_end_s": 1392.4885142696191,
+        "closest_s": 1319.0582752668759,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      }
+    ]
+  },
+  {
+    "split": "evaluation",
+    "setting": "mixed_density",
+    "seed": 22400,
+    "period_s": 0.0,
+    "policies": "B2",
+    "file": "evaluation_mixed_density_22400_0_B2.jsonl.gz",
+    "conflicts": [
+      {
+        "uav_a": 1,
+        "uav_b": 2,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 3,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 5,
+        "uav_b": 6,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 1319.0582752668759,
+        "overlap_end_s": 1392.4885142696191,
+        "closest_s": 1319.0582752668759,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      }
+    ]
+  },
+  {
+    "split": "evaluation",
+    "setting": "mixed_density",
+    "seed": 22400,
+    "period_s": 0.0,
+    "policies": "B3",
+    "file": "evaluation_mixed_density_22400_0_B3.jsonl.gz",
+    "conflicts": [
+      {
+        "uav_a": 1,
+        "uav_b": 2,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 3,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 4,
+        "uav_b": 5,
+        "kind_a": "observation",
+        "kind_b": "outbound",
+        "overlap_start_s": 4429.527914299781,
+        "overlap_end_s": 4434.527914299781,
+        "closest_s": 4434.507732700066,
+        "minimum_horizontal_m": 3.5882013024355146,
+        "at_base": false
+      },
+      {
+        "uav_a": 4,
+        "uav_b": 5,
+        "kind_a": "turn",
+        "kind_b": "outbound",
+        "overlap_start_s": 4434.527914299781,
+        "overlap_end_s": 4438.527914299781,
+        "closest_s": 4434.527914299781,
+        "minimum_horizontal_m": 3.5938723243185127,
+        "at_base": false
+      },
+      {
+        "uav_a": 5,
+        "uav_b": 6,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 1319.0582752668759,
+        "overlap_end_s": 1392.4885142696191,
+        "closest_s": 1319.0582752668759,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 5,
+        "uav_b": 6,
+        "kind_a": "return",
+        "kind_b": "return",
+        "overlap_start_s": 2671.029010143506,
+        "overlap_end_s": 2695.1121993010906,
+        "closest_s": 2695.1121993010906,
+        "minimum_horizontal_m": 2.023337113569094,
+        "at_base": false
+      }
+    ]
+  },
+  {
+    "split": "evaluation",
+    "setting": "clustered",
+    "seed": 22600,
+    "period_s": 0.0,
+    "policies": "B5|B6",
+    "file": "evaluation_clustered_22600_0_B6.jsonl.gz",
+    "conflicts": [
+      {
+        "uav_a": 1,
+        "uav_b": 2,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 3,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 5,
+        "uav_b": 6,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 1283.3276657655247,
+        "overlap_end_s": 1358.4808426777483,
+        "closest_s": 1283.3276657655247,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      }
+    ]
+  },
+  {
+    "split": "evaluation",
+    "setting": "clustered",
+    "seed": 22600,
+    "period_s": 0.0,
+    "policies": "B1",
+    "file": "evaluation_clustered_22600_0_B1.jsonl.gz",
+    "conflicts": [
+      {
+        "uav_a": 1,
+        "uav_b": 2,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 3,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 5,
+        "uav_b": 6,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 1283.3276657655247,
+        "overlap_end_s": 1358.4808426777483,
+        "closest_s": 1283.3276657655247,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      }
+    ]
+  },
+  {
+    "split": "evaluation",
+    "setting": "clustered",
+    "seed": 22600,
+    "period_s": 0.0,
+    "policies": "B2",
+    "file": "evaluation_clustered_22600_0_B2.jsonl.gz",
+    "conflicts": [
+      {
+        "uav_a": 1,
+        "uav_b": 2,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 3,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 5,
+        "uav_b": 6,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 1283.3276657655247,
+        "overlap_end_s": 1358.4808426777483,
+        "closest_s": 1283.3276657655247,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      }
+    ]
+  },
+  {
+    "split": "evaluation",
+    "setting": "clustered",
+    "seed": 22600,
+    "period_s": 0.0,
+    "policies": "B3",
+    "file": "evaluation_clustered_22600_0_B3.jsonl.gz",
+    "conflicts": [
+      {
+        "uav_a": 1,
+        "uav_b": 2,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 3,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 5,
+        "uav_b": 6,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 1283.3276657655247,
+        "overlap_end_s": 1358.4808426777483,
+        "closest_s": 1283.3276657655247,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      }
+    ]
+  },
+  {
+    "split": "evaluation",
+    "setting": "clustered",
+    "seed": 22600,
+    "period_s": 0.0,
+    "policies": "B4",
+    "file": "evaluation_clustered_22600_0_B4.jsonl.gz",
+    "conflicts": [
+      {
+        "uav_a": 1,
+        "uav_b": 2,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 3,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 5,
+        "uav_b": 6,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 1283.3276657655247,
+        "overlap_end_s": 1358.4808426777483,
+        "closest_s": 1283.3276657655247,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      }
+    ]
+  },
+  {
+    "split": "evaluation",
+    "setting": "heterogeneous",
+    "seed": 22800,
+    "period_s": 0.0,
+    "policies": "B4|B5|B6",
+    "file": "evaluation_heterogeneous_22800_0_B6.jsonl.gz",
+    "conflicts": [
+      {
+        "uav_a": 1,
+        "uav_b": 2,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 3,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 5,
+        "uav_b": 6,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 1303.375868956462,
+        "overlap_end_s": 1372.194471092803,
+        "closest_s": 1303.375868956462,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      }
+    ]
+  },
+  {
+    "split": "evaluation",
+    "setting": "heterogeneous",
+    "seed": 22800,
+    "period_s": 0.0,
+    "policies": "B1",
+    "file": "evaluation_heterogeneous_22800_0_B1.jsonl.gz",
+    "conflicts": [
+      {
+        "uav_a": 1,
+        "uav_b": 2,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 3,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 5,
+        "uav_b": 6,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 1303.375868956462,
+        "overlap_end_s": 1372.194471092803,
+        "closest_s": 1303.375868956462,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      }
+    ]
+  },
+  {
+    "split": "evaluation",
+    "setting": "heterogeneous",
+    "seed": 22800,
+    "period_s": 0.0,
+    "policies": "B2",
+    "file": "evaluation_heterogeneous_22800_0_B2.jsonl.gz",
+    "conflicts": [
+      {
+        "uav_a": 1,
+        "uav_b": 2,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 3,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 5,
+        "uav_b": 6,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 1303.375868956462,
+        "overlap_end_s": 1372.194471092803,
+        "closest_s": 1303.375868956462,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      }
+    ]
+  },
+  {
+    "split": "evaluation",
+    "setting": "heterogeneous",
+    "seed": 22800,
+    "period_s": 0.0,
+    "policies": "B3",
+    "file": "evaluation_heterogeneous_22800_0_B3.jsonl.gz",
+    "conflicts": [
+      {
+        "uav_a": 1,
+        "uav_b": 2,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 3,
+        "uav_b": 4,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 5.656854249492381,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 5,
+        "uav_b": 6,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 1303.375868956462,
+        "overlap_end_s": 1372.194471092803,
+        "closest_s": 1303.375868956462,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      }
+    ]
+  },
+  {
+    "split": "evaluation",
+    "setting": "short_three_active",
+    "seed": 23000,
+    "period_s": 0.0,
+    "policies": "B4|B5|B6",
+    "file": "evaluation_short_three_active_23000_0_B6.jsonl.gz",
+    "conflicts": [
+      {
+        "uav_a": 1,
+        "uav_b": 2,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 4,
+        "uav_b": 5,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 1303.0978074386114,
+        "overlap_end_s": 1359.6663499335352,
+        "closest_s": 1303.0978074386114,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      }
+    ]
+  },
+  {
+    "split": "evaluation",
+    "setting": "short_three_active",
+    "seed": 23000,
+    "period_s": 0.0,
+    "policies": "B1|B2",
+    "file": "evaluation_short_three_active_23000_0_B1.jsonl.gz",
+    "conflicts": [
+      {
+        "uav_a": 1,
+        "uav_b": 2,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 4,
+        "uav_b": 5,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 1303.0978074386114,
+        "overlap_end_s": 1359.6663499335352,
+        "closest_s": 1303.0978074386114,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      }
+    ]
+  },
+  {
+    "split": "evaluation",
+    "setting": "short_three_active",
+    "seed": 23000,
+    "period_s": 0.0,
+    "policies": "B3",
+    "file": "evaluation_short_three_active_23000_0_B3.jsonl.gz",
+    "conflicts": [
+      {
+        "uav_a": 1,
+        "uav_b": 2,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 1,
+        "uav_b": 5,
+        "kind_a": "helper_transit",
+        "kind_b": "return",
+        "overlap_start_s": 2619.5613131643713,
+        "overlap_end_s": 2635.4873394177,
+        "closest_s": 2626.7986679341893,
+        "minimum_horizontal_m": 6.724775821877685,
+        "at_base": false
+      },
+      {
+        "uav_a": 2,
+        "uav_b": 3,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 0.0,
+        "overlap_end_s": 96.08329719571451,
+        "closest_s": 0.0,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      },
+      {
+        "uav_a": 4,
+        "uav_b": 5,
+        "kind_a": "outbound",
+        "kind_b": "outbound",
+        "overlap_start_s": 1303.0978074386114,
+        "overlap_end_s": 1359.6663499335352,
+        "closest_s": 1303.0978074386114,
+        "minimum_horizontal_m": 0.0,
+        "at_base": true
+      }
+    ]
+  }
+]
